@@ -1,0 +1,49 @@
+compiler_version: "K4-V1.0"
+design_baseline: "05-SCI-Radar-全库统一索引与增量知识加工系统设计-V1.0.md"
+store_access_mode: "read_only"
+
+output_structure:
+  root: "wiki/"
+  directories:
+    - "entities/"
+    - "studies/"
+    - "cases/"
+    - "timelines/entities/"
+    - "timelines/studies/"
+    - "snapshots/"
+    - "intelligence/"
+  manifests:
+    - "compile_manifest.yaml"
+    - "source_citation_index.json"
+
+entity_wiki_12_chapters:
+  - "01. 主体基本信息"
+  - "02. 研究定位"
+  - "03. 技术原理"
+  - "04. 产品与研发管线（隔离 SCI 与非 SCI）"
+  - "05. 临床试验（含计划与实际入组分离）"
+  - "06. 人体研究成果与量化事实（严格隔离已核实、Pending 与 Conflict）"
+  - "07. 关键论文与原始证据"
+  - "08. 发展时间线（严格区分事件发生日期、公布日期、发现日期与核验日期）"
+  - "09. 失败、风险与开放冲突"
+  - "10. 患者价值评估与临床意义"
+  - "11. 后续跟踪计划与观察指标"
+  - "12. 研究成果归属与证据映射"
+
+intelligence_7_sections:
+  - "1. 已经发生的实质变化"
+  - "2. 相对既往知识新增了什么"
+  - "3. 证据能够支持哪些结论"
+  - "4. 证据不能支持哪些结论"
+  - "5. 对患者的实际意义"
+  - "6. 距离临床应用的主要障碍"
+  - "7. 后续值得观察的指标"
+
+compilation_rules:
+  - "编译过程对 store/ 保持严格只读"
+  - "Pending 与 Conflict 严禁混入确定性临床结论"
+  - "共享病例通过 Relation 引用，不重复计入多主体例数"
+  - "临床试验 planned / enrolled / treated / completed 严格分离"
+  - "时间线严格区分 occurred_at / source_date / detected_at / verified_at"
+  - "Snapshot 仅追加不覆盖，相同知识状态不重复生成"
+  - "模拟数据禁止进入正式 wiki/ 发布目录"

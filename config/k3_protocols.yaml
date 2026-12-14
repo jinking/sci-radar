@@ -1,0 +1,100 @@
+protocol_version: "1.0"
+design_baseline: "05-SCI-Radar-全库统一索引与增量知识加工系统设计-V1.0.md"
+
+raw_evidence_package_contract:
+  required_fields:
+    - raw_id
+    - raw_version_id
+    - content_sha256
+    - source_meta
+    - time_meta
+    - document
+  optional_fields:
+    - resource_identity
+    - raw_asset_refs
+    - content_evidence_type
+    - identifiers
+    - entity_mentions
+    - claims
+    - provenance_meta
+    - version_meta
+    - processing_meta
+    - quality_flags
+  content_md_meta_yaml_mapping:
+    content_file: "content.md"
+    meta_file: "meta.yaml"
+    required_meta_fields: [raw_id, raw_version_id, source_url, source_type, published_at]
+  pending_layer3_adaptation:
+    status: "pending_layer3_interface_confirmation"
+    note: "Layer 3 生产系统尚未直接联调，以下字段保留待适配接口，不宣称已完成生产系统对接。"
+    unconfirmed_fields:
+      - acquisition_batch_id
+      - crawler_policy_profile
+      - upstream_dedup_token
+      - raw_asset_storage_uri
+
+candidate_extraction_protocol:
+  authority_level: "candidate_only"
+  direct_store_write_allowed: false
+  required_fields:
+    - raw_id
+    - raw_version_id
+    - extracted_by
+    - extracted_at
+    - candidates
+  candidate_sections:
+    - entities
+    - studies
+    - cases
+    - evidence
+    - facts
+    - events
+    - relations
+
+changeset_schema:
+  primary_key: run_id
+  states:
+    - RECEIVED
+    - EXTRACTED
+    - RESOLVED
+    - PROPOSED
+    - VALIDATED
+    - PENDING_REVIEW
+    - APPROVED
+    - REJECTED
+    - NO_CHANGE
+    - BLOCKED
+    - FAILED
+    - COMMITTED
+    - COMPILED
+    - ROLLED_BACK
+  diff_types:
+    - duplicate
+    - evidence_added
+    - new_fact
+    - correction
+    - conflict
+    - status_changed
+    - no_change
+  operations:
+    - insert
+    - revise
+    - add_evidence
+    - link
+    - raise_conflict
+    - resolve_conflict
+    - update_status
+    - correct_sprout2_phase
+    - promote_candidate
+    - queue_candidate
+  high_risk_triggers:
+    - clinical_efficacy_or_safety
+    - case_merge
+    - study_identity_merge
+    - regulatory_approval
+    - sponsor_change
+    - clinical_stage_upgrade
+    - recruitment_status_conflict
+    - major_negative_result
+    - fact_correction
+    - fact_retraction

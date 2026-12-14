@@ -1,0 +1,36 @@
+manifest_id: MAN-RUN-M002-SPROUT-2-V1
+baseline_version: K2.1-FINAL
+rules_version: v1.0
+store_environment: production
+parent_manifest_id: MAN-RUN-E001-B03-REAL-INGEST-V1
+committed_at: '2026-12-14T15:05:13Z'
+last_run_id: RUN-M002-SPROUT-2-V1
+store_counts:
+  Entity: 71
+  Study: 157
+  Case: 13
+  Evidence: 457
+  Fact: 535
+  Relation: 268
+  Event: 94
+  Conflict: 7
+store_digest: a0c385f27a27662b3f6f624fd6589ecf31a5d25dcc9cb5b32ef63f1aa1c28180
+idempotency_ledger:
+  OPS|RAW-E001-B01_1-REAL-KNOWLEDGE-INGEST-V3|v3|v1.0|8bfb8fc5514e6f61b3eb6d84d6fd48143baf1e39ff1045320fbdf7ad559f2304: RUN-E001-REAL-INGEST-V3
+  OPS|RAW-E001-B02-REAL|v2|v1.0|7e5006c223b65b8fbc41d6a4b339f96889b89aee3f680bf1d21525656ed086c8: RUN-E001-B02-REAL-INGEST-V2
+  OPS|RAW-E001-B03-REAL|v1|v1.0|e1c6a7023c7fa3e243f200708dfaf9821ead20dc2a827ad59c3ebccdc6cfaf32: RUN-E001-B03-REAL-INGEST-V1
+  OPS|RAW-M002-SPROUT-2|v1|v1.0|ab12711bf58753c995e3065343655bae9771c4e492c985c63499e970c1a726aa: RUN-M002-SPROUT-2-V1
+manifest_history:
+- manifest_id: MAN-K2.1-FINAL-0001
+  committed_at: '2026-12-14T02:02:13Z'
+  store_digest: e966a6f436fb97c509160b9b429119cb78e1f3e1043ff9b89f0149caf7160d4e
+- manifest_id: MAN-RUN-E001-REAL-INGEST-V3
+  committed_at: '2026-12-14T11:27:54Z'
+  store_digest: 208889fd7cfaa6e2874ef7d117f6e00c91582ba2a75439fb391d9a5358ced023
+- manifest_id: MAN-RUN-E001-B02-REAL-INGEST-V2
+  committed_at: '2026-12-14T12:27:07Z'
+  store_digest: 88a3afdca8b8ef451771da76e65e5282bb0df0da9428b61890961886876b5c9c
+- manifest_id: MAN-RUN-E001-B03-REAL-INGEST-V1
+  committed_at: '2026-12-14T14:32:16Z'
+  store_digest: 24b85b92201d84b4a158bf9341e0a974960aa3b39ec79e6d590754bfd7e1b082
+rollback_history: []

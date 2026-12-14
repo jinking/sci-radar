@@ -1,0 +1,130 @@
+version: "1.2"
+frozen_baseline: "V2.1"
+
+entity_types:
+  - company
+  - hospital
+  - research_team
+  - university
+  - research_institute
+
+entity_type_prefixes:
+  company: ENT
+  hospital: HOS
+  research_team: TEAM
+  university: UNIV
+  research_institute: INST
+
+priorities:
+  - P0
+  - P1
+  - P2
+
+# V2.1 冻结 11 项 entity_role 枚举（严禁扩充）
+entity_roles:
+  - 研究主导方
+  - 临床试验申办方
+  - 研究负责人
+  - 第一作者所属团队
+  - 通讯作者所属团队
+  - 联合研究方
+  - 临床试验参与中心
+  - 产品研发方
+  - 技术授权方
+  - 外部参考研究
+  - 归属待核验
+
+# 非归属关系类型（单独使用 relation_type，不扩充 entity_role）
+relation_types:
+  - participates_in_study
+  - references_case
+  - develops
+  - used_in
+  - reports
+  - distinct_from
+  - possible_same_as
+  - supports_fact
+
+attribution_statuses:
+  - verified
+  - pending
+  - conflict_open
+  - disputed
+
+# V2.1 五类来源支持状态
+source_support_statuses:
+  - 直接支持
+  - 部分支持
+  - 仅支持研究存在
+  - Pending
+  - 不支持
+
+verification_statuses:
+  - verified
+  - partially_verified
+  - pending
+  - refuted
+  - isolated_non_sci
+  - isolated_preclinical
+
+value_states:
+  - numeric_or_text
+  - NA   # 不适用
+  - NR   # 适用但所见来源未报告
+  - Pending  # 尚不能核实（禁止将未发现编码为 0）
+
+source_types:
+  - original_registry
+  - original_paper
+  - regulatory_file
+  - institutional_announcement
+  - preprint
+  - registry_mirror
+  - media_report
+  - internal_summary
+
+raw_availability_states:
+  - available
+  - missing
+  - inaccessible
+
+study_types:
+  - clinical_trial
+  - observational_clinical
+  - animal_study
+  - in_vitro_study
+  - literature_review
+
+study_identity_statuses:
+  - confirmed
+  - pending_registration
+  - tentative
+
+external_id_match_statuses:
+  - confirmed
+  - pending_official_registration
+  - unverified
+
+injury_date_precisions:
+  - day
+  - month
+  - year
+  - year_approx
+  - unknown
+
+event_time_precisions:
+  - day
+  - day_publication
+  - month
+  - year
+  - unknown
+
+lifecycle_statuses:
+  - active
+  - merged
+  - inactive
+
+conflict_statuses:
+  - open
+  - under_review
+  - resolved

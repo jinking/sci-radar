@@ -1,0 +1,10 @@
+{
+  "target_repository": "jinking/sci-radar",
+  "manifest_id": "MAN-RUN-M002-SPROUT-2-V1",
+  "store_digest": "a0c385f27a27662b3f6f624fd6589ecf31a5d25dcc9cb5b32ef63f1aa1c28180",
+  "manifest_sha256": "2e08ed8ec2b781b3aa3f957c85dde1c44a2484d923349941d18cd6a99e14435f",
+  "archive_url": "https://drive.google.com/file/d/1FnOKAhuFmTmjEIgQhbGXsUgPBafebXYZ/view",
+  "archive_sha256": "9861edb7ec13e1313d699c2b57eb56d8d1e024ac22ecb0db815a1bd5afe95179",
+  "archive_size_bytes": 12449702,
+  "store_environment": "production"
+}

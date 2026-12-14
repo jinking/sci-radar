@@ -1,0 +1,360 @@
+schema_version: "1.2"
+design_baseline: "05-SCI-Radar-全库统一索引与增量知识加工系统设计-V1.0.md"
+
+models:
+  Entity:
+    primary_key: entity_id
+    id_pattern: "^SCI-(ENT|HOS|TEAM|UNIV|INST)-\\d{2,}$"
+    id_prefix_by_type:
+      company: ENT
+      hospital: HOS
+      research_team: TEAM
+      university: UNIV
+      research_institute: INST
+    required_fields:
+      - entity_id
+      - entity_type
+      - canonical_name_zh
+      - canonical_name_en
+      - aliases
+      - external_ids
+      - country_region
+      - baseline_ref
+      - priority
+      - technology_tags
+      - lifecycle_status
+      - source_updated_at
+      - last_verified_at
+      - last_event_at
+      - next_review_at
+    field_types:
+      entity_id: str
+      entity_type: str
+      canonical_name_zh: str
+      canonical_name_en: str
+      aliases: list_str
+      historical_ids: optional_list_str
+      external_ids: nullable_list_dict
+      country_region: str
+      baseline_ref: dict
+      priority: str
+      technology_tags: list_str
+      lifecycle_status: str
+      source_updated_at: str
+      last_verified_at: str
+      last_event_at: nullable_str
+      next_review_at: str
+    enum_fields:
+      entity_type: entity_types
+      priority: priorities
+      lifecycle_status: lifecycle_statuses
+    nested_schemas:
+      baseline_ref:
+        required_fields: [version, title, sha256]
+        field_types:
+          version: str
+          title: str
+          drive_file_id: nullable_str
+          drive_url: nullable_str
+          snapshot_path: nullable_str
+          source_type: nullable_str
+          sha256: str
+
+  Study:
+    primary_key: study_id
+    id_pattern: "^STD-[A-Z0-9-]+$"
+    required_fields:
+      - study_id
+      - study_type
+      - title
+      - external_ids
+      - related_study_ids
+      - identity_status
+      - condition
+      - population
+      - design
+      - interventions
+      - sample_size
+      - status
+      - fact_ids
+      - event_ids
+    field_types:
+      study_id: str
+      study_type: str
+      title: str
+      external_ids: list_dict
+      related_study_ids: list_dict
+      identity_status: str
+      condition: str
+      population: dict
+      design: dict
+      interventions: list_str
+      sample_size: dict
+      status: dict
+      fact_ids: list_str
+      event_ids: list_str
+    enum_fields:
+      study_type: study_types
+      identity_status: study_identity_statuses
+    nested_schemas:
+      external_ids_item:
+        required_fields: [scheme, value, match_status]
+        field_types:
+          scheme: str
+          value: str
+          match_status: str
+        enum_fields:
+          match_status: external_id_match_statuses
+      related_study_ids_item:
+        required_fields: [study_id, relation]
+        field_types:
+          study_id: str
+          relation: str
+      population:
+        required_fields: [species, injury_stage, ais, neurological_level]
+        field_types:
+          species: str
+          injury_stage: str
+          ais: list_str
+          neurological_level: nullable_str
+      design:
+        required_fields: [phase, allocation, masking, comparator]
+        field_types:
+          phase: str
+          allocation: str
+          masking: str
+          comparator: str
+      sample_size:
+        required_fields: [planned, enrolled, treated, completed, efficacy_analysis, safety_analysis, status_note]
+        field_types:
+          planned: nullable_int
+          enrolled: nullable_int
+          treated: nullable_int
+          completed: nullable_int
+          efficacy_analysis: nullable_int
+          safety_analysis: nullable_int
+          status_note: str
+      status:
+        required_fields: [registered, recruitment, results]
+        field_types:
+          registered: str
+          recruitment: str
+          results: str
+
+  Case:
+    primary_key: case_id
+    id_pattern: "^CASE-[A-Z0-9-]+$"
+    required_fields:
+      - case_id
+      - aliases
+      - study_id
+      - entity_ids
+      - injury_date
+      - injury_date_precision
+      - neurological_level
+      - ais_grade
+      - baseline_function
+      - interventions
+      - follow_up
+      - ae_sae
+      - fact_ids
+      - evidence_ids
+      - identity_status
+    field_types:
+      case_id: str
+      aliases: list_str
+      study_id: str
+      entity_ids: list_str
+      injury_date: str
+      injury_date_precision: str
+      neurological_level: str
+      ais_grade: str
+      baseline_function: dict
+      interventions: list_str
+      follow_up: dict
+      ae_sae: str
+      fact_ids: list_str
+      evidence_ids: list_str
+      identity_status: str
+    enum_fields:
+      injury_date_precision: injury_date_precisions
+
+  Evidence:
+    primary_key: evidence_id
+    id_pattern: "^(EVID|EV)-[A-Z0-9-]+$"
+    required_fields:
+      - evidence_id
+      - raw_id
+      - raw_version_id
+      - raw_availability
+      - source_url
+      - source_type
+      - source_authority
+      - content_evidence_type
+      - source_date
+      - locator
+      - excerpt
+      - provenance_group_id
+      - access_status
+      - verified_at
+    field_types:
+      evidence_id: str
+      raw_id: nullable_str
+      raw_version_id: nullable_str
+      raw_availability: str
+      source_url: nullable_str
+      source_type: str
+      source_authority: str
+      content_evidence_type: str
+      source_date: str
+      locator: dict
+      excerpt: str
+      provenance_group_id: str
+      access_status: str
+      verified_at: str
+    enum_fields:
+      source_type: source_types
+      raw_availability: raw_availability_states
+
+  Fact:
+    primary_key: fact_id
+    id_pattern: "^FACT-[A-Z0-9-]+$"
+    required_fields:
+      - fact_id
+      - revision
+      - subject_ref
+      - predicate
+      - value
+      - value_state
+      - unit
+      - context
+      - effective_at
+      - verification_status
+      - semantic_key
+      - fact_evidences
+    field_types:
+      fact_id: str
+      revision: int
+      subject_ref: str
+      predicate: str
+      value: any_non_null
+      value_state: str
+      unit: str
+      context: dict
+      effective_at: str
+      verification_status: str
+      semantic_key: str
+      fact_evidences: list_dict
+      historical_fact_ids: optional_list_str
+      measurement_conditions: optional_dict
+    enum_fields:
+      value_state: value_states
+      verification_status: verification_statuses
+    nested_schemas:
+      fact_evidences_item:
+        required_fields: [evidence_id, source_support_status, support_note, verified_at]
+        field_types:
+          evidence_id: str
+          source_support_status: str
+          support_note: str
+          verified_at: str
+        enum_fields:
+          source_support_status: source_support_statuses
+
+  Relation:
+    primary_key: relation_id
+    id_pattern: "^REL-[A-Z0-9-]+$"
+    required_fields:
+      - relation_id
+      - from_ref
+      - to_ref
+      - relation_type
+      - entity_role
+      - evidence_ids
+      - attribution_status
+      - valid_from
+      - valid_to
+    field_types:
+      relation_id: str
+      from_ref: str
+      to_ref: str
+      relation_type: str
+      entity_role: nullable_str
+      evidence_ids: list_str
+      attribution_status: str
+      valid_from: nullable_str
+      valid_to: nullable_str
+    enum_fields:
+      relation_type: relation_types
+      attribution_status: attribution_statuses
+
+  Event:
+    primary_key: event_id
+    id_pattern: "^EVT-[A-Z0-9-]+$"
+    required_fields:
+      - event_id
+      - event_revision
+      - event_type
+      - title
+      - occurred_at
+      - time_precision
+      - detected_at
+      - primary_entity_id
+      - related_entity_ids
+      - study_id
+      - case_id
+      - fact_ids
+      - evidence_ids
+      - verification_status
+    field_types:
+      event_id: str
+      event_revision: int
+      event_type: str
+      title: str
+      occurred_at: str
+      time_precision: str
+      detected_at: str
+      primary_entity_id: str
+      related_entity_ids: list_str
+      study_id: nullable_str
+      case_id: nullable_str
+      fact_ids: list_str
+      evidence_ids: list_str
+      verification_status: str
+    enum_fields:
+      time_precision: event_time_precisions
+      verification_status: verification_statuses
+
+  Conflict:
+    primary_key: conflict_id
+    id_pattern: "^CONF-[A-Z0-9-]+$"
+    required_fields:
+      - conflict_id
+      - target_ref
+      - conflict_field
+      - claims
+      - evidence_ids
+      - status
+      - resolution_note
+      - reviewed_at
+    field_types:
+      conflict_id: str
+      target_ref: str
+      conflict_field: str
+      claims: list_dict
+      evidence_ids: list_str
+      status: str
+      resolution_note: str
+      reviewed_at: str
+    enum_fields:
+      status: conflict_statuses
+    nested_schemas:
+      claims_item:
+        required_fields: [claim_value, source_type, evidence_id, detail]
+        field_types:
+          claim_value: str
+          source_type: str
+          evidence_id: str
+          detail: str
+        enum_fields:
+          source_type: source_types
