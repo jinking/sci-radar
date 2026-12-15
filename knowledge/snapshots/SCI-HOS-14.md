@@ -1,5 +1,5 @@
 # 梅奥诊所：当前发布快照
-返回 [SCI-HOS-14](../entities/SCI-HOS-14.md)。权威生产基线 `MAN-RUN-E001-B04-REAL-INGEST-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-HOS-14](../entities/SCI-HOS-14.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 研究线包含 CELLTOP 相关细胞研究与硬膜外刺激。 细胞方向与刺激方向的阶段、试验设计和结局分开。
 

@@ -1,0 +1,14 @@
+{
+  "detected_at": "2026-12-15",
+  "event_id": "EVT-O001-NCT07980167-20261208",
+  "event_type": "recruitment_status_change",
+  "evidence_ids": [
+    "EVID-O001-NCT07980167-20261208"
+  ],
+  "occurred_at": "2026-12-08",
+  "primary_entity_id": "SCI-HOS-10",
+  "study_id": "STD-NCT07980167",
+  "time_precision": "day_publication",
+  "title": "登记版本发布：RECRUITING（不是实际启动招募日期）",
+  "verification_status": "pending"
+}

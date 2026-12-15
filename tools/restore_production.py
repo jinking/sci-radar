@@ -67,9 +67,22 @@ def main():
         archive.seek(0)
         with zipfile.ZipFile(archive) as z:
             m = z.read("baseline/store/manifest.yaml")
-            if sha_bytes(m) != lock["manifest_sha256"] or m != (ROOT/"PRODUCTION_MANIFEST.yaml").read_bytes():
-                raise SystemExit("Manifest bytes mismatch; nothing restored.")
+            if sha_bytes(m) != lock["manifest_sha256"]:
+                raise SystemExit("Archive manifest SHA-256 mismatch; nothing restored.")
             meta = yaml.safe_load(m)
+            pointer = yaml.safe_load((ROOT/"PRODUCTION_MANIFEST.yaml").read_bytes())
+            fields = ("manifest_id", "parent_manifest_id", "store_environment", "committed_at", "store_digest")
+            if pointer != {k: meta[k] for k in fields}:
+                raise SystemExit("Track only the safe production pointer and match all its fields.")
+            expected_release_files = {"tools/knowledge_release/" + k for k in ("project.py", "g11_policy.py", "background.tsv")}
+            release_files = lock["archive_bound_release_files"]
+            if set(release_files) != expected_release_files:
+                raise SystemExit("Unexpected release policy file set.")
+            for name, expected in release_files.items():
+                f = ROOT / name
+                n = "release-tools/o0011/" + f.name
+                if f.is_symlink() or sha_bytes(f.read_bytes()) != expected or z.read(n) != f.read_bytes():
+                    raise SystemExit("Release policy differs from locked archive.")
             if (meta["manifest_id"], meta["store_digest"], meta["store_environment"]) != (lock["manifest_id"], lock["store_digest"], "production"):
                 raise SystemExit("Not the locked production release.")
             seen = set()

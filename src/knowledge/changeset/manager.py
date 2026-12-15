@@ -278,6 +278,63 @@ def _build_staged_updates(base_dir: str, cs: dict, staging_dir: str, has_valid_a
             if ft is None:
                 raise ValueError(f"[FK_ERROR] Fact not found: {fid}")
             pl = op["payload"]
+            if pl.get("revision_mode") == "crest_registry_counts_not_reported":
+                # O001.1 only: preserve the old assertion, but do not treat an inferred
+                # zero as a current observed count. The standard revise risk gate applies.
+                s_id = "STD-NCT07964788"
+                authorized = {
+                    "FACT-CREST-ENROLLED-ZERO": "enrolled_count",
+                    "FACT-CREST-TREATED-ZERO": "treated_count",
+                    "FACT-CREST-COMPLETED-ZERO": "completed_followup_count",
+                }
+                evid = "EVID-O001-NCT07964788-20261207"
+                source = existing_ev.get(evid, {})
+                st_rel = f"studies/{s_id}.yaml"
+                st = _get_existing(st_rel)
+                allowed_keys = {"revision_mode", "expected_revision", "value", "value_state", "evidence_id", "effective_at"}
+                if not (
+                    kind == "revise" and set(pl) == allowed_keys
+                    and ft.get("subject_ref") == s_id and fid in authorized
+                    and ft.get("predicate") == authorized[fid]
+                    and ft.get("revision") == pl["expected_revision"] == 1
+                    and ft.get("effective_at") == "2026-11-30"
+                    and type(ft.get("value")) is int and ft["value"] == 0
+                    and ft.get("value_state") == "numeric_or_text"
+                    and pl["value"] == pl["value_state"] == "NR"
+                    and pl["evidence_id"] == evid
+                    and pl["effective_at"] == source.get("source_date") == "2026-12-07"
+                    and source.get("source_type") == "original_registry"
+                    and source.get("source_url") == "https://clinicaltrials.gov/study/NCT07964788"
+                    and any(e.get("evidence_id") == "EVID-K1-NCT07964788" for e in ft.get("fact_evidences", []))
+                    and st and st.get("status", {}).get("recruitment") == "RECRUITING"
+                    and st["status"].get("registry_updated_at") == "2026-12-07"
+                ):
+                    raise ValueError("[CREST_PROJECTION_PRECONDITION] expected linked CREST registry version and legacy count rev.1")
+                historical = {k: v for k, v in ft.items() if k != "revision_history"}
+                ft = dict(ft)
+                ft["revision_history"] = list(ft.get("revision_history", [])) + [{
+                    "revision": 1, "predicate": ft["predicate"], "value": 0,
+                    "value_state": ft["value_state"], "verification_status": ft["verification_status"],
+                    "archived_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                    "assessment": "historical_inference_not_directly_reported",
+                    "projection_eligible": False, "record": historical,
+                }]
+                ft.update(revision=2, value="NR", value_state="NR", verification_status="pending",
+                          effective_at=pl["effective_at"],
+                          current_projection={"eligible": False, "reason": "not_reported_in_current_registry",
+                                              "source_version_date": pl["effective_at"]},
+                          fact_evidences=[{"evidence_id": evid, "source_support_status": "Pending",
+                                           "support_note": "该版登记未报告此实际人数，登记招募状态不能推定人数。",
+                                           "verified_at": "2026-12-15"}])
+                ft.pop("candidate_value", None)
+                _stage_write(f_rel, ft, "Fact")
+                facts_by_id[fid] = ft
+                st["sample_size"]["status_note"] = "2026-12-07 登记：计划13；实际入组、治疗、完成随访人数均未报告；无登记结果。"
+                st["sample_size"], _, _, _ = project_study_sample_size(st, facts_by_id)
+                _stage_write(st_rel, st, "Study")
+                continue
+            if pl.get("revision_mode") is not None:
+                raise ValueError("[UNSUPPORTED_REVISION_MODE]")
             hist = list(ft.get("revision_history", []))
             hist.append({
                 "revision": ft.get("revision", 1),

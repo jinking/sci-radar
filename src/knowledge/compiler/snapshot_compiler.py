@@ -4,7 +4,7 @@ import os
 import time
 import yaml
 
-from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts
+from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts, crest_registry_limit
 
 
 def _compute_state_signature(entity_id: str, manifest_id: str, fact_rev_refs: dict, event_ids: list, conflict_ids: list) -> str:
@@ -208,6 +208,8 @@ def compile_entity_snapshot(entity_id: str, ctx: dict, snapshots_root: str) -> d
         },
     }
 
+    if note := crest_registry_limit(study_ids, ctx):
+        snapshot_obj["research_stage_and_clinical_status"]["crest_registry_observation"] = note
     history.append(snapshot_obj)
     tmp_hist = f"{hist_path}.tmp.{os.getpid()}"
     with open(tmp_hist, "w", encoding="utf-8") as f:
@@ -242,6 +244,8 @@ def compile_entity_snapshot(entity_id: str, ctx: dict, snapshots_root: str) -> d
         "## 6. 风险及后续观察指标",
         f"- 开放冲突：{', '.join(conflict_ids) or '无'} | 下次复核：`{ent.get('next_review_at')}`",
     ]
+    if note := crest_registry_limit(study_ids, ctx):
+        md_lines.insert(md_lines.index("## 2. 证据等级及其依据") - 1, f"- {note}")
     md_path = os.path.join(ent_snap_dir, f"{snap_id}.md")
     with open(md_path, "w", encoding="utf-8") as f:
         f.write("\n".join(md_lines) + "\n")

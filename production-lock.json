@@ -1,13 +1,13 @@
 {
   "target_repository": "jinking/sci-radar",
-  "manifest_id": "MAN-RUN-E001-B04-REAL-INGEST-V1",
-  "store_digest": "85a125a4aeda2c33b0edb46b150de0c2edf97bd1f7b077ad3d55ce88e3f36e5e",
-  "manifest_sha256": "9b51efd4f8fe7b460b2c95f93d21f55f79ca060cd0a0f53d9bcd2363b4858b6c",
-  "archive_url": "https://drive.google.com/file/d/1mRYjMVskrqi7_CxtVd2ydkRCQ-RBWf_E/view",
-  "archive_sha256": "2fa0206f17e6a47ee4e26acc0a9d21622b05255dc043348157730485a8bec521",
-  "archive_size_bytes": 26191893,
-  "archive_file_count": 3755,
-  "baseline_file_count": 3691,
+  "manifest_id": "MAN-RUN-O001-1-CREST-TEMPORAL-V1",
+  "store_digest": "548e6baa34efb93c197bf32c0669a2871b4f84628be2d460ec88b44369d5af42",
+  "manifest_sha256": "70d593013dce09a26ca20e1b4cdce294498db07cb3f7758e2439848153d4fe8c",
+  "archive_url": "https://drive.google.com/file/d/1f7YY1-uke0KDWv1xz4VX1DztEzgVISSO/view",
+  "archive_sha256": "53c7f6d659b9023d6677b80ac6ad945617983dc9a26d2efb18c93f5260638bf7",
+  "archive_size_bytes": 26397141,
+  "archive_file_count": 3846,
+  "baseline_file_count": 3754,
   "store_environment": "production",
   "knowledge_projection": {
     "path": "knowledge/manifest.yaml",
@@ -18,5 +18,10 @@
     "commit": "b1c4cb02089e6921c2ed58f06073a65d8334240c",
     "tag_object": "a151cd83f55247028848d64cee6d97705f35085c",
     "archive_url": "https://drive.google.com/file/d/1FnOKAhuFmTmjEIgQhbGXsUgPBafebXYZ/view"
+  },
+  "archive_bound_release_files": {
+    "tools/knowledge_release/project.py": "b3a8b66c97887264a8c5893634ccaca943ba8b048df1f0f96e50ae3deb72705d",
+    "tools/knowledge_release/g11_policy.py": "a3b65865dbe08195c30034e5b15fe6bb0cdf211de3defaacd559c46d75747abc",
+    "tools/knowledge_release/background.tsv": "ff6b42099cfc3da3dcd607fb84aa517c181b0cb15363e07a3adf02b7c462258b"
   }
 }

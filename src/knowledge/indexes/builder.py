@@ -67,6 +67,9 @@ def project_study_sample_size(study: dict, facts_by_id: dict) -> tuple:
             vstate = ft.get("value_state")
             fact_refs[ss_key] = fid
             states[ss_key] = vstate
+            if (ft.get("current_projection") or {}).get("eligible") is False:
+                # Explicitly retired values are neither current values nor numeric candidates.
+                continue
             if _is_publishable_fact(ft) and vstate == "numeric_or_text":
                 projected[ss_key] = ft.get("value")
             else:

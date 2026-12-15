@@ -36,6 +36,21 @@ def _collect_conflicts_for_entity(entity_id: str, ctx: dict) -> list:
     return sorted(cset.values(), key=lambda x: x["conflict_id"])
 
 
+def crest_registry_limit(study_ids, ctx):
+    """Use the isolated corrected sample projection, not legacy report prose."""
+    sid = "STD-NCT07964788"
+    if sid not in study_ids:
+        return None
+    st = ctx["studies"][sid]
+    s = st["status"]
+    ss = st["sample_size"]
+    if s.get("registry_updated_at") != "2026-12-07" or s.get("recruitment") != "RECRUITING":
+        return None
+    if ss.get("planned") != 13 or any(ss.get(k) is not None for k in ("enrolled", "treated", "completed")):
+        return None
+    return f"CREST（{sid}）：登记公开于 {s['registry_updated_at']}，报告 {s['recruitment']}；计划 13 人，实际入组、治疗、完成随访人数均未报告。公开日期不代表开始招募或首例入组日期。"
+
+
 def _partition_facts(facts: list) -> dict:
     verified = []
     pending = []
@@ -129,6 +144,12 @@ def _extract_study_frozen_context(study_id: str, ctx: dict) -> list:
                     end = j
                     break
             block = "\n".join(lines[start:end]).strip()
+            if crest_registry_limit([study_id], ctx):
+                # Historical source bytes stay unchanged. Do not repeat its old inferred
+                # counts with wording such as "current" in the compiled study page.
+                block = block.replace("；当前入组 0 例 / 完成 0 例", "；该旧版人数推断不再展示（见当前样本量与原档）")
+                block = re.sub(r"(?m)^\* 临床结果状态：[^\n]*入组例数为0[^\n]*$",
+                               "* 临床结果状态：旧基线的筛选及人数推断已退出当前视图；历史原文仍保留。", block)
             if block:
                 hits.append({
                     "entity_id": eid,
@@ -201,6 +222,8 @@ def compile_entity_wiki(entity_id: str, ctx: dict) -> tuple:
         "",
     ]
 
+    if note := crest_registry_limit(study_ids, ctx):
+        lines += [f"- {note}", ""]
     if study_ids:
         lines.append("| Study ID | 研究名称与阶段 | 类型 | 身份状态 | 计划 (planned) | 实际入组 (enrolled) | 招募/结果状态 | 参与角色 | 关联 Fact 数 |")
         lines.append("|---|---|---|---|---:|---:|---|---|---:|")
@@ -453,6 +476,8 @@ def compile_study_wiki(study_id: str, ctx: dict) -> tuple:
     for cf in conflicts:
         lines.append(f"  - [`{cf['conflict_id']}`] `{cf.get('status')}` | {cf.get('description')}")
 
+    if note := crest_registry_limit([study_id], ctx):
+        lines += ["", f"- {note}"]
     # Explicit evidence limitations
     lims = [
         "第 6 节历史来源背景属于 `archived_only_unatomized` 溯源参考，不替代独立原子化核验。",

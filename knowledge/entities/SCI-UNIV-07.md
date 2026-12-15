@@ -13,6 +13,7 @@
 - [Transcutaneous Electrical Spinal Stimulation to Restore Upper Extremity Functions in Spinal Cord Injury](../studies/STD-NCT03184792.md)：NA，COMPLETED；planned：未投影；enrolled：15；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [Up-LIFT ARC-EX 关键试验与论文](../studies/STD-NCT04697472.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [Closed-loop Spinal Stimulation for Restoration of Upper Extremity Function After Spinal Cord Injury](../studies/STD-NCT05267951.md)：NA，RECRUITING；planned：9；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
+- [Spinal Cord Stimulation for Autonomic Recovery in Inpatient Rehabilitation After Acute SCI](../studies/STD-NCT06540859.md)：NA，RECRUITING；planned：26；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 
 ## 05 临床设计、转化阶段与样本量
 请核对各 Study 的阶段、对照、实际入组与终点口径。未投影不代表 0，不混用非 SCI 或临床前结果。
@@ -43,6 +44,7 @@
 - [FACT-K21-ONW-PINCH-FORC](../facts/FACT-K21-ONW-PINCH-FORC.json) · `pinch_force_change`：4.8 N。核验：`verified`；证据：[EVID-K2-C210CB4F](../evidence/EVID-K2-C210CB4F.json)。 研究：[STD-NCT04697472](../studies/STD-NCT04697472.md)；分析集：Up-LIFT/ARC-EX 论文疗效队列；原始档案记录 65 入组、60 完成；明确分母 60；时间点：论文的干预阶段结局；来源于 2024 年论文，不是 2024 年某日的测量；测量：捏力平均较基线变化。 治疗师监督；先标准化康复，后叠加经皮刺激，以自身阶段作比较。。不比较同期随机对照；只描述所报告队列与试验流程。 不把旧语义键中的内部标签当分母；不外推至所有 SCI 人群、ARC-IM、ARC-BCI 或 LIFT Home。
 - [FACT-K21-ONW-TSS-CHANGE](../facts/FACT-K21-ONW-TSS-CHANGE.json) · `tss_change`：9.6 points。核验：`verified`；证据：[EVID-K2-C210CB4F](../evidence/EVID-K2-C210CB4F.json)。 研究：[STD-NCT04697472](../studies/STD-NCT04697472.md)；分析集：Up-LIFT/ARC-EX 论文疗效队列；原始档案记录 65 入组、60 完成；明确分母 60；时间点：论文的干预阶段结局；来源于 2024 年论文，不是 2024 年某日的测量；测量：总感觉评分平均较基线变化。 治疗师监督；先标准化康复，后叠加经皮刺激，以自身阶段作比较。。不比较同期随机对照；只描述所报告队列与试验流程。 不把旧语义键中的内部标签当分母；不外推至所有 SCI 人群、ARC-IM、ARC-BCI 或 LIFT Home。
 - [FACT-K21-ONW-UEMS-CHANG](../facts/FACT-K21-ONW-UEMS-CHANG.json) · `uems_change`：2.2 points。核验：`verified`；证据：[EVID-K2-C210CB4F](../evidence/EVID-K2-C210CB4F.json)。 研究：[STD-NCT04697472](../studies/STD-NCT04697472.md)；分析集：Up-LIFT/ARC-EX 论文疗效队列；原始档案记录 65 入组、60 完成；明确分母 60；时间点：论文的干预阶段结局；来源于 2024 年论文，不是 2024 年某日的测量；测量：ISNCSCI 上肢运动评分平均较基线变化。 治疗师监督；先标准化康复，后叠加经皮刺激，以自身阶段作比较。。不比较同期随机对照；只描述所报告队列与试验流程。 不把旧语义键中的内部标签当分母；不外推至所有 SCI 人群、ARC-IM、ARC-BCI 或 LIFT Home。
+- [FACT-O001-NCT06540859-PLANNED](../facts/FACT-O001-NCT06540859-PLANNED.json) · `planned_enrollment`：26 participants。核验：`verified`；证据：[EVID-O001-NCT06540859-20261210](../evidence/EVID-O001-NCT06540859-20261210.json)。 研究：[STD-NCT06540859](../studies/STD-NCT06540859.md)；分析集：注册方案；不是实际结果；时间点：权威库未明确或不适用；测量：计划入组，不是实际人数。仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。
 
 ### 待核验（不作为事实值使用）
 - 无可同步记录。
@@ -51,7 +53,7 @@
 - 无可同步记录。
 
 ## 07 关键来源定位
-[EVID-B02-NCT04697472](../evidence/EVID-B02-NCT04697472.json)、[EVID-B03-NCT03184792](../evidence/EVID-B03-NCT03184792.json)、[EVID-B03-NCT05267951](../evidence/EVID-B03-NCT05267951.json)、[EVID-B03-P-03D6C23F029A](../evidence/EVID-B03-P-03D6C23F029A.json)、[EVID-K2-C210CB4F](../evidence/EVID-K2-C210CB4F.json)。不发布论文全文、患者相关证据或内部核验稿。
+[EVID-B02-NCT04697472](../evidence/EVID-B02-NCT04697472.json)、[EVID-B03-NCT03184792](../evidence/EVID-B03-NCT03184792.json)、[EVID-B03-NCT05267951](../evidence/EVID-B03-NCT05267951.json)、[EVID-B03-P-03D6C23F029A](../evidence/EVID-B03-P-03D6C23F029A.json)、[EVID-K2-C210CB4F](../evidence/EVID-K2-C210CB4F.json)、[EVID-O001-NCT06540859-20261210](../evidence/EVID-O001-NCT06540859-20261210.json)。不发布论文全文、患者相关证据或内部核验稿。
 
 ## 08 时间线
 [事件时间线](../timelines/SCI-UNIV-07.md) · [当前发布快照](../snapshots/SCI-UNIV-07.md)。来源更新 2026-12-14；最近核验 2026-12-14。
@@ -70,4 +72,5 @@
 - [REL-B03-63306CD81F33DF](../relations/REL-B03-63306CD81F33DF.json) · [STD-NCT05267951](../studies/STD-NCT05267951.md) · 临床试验参与中心 · `verified`
 - [REL-B03-63F0E255A496FD](../relations/REL-B03-63F0E255A496FD.json) · [STD-NCT05267951](../studies/STD-NCT05267951.md) · 临床试验申办方 · `verified`
 - [REL-B03-BF32B1E64765B0](../relations/REL-B03-BF32B1E64765B0.json) · [STD-NCT04697472](../studies/STD-NCT04697472.md) · 临床试验参与中心 · `verified`
-- [REL-B03-F4C8BA7DE823E2](../relations/REL-B03-F4C8BA7DE823E2.json) · [STD-NCT03184792](../studies/STD-NCT03184792.md) · 临床试验申办方 · `verified`。同一 Study 共享，角色不等于独立队列。
+- [REL-B03-F4C8BA7DE823E2](../relations/REL-B03-F4C8BA7DE823E2.json) · [STD-NCT03184792](../studies/STD-NCT03184792.md) · 临床试验申办方 · `verified`
+- [REL-O001-NCT06540859-SPONSOR](../relations/REL-O001-NCT06540859-SPONSOR.json) · [STD-NCT06540859](../studies/STD-NCT06540859.md) · 临床试验申办方 · `verified`。同一 Study 共享，角色不等于独立队列。

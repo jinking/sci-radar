@@ -1,5 +1,5 @@
 # 洛桑大学医院：当前发布快照
-返回 [SCI-HOS-12](../entities/SCI-HOS-12.md)。权威生产基线 `MAN-RUN-E001-B04-REAL-INGEST-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-HOS-12](../entities/SCI-HOS-12.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 洛桑转化研究中承担脑脊接口与硬膜外刺激的临床角色。 把临床实施和康复与 EPFL 工程研发区分。
 

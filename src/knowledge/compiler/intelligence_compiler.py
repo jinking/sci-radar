@@ -1,5 +1,5 @@
 from knowledge.compiler.snapshot_compiler import classify_entity_research_stage
-from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts
+from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts, crest_registry_limit
 
 
 def _extract_population_summary(entity_id: str, ctx: dict) -> str:
@@ -101,6 +101,8 @@ def compile_entity_intelligence(entity_id: str, ctx: dict, snapshot_history: lis
         )
 
     lines += ["", "## 3. 证据能够支持哪些结论"]
+    if note := crest_registry_limit(study_ids, ctx):
+        lines.append(f"- **【登记观察】** {note}")
     if parts["verified"]:
         for ft in parts["verified"][:8]:
             ev_ids = ", ".join(fe["evidence_id"] for fe in ft.get("fact_evidences", []))

@@ -1,5 +1,5 @@
 # 庆应义塾大学：当前发布快照
-返回 [SCI-UNIV-08](../entities/SCI-UNIV-08.md)。权威生产基线 `MAN-RUN-E001-B04-REAL-INGEST-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-UNIV-08](../entities/SCI-UNIV-08.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 庆应研究将 iPSC 衍生神经前体细胞用于亚急性 SCI 的早期人体安全性研究。 原干预登记与同队列后续观察分开描述，不重复计算人体队列。
 

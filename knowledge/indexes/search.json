@@ -2582,6 +2582,22 @@
       {
         "match_status": "confirmed",
         "scheme": "NCT",
+        "value": "NCT06540859"
+      }
+    ],
+    "id": "STD-NCT06540859",
+    "kind": "study",
+    "path": "studies/STD-NCT06540859.md",
+    "phase": "NA",
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Spinal Cord Stimulation for Autonomic Recovery in Inpatient Rehabilitation After Acute SCI"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
         "value": "NCT06596629"
       },
       {

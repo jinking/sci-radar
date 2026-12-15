@@ -1,5 +1,5 @@
 # 路易维尔大学：当前发布快照
-返回 [SCI-UNIV-03](../entities/SCI-UNIV-03.md)。权威生产基线 `MAN-RUN-E001-B04-REAL-INGEST-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-UNIV-03](../entities/SCI-UNIV-03.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 慢性 SCI 的硬膜外刺激、站立和任务训练。 研究用不同任务衡量独立站立、踏步和辅助程度。
 

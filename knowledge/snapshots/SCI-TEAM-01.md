@@ -1,5 +1,5 @@
 # 戴建武团队：当前发布快照
-返回 [SCI-TEAM-01](../entities/SCI-TEAM-01.md)。权威生产基线 `MAN-RUN-E001-B04-REAL-INGEST-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-TEAM-01](../entities/SCI-TEAM-01.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 研究损伤微环境和定向组织工程支架，包括 NeuroRegen。 急性和慢性、材料单用与组合干预研究分开记录。
 

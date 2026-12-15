@@ -1,5 +1,5 @@
 # ONWARD Medical：当前发布快照
-返回 [SCI-ENT-02](../entities/SCI-ENT-02.md)。权威生产基线 `MAN-RUN-E001-B04-REAL-INGEST-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-02](../entities/SCI-ENT-02.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 项目组合包括经皮脊髓刺激 ARC-EX、植入刺激 ARC-IM 和研究中的 ARC-BCI。 这些项目分别回答上肢训练、植入式神经调控和跨损伤意图传递问题。
 

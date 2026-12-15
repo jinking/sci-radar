@@ -5,6 +5,11 @@
       "evidence_id": "EVID-K2-375A6509",
       "source_support_status": "直接支持",
       "verified_at": "2026-12-13"
+    },
+    {
+      "evidence_id": "EVID-O001-NCT07907952-20261202",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
     }
   ],
   "fact_id": "FACT-K21-3E874D05",
@@ -24,6 +29,13 @@
         "evidence_id": "EVID-K2-375A6509",
         "raw_availability": "missing",
         "source_access_status": "legacy_url_only",
+        "source_support_status": "直接支持",
+        "source_type": "original_registry"
+      },
+      {
+        "evidence_id": "EVID-O001-NCT07907952-20261202",
+        "raw_availability": "available",
+        "source_access_status": "original_bytes_preserved",
         "source_support_status": "直接支持",
         "source_type": "original_registry"
       }

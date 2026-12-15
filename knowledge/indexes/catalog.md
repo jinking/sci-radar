@@ -172,6 +172,7 @@
 - [CE-STAND: Cervical Epidural STimulation After Neurologic Damage](../studies/STD-NCT06410001.md) · STD-NCT06410001
 - [PRIME Study](../studies/STD-NCT06429735.md) · STD-NCT06429735
 - [Task Practice and Spinal Cord Stimulation](../studies/STD-NCT06494020.md) · STD-NCT06494020
+- [Spinal Cord Stimulation for Autonomic Recovery in Inpatient Rehabilitation After Acute SCI](../studies/STD-NCT06540859.md) · STD-NCT06540859
 - [Nerve Transfers for Restoration of Hand Function in Cervical Spinal Cord Injury: Effects and Influencing Factors](../studies/STD-NCT06596629.md) · STD-NCT06596629
 - [CAN-PRIME Study](../studies/STD-NCT06700304.md) · STD-NCT06700304
 - [CONVOY Study](../studies/STD-NCT06710626.md) · STD-NCT06710626

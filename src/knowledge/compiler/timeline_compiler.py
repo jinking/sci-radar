@@ -2,6 +2,8 @@ def classify_event_nature(ev: dict) -> str:
     ev_type = (ev.get("event_type") or "").lower()
     if ev.get("event_revision", 1) > 1 or "correction" in ev_type or "erratum" in ev_type:
         return "后续纠错/修订 (correction)"
+    if ev.get("time_precision") == "day_publication" and ev.get("study_id") == "STD-NCT07964788" and ev_type == "recruitment_status_change":
+        return "登记公开 (publication)"
     if "plan" in ev_type or "planned" in ev_type or ev.get("verification_status") == "pending" and "计划" in (ev.get("title") or ""):
         return "计划/规划事件 (planned)"
     return "实际发生事件 (actual)"

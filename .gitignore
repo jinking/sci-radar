@@ -45,3 +45,10 @@
 !/src/knowledge/ops.py
 !/src/knowledge/resolver/identity_resolver.py
 !/src/knowledge/store/manifest_manager.py
+
+# Reviewed O001.1 release generator, exact allowlist.
+!/tools/knowledge_release/
+/tools/knowledge_release/*
+!/tools/knowledge_release/project.py
+!/tools/knowledge_release/g11_policy.py
+!/tools/knowledge_release/background.tsv

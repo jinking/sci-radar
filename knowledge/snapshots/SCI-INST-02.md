@@ -1,5 +1,5 @@
 # Roessingh 研究与开发部门：当前发布快照
-返回 [SCI-INST-02](../entities/SCI-INST-02.md)。权威生产基线 `MAN-RUN-E001-B04-REAL-INGEST-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-INST-02](../entities/SCI-INST-02.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 康复研究围绕上肢神经移位与辅助器械。 术后功能恢复时间与辅助器械表现应同时保留各自的评价条件。
 

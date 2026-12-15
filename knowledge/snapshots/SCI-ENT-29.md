@@ -1,5 +1,5 @@
 # 尼普洛：当前发布快照
-返回 [SCI-ENT-29](../entities/SCI-ENT-29.md)。权威生产基线 `MAN-RUN-E001-B04-REAL-INGEST-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-29](../entities/SCI-ENT-29.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 围绕 Stemirac 跟踪细胞治疗和日本监管记录。 临床术语中将神经保护与脊髓结构重建区分。
 
