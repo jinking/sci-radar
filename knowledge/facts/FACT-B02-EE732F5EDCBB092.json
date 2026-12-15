@@ -1,0 +1,42 @@
+{
+  "effective_at": "2026-04",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-DOI-98D531A06B",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-EE732F5EDCBB092",
+  "predicate": "adverse_event_total",
+  "publication_context": {
+    "analysis_set": "18 人安全性分析集",
+    "authoritative_subject": "STD-NCT05054803",
+    "denominator": 18,
+    "limits": [
+      "重度不等于严重（SAE）；80 是事件次数，不是人数或治疗相关 AE。"
+    ],
+    "measurement_conditions": "安慰剂 26 件、活性组 54 件；共 4 件重度涉及 3 人，研究者均判为与治疗无关。",
+    "source_effective_date": "2026-04",
+    "study_ref": "STD-NCT05054803",
+    "timepoint": "权威库未明确或不适用",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-B02-DOI-98D531A06B",
+        "raw_availability": "missing",
+        "source_access_status": "primary_publication_located_review_excerpt",
+        "source_support_status": "直接支持",
+        "source_type": "original_paper"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "STD-NCT05054803",
+  "unit": "事件",
+  "value": 80,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

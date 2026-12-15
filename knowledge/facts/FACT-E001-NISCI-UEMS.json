@@ -1,0 +1,43 @@
+{
+  "effective_at": "2025-01-15",
+  "evidence": [
+    {
+      "evidence_id": "EVID-E001-PMID39706632",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-E001-NISCI-UEMS",
+  "predicate": "efficacy_outcome",
+  "publication_context": {
+    "analysis_set": "全文分析集 FAS",
+    "authoritative_subject": "STD-NCT03935321",
+    "denominator": 126,
+    "limits": [
+      "NISCI 随机对照试验：主要终点未见显著差异；其他分析不能取代主要结局。",
+      "重度与严重事件不混计；无信息时不填补。"
+    ],
+    "measurement_conditions": "主要结局：NG101 对安慰剂，上肢运动评分 UEMS 基线变化的组间比较；置信区间跨 0。",
+    "study_ref": "STD-NCT03935321",
+    "timepoint": "6个月",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-E001-PMID39706632",
+        "raw_availability": "available",
+        "source_access_status": "abstract_only_verified",
+        "source_group": "PUB-PMID39706632",
+        "source_support_status": "直接支持",
+        "source_type": "original_paper"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "STD-NCT03935321",
+  "unit": "UEMS_points",
+  "value": "UEMS change at 6m: 1.37 (95% CI -1.44 to 4.18, no significant difference)",
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

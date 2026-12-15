@@ -1,0 +1,12 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验参与中心",
+  "evidence_access": "limited",
+  "evidence_ids": [
+    "EVID-E001-NCT06817577"
+  ],
+  "from_ref": "SCI-HOS-11",
+  "relation_id": "REL-E001-BAL-SPROUT",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT06817577"
+}

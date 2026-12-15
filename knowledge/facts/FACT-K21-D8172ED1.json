@@ -1,0 +1,13 @@
+{
+  "effective_at": "2026-12-13",
+  "evidence_access": "limited",
+  "fact_id": "FACT-K21-D8172ED1",
+  "predicate": "planned_enrollment",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT07784088",
+  "unit": "participants",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "partially_verified"
+}

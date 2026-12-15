@@ -1,0 +1,19 @@
+{
+  "effective_at": "2025-07-08",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-NCT05870189",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-C717AEA960B714C",
+  "predicate": "lead_sponsor_registered",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT05870189",
+  "unit": "文本",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

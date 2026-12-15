@@ -1,0 +1,9 @@
+{
+  "attribution_status": "verified",
+  "evidence_access": "limited",
+  "from_ref": "STD-CHICTR2500095359",
+  "relation_id": "REL-BSI-ISO-STUDY",
+  "relation_type": "distinct_from",
+  "to_ref": "STD-SHENFU-BSI-GCP-2026",
+  "valid_from": "2026"
+}

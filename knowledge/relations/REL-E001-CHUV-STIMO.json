@@ -1,0 +1,11 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验参与中心",
+  "evidence_ids": [
+    "EVID-E001-NCT02936453"
+  ],
+  "from_ref": "SCI-HOS-12",
+  "relation_id": "REL-E001-CHUV-STIMO",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT02936453"
+}

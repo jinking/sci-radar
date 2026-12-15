@@ -1,0 +1,18 @@
+{
+  "effective_at": "2026-06-03",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-PMID42326828",
+      "source_support_status": "直接支持"
+    }
+  ],
+  "fact_id": "FACT-B02-222D2ABE3D6290D",
+  "predicate": "randomized_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT05870189",
+  "unit": "人",
+  "value_access": "pending_not_projected",
+  "value_state": "numeric_or_text",
+  "verification_status": "pending"
+}

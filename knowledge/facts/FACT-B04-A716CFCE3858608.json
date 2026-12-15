@@ -1,0 +1,18 @@
+{
+  "effective_at": "2026-07-21",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B04-K-PAPER",
+      "source_support_status": "Pending"
+    }
+  ],
+  "fact_id": "FACT-B04-A716CFCE3858608",
+  "predicate": "chronic_sci_efficacy",
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "STD-JRCTA031190228",
+  "unit": "文本",
+  "value_access": "pending_not_projected",
+  "value_state": "Pending",
+  "verification_status": "pending"
+}

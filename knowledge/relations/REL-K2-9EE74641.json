@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "通讯作者所属团队",
+  "evidence_access": "limited",
+  "from_ref": "SCI-HOS-06",
+  "relation_id": "REL-K2-9EE74641",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-SCI-HOS-06-FDU-HS-CEMSN-2026",
+  "valid_from": "2026-12-13"
+}

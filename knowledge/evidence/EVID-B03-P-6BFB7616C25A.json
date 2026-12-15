@@ -1,0 +1,28 @@
+{
+  "access_status": "source_located_excerpt_not_original_bytes",
+  "evidence_id": "EVID-B03-P-6BFB7616C25A",
+  "external_ids": [
+    {
+      "scheme": "DOI",
+      "value": "10.1126/science.abd0380"
+    },
+    {
+      "scheme": "PMCID",
+      "value": "pmc8715714"
+    },
+    {
+      "scheme": "PMID",
+      "value": "34016775"
+    }
+  ],
+  "raw_availability": "missing",
+  "section_tags": [
+    "结果",
+    "方法与试验设计"
+  ],
+  "source_date": "2021-05-21",
+  "source_type": "original_paper",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8715714/",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

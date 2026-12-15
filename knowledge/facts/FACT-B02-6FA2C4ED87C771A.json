@@ -1,0 +1,19 @@
+{
+  "effective_at": "2022-04-22",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-NCT02339233",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-6FA2C4ED87C771A",
+  "predicate": "registry_status_as_of",
+  "revision": 1,
+  "scope": "controlled_registry",
+  "subject_ref": "STD-NCT02339233",
+  "unit": "文本",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

@@ -1,0 +1,43 @@
+{
+  "effective_at": "2025-09-18",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B04-K-JRCT",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B04-78741EC97720041",
+  "predicate": "registry_completion_date",
+  "publication_context": {
+    "analysis_set": "原始库未明确分析集或不适用",
+    "authoritative_subject": "STD-JRCTA031190228",
+    "limits": [
+      "只有早期小样本、开放单臂，无同期随机对照。",
+      "病例轨迹不发布；不能判断慢性 SCI 疗效或排除罕见风险。"
+    ],
+    "measurement_conditions": "权威库未提供可安全发布的具体测量条件",
+    "source_effective_date": "2025-09-18",
+    "study_ref": "STD-JRCTA031190228",
+    "timepoint": "权威库未明确或不适用",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-B04-K-JRCT",
+        "raw_availability": "inaccessible",
+        "source_access_status": "source_located_excerpt_not_original_bytes",
+        "source_group": "REG-JRCTA031190228-V20",
+        "source_support_status": "直接支持",
+        "source_type": "original_registry"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "controlled_registry",
+  "subject_ref": "STD-JRCTA031190228",
+  "unit": "日期",
+  "value": "2024-11-19",
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

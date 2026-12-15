@@ -1,0 +1,16 @@
+{
+  "access_status": "legacy_url_only",
+  "evidence_id": "EVID-K2-82CC0497",
+  "locator": {
+    "figure": "None",
+    "page": "None",
+    "paragraph": "None",
+    "table": "None"
+  },
+  "raw_availability": "missing",
+  "source_date": "2026-12-13",
+  "source_type": "original_registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03521336",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-13"
+}

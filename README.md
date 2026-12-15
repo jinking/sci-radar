@@ -1,16 +1,30 @@
 # SCI Radar
-GitHub 首发候选，仅含经过筛选的工程源码、发布指针与恢复工具。不直接分发 SCI 数据、病例、原始文献、历史审批记录或派生视图。
 
-唯一生产基线：`MAN-RUN-M002-SPROUT-2-V1`；Store Digest 和 ZIP、Manifest SHA-256 见 `production-lock.json`。M002 已独立收官，此 Git 首发候选仍需独立 Review 与所有者另行批准。
+本仓库包含经审阅的工程代码及 `knowledge/` 安全阅读层。当前权威版本是 **B04**：`MAN-RUN-E001-B04-REAL-INGEST-V1`，Store Digest `85a125a4aeda2c33b0edb46b150de0c2edf97bd1f7b077ad3d55ce88e3f36e5e`。
 
-## 从授权 Drive 归档恢复
-需要 Python 3.11+、Git、PyYAML。先用已授权 Google 账号下载 [锁定生产 ZIP](https://drive.google.com/file/d/1FnOKAhuFmTmjEIgQhbGXsUgPBafebXYZ/view)，不要在命令或日志里放令牌。
+- [安全知识目录](knowledge/README.md)及其 [发布 Manifest](knowledge/manifest.yaml) 是来自 B04 的只读安全投影，不是可用来替代 Store 的生产库，不含受限病例、原始资料、内部审核稿及历史审批。
+- `production-lock.json` 和 `PRODUCTION_MANIFEST.yaml` 锁定 B04 的完整权威归档。知识投影发布版本和权威 Store 的版本是两回事。
+- 历史 M002 首发 Tag `MAN-RUN-M002-SPROUT-2-V1` 仍指向 `b1c4cb02089e6921c2ed58f06073a65d8334240c`；它不是当前生产入口，也不随 main 移动。
+
+## 从授权 Drive 归档恢复 B04
+
+需要 Python 3.11+、Git、PyYAML。用有权限的 Google 账号下载 [B04 锁定生产 ZIP](https://drive.google.com/file/d/1mRYjMVskrqi7_CxtVd2ydkRCQ-RBWf_E/view)。该链接不包含登录凭证；不要在命令、配置或日志内放令牌。
+
 ```sh
 python -m pip install -r requirements.txt
-python tools/restore_production.py /path/to/production.zip --output ../sci-radar-restored
-cd ../sci-radar-restored/baseline
-python src/knowledge/cli.py audit --scope full
+python tools/restore_production.py /path/to/B04-production.zip --output ../sci-radar-b04-restored
 ```
-恢复目标必须在 Git 工作树之外且事先不存在。工具核对完整 ZIP、Manifest、拟提交的代码和配置以及恢复后的 Store Digest。只克隆时不要直接运行生产 CLI：带案例回归标识的权威审计模块及旧迁移模块只在受限恢复目录内可用。不要把恢复目录或其派生产物提交到 Git。
 
-首发批准后，`main` 与同名生产 Manifest Tag 应指向同一提交。日常工作用 `feature/*`、`ingest/*` 或 `maintenance/*` 分支。GitHub PR Review **不能**代替 SCI Radar K3 对已核验 ChangeSet 内容哈希的审批与事务。
+恢复目标必须位于 Git 工作树外、事先不存在。入口校验 ZIP 和 Manifest 的 SHA-256、共享代码和配置、独立复算 Store Digest，并在隔离临时目录运行 11 项全量审计；全部通过才交付恢复目录，ZIP 内历史伴随文件也会一并恢复。如需再审计，可在输出目录的 `baseline/` 下运行 `python -B src/knowledge/cli.py audit --scope full`。不要将恢复目录或任何派生产物提交到 Git。
+
+## 恢复历史 M002
+
+使用历史 Tag 的独立工作树，由其中原来的恢复脚本和原版锁文件校验 [M002 历史 ZIP](https://drive.google.com/file/d/1FnOKAhuFmTmjEIgQhbGXsUgPBafebXYZ/view)：
+
+```sh
+git worktree add --detach ../sci-radar-m002-tag MAN-RUN-M002-SPROUT-2-V1
+cd ../sci-radar-m002-tag
+python tools/restore_production.py /path/to/M002-production.zip --output ../sci-radar-m002-restored
+```
+
+GitHub PR 审批不代替 SCI Radar K3 的审批与事务。候选树必须独立验收并获所有者明确批准后才可更新 main。

@@ -1,0 +1,13 @@
+{
+  "access_status": "accessible",
+  "evidence_id": "EVID-E001-NCT02936453",
+  "locator": {
+    "paragraph": "1"
+  },
+  "raw_availability": "available",
+  "source_date": "2026-08-05",
+  "source_type": "original_registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT02936453",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

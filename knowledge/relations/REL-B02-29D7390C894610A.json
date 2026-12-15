@@ -1,0 +1,11 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "联合研究方",
+  "evidence_ids": [
+    "EVID-B02-NCT05054803"
+  ],
+  "from_ref": "SCI-HOS-15",
+  "relation_id": "REL-B02-29D7390C894610A",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT05054803"
+}

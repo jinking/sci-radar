@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "研究主导方",
+  "evidence_access": "limited",
+  "from_ref": "SCI-TEAM-01",
+  "relation_id": "REL-K2-3B2AE396",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-SCI-TEAM-01-CAS-DAIJW-PNAS-2025",
+  "valid_from": "2026-12-13"
+}

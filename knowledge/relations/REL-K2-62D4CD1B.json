@@ -1,0 +1,12 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验申办方",
+  "evidence_ids": [
+    "EVID-K2-29F03F9E"
+  ],
+  "from_ref": "SCI-HOS-04",
+  "relation_id": "REL-K2-62D4CD1B",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT02481440",
+  "valid_from": "2026-12-13"
+}

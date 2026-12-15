@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验参与中心",
+  "evidence_access": "limited",
+  "from_ref": "SCI-HOS-01",
+  "relation_id": "REL-K2-3A9EC208",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-XZDNMGCP001",
+  "valid_from": "2026-12-13"
+}

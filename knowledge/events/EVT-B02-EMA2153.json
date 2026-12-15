@@ -1,0 +1,16 @@
+{
+  "detected_at": "2026-12-14",
+  "event_id": "EVT-B02-EMA2153",
+  "event_type": "regulatory_designation",
+  "evidence_ids": [
+    "EVID-B02-EMA2153"
+  ],
+  "fact_ids": [
+    "FACT-B02-F1CD25B5514C51F"
+  ],
+  "occurred_at": "2019-04-24",
+  "primary_entity_id": "SCI-ENT-31",
+  "time_precision": "day",
+  "title": "EMA 孤儿药资格 EU/3/19/2153（非上市批准）",
+  "verification_status": "pending"
+}

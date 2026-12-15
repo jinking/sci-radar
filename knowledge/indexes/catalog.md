@@ -1,0 +1,231 @@
+# SCI Radar 可同步目录
+
+## 主体
+- [Neuralink](../entities/SCI-ENT-01.md) · SCI-ENT-01
+- [ONWARD Medical](../entities/SCI-ENT-02.md) · SCI-ENT-02
+- [佳量医疗](../entities/SCI-ENT-03.md) · SCI-ENT-03
+- [博睿康医疗](../entities/SCI-ENT-04.md) · SCI-ENT-04
+- [品驰医疗](../entities/SCI-ENT-05.md) · SCI-ENT-05
+- [微灵医疗](../entities/SCI-ENT-06.md) · SCI-ENT-06
+- [智冉医疗](../entities/SCI-ENT-07.md) · SCI-ENT-07
+- [瑞意旭联](../entities/SCI-ENT-08.md) · SCI-ENT-08
+- [瑞神安](../entities/SCI-ENT-09.md) · SCI-ENT-09
+- [神复健行](../entities/SCI-ENT-10.md) · SCI-ENT-10
+- [脑器时代](../entities/SCI-ENT-11.md) · SCI-ENT-11
+- [脑虎科技](../entities/SCI-ENT-12.md) · SCI-ENT-12
+- [芯智达](../entities/SCI-ENT-13.md) · SCI-ENT-13
+- [衷华脑机](../entities/SCI-ENT-14.md) · SCI-ENT-14
+- [阶梯医疗](../entities/SCI-ENT-15.md) · SCI-ENT-15
+- [领创医谷](../entities/SCI-ENT-16.md) · SCI-ENT-16
+- [Amphix Bio](../entities/SCI-ENT-17.md) · SCI-ENT-17
+- [Laboratório Cristália](../entities/SCI-ENT-18.md) · SCI-ENT-18
+- [Matricelf](../entities/SCI-ENT-19.md) · SCI-ENT-19
+- [NervGen Pharma](../entities/SCI-ENT-20.md) · SCI-ENT-20
+- [Sinfatin](../entities/SCI-ENT-21.md) · SCI-ENT-21
+- [StandUp Therapeutics](../entities/SCI-ENT-22.md) · SCI-ENT-22
+- [士泽生物](../entities/SCI-ENT-23.md) · SCI-ENT-23
+- [安集协康](../entities/SCI-ENT-24.md) · SCI-ENT-24
+- [昂赛细胞](../entities/SCI-ENT-25.md) · SCI-ENT-25
+- [智枢医疗](../entities/SCI-ENT-26.md) · SCI-ENT-26
+- [泓宸生物](../entities/SCI-ENT-27.md) · SCI-ENT-27
+- [独步吾奇](../entities/SCI-ENT-28.md) · SCI-ENT-28
+- [尼普洛](../entities/SCI-ENT-29.md) · SCI-ENT-29
+- [依瑞德](../entities/SCI-ENT-30.md) · SCI-ENT-30
+- [Neuroplast](../entities/SCI-ENT-31.md) · SCI-ENT-31
+- [Lineage Cell Therapeutics](../entities/SCI-ENT-32.md) · SCI-ENT-32
+- [加泰罗尼亚血液与组织库](../entities/SCI-ENT-33.md) · SCI-ENT-33
+- [首都医科大学宣武医院](../entities/SCI-HOS-01.md) · SCI-HOS-01
+- [首都医科大学附属北京天坛医院](../entities/SCI-HOS-02.md) · SCI-HOS-02
+- [同济大学附属同济医院](../entities/SCI-HOS-03.md) · SCI-HOS-03
+- [中山大学附属第三医院](../entities/SCI-HOS-04.md) · SCI-HOS-04
+- [浙江大学医学院附属第二医院](../entities/SCI-HOS-05.md) · SCI-HOS-05
+- [复旦大学附属华山医院](../entities/SCI-HOS-06.md) · SCI-HOS-06
+- [中国人民解放军中部战区总医院](../entities/SCI-HOS-07.md) · SCI-HOS-07
+- [武汉大学中南医院](../entities/SCI-HOS-08.md) · SCI-HOS-08
+- [复旦大学附属中山医院](../entities/SCI-HOS-09.md) · SCI-HOS-09
+- [北京清华长庚医院](../entities/SCI-HOS-10.md) · SCI-HOS-10
+- [巴尔格里斯特大学医院](../entities/SCI-HOS-11.md) · SCI-HOS-11
+- [洛桑大学医院](../entities/SCI-HOS-12.md) · SCI-HOS-12
+- [瑞士截瘫中心](../entities/SCI-HOS-13.md) · SCI-HOS-13
+- [梅奥诊所](../entities/SCI-HOS-14.md) · SCI-HOS-14
+- [古特曼神经康复医院](../entities/SCI-HOS-15.md) · SCI-HOS-15
+- [新加坡中央医院](../entities/SCI-HOS-16.md) · SCI-HOS-16
+- [圣保罗大学医学院临床医院](../entities/SCI-HOS-17.md) · SCI-HOS-17
+- [克雷格医院](../entities/SCI-HOS-18.md) · SCI-HOS-18
+- [谢泼德康复中心](../entities/SCI-HOS-19.md) · SCI-HOS-19
+- [罗得岛医院](../entities/SCI-HOS-20.md) · SCI-HOS-20
+- [海德堡大学医院](../entities/SCI-HOS-21.md) · SCI-HOS-21
+- [凯斯勒基金会](../entities/SCI-INST-01.md) · SCI-INST-01
+- [Roessingh 研究与开发部门](../entities/SCI-INST-02.md) · SCI-INST-02
+- [贝勒斯科特与怀特研究所](../entities/SCI-INST-03.md) · SCI-INST-03
+- [KITE 康复研究所](../entities/SCI-INST-04.md) · SCI-INST-04
+- [迈阿密瘫痪治愈项目](../entities/SCI-INST-05.md) · SCI-INST-05
+- [国际脊髓损伤修复研究协作中心](../entities/SCI-INST-06.md) · SCI-INST-06
+- [戴建武团队](../entities/SCI-TEAM-01.md) · SCI-TEAM-01
+- [李晓光团队](../entities/SCI-TEAM-02.md) · SCI-TEAM-02
+- [戎利民团队](../entities/SCI-TEAM-03.md) · SCI-TEAM-03
+- [冯世庆团队](../entities/SCI-TEAM-04.md) · SCI-TEAM-04
+- [洛桑联邦理工学院](../entities/SCI-UNIV-01.md) · SCI-UNIV-01
+- [苏黎世大学](../entities/SCI-UNIV-02.md) · SCI-UNIV-02
+- [路易维尔大学](../entities/SCI-UNIV-03.md) · SCI-UNIV-03
+- [明尼苏达大学](../entities/SCI-UNIV-04.md) · SCI-UNIV-04
+- [曼尼托巴大学](../entities/SCI-UNIV-05.md) · SCI-UNIV-05
+- [匹兹堡大学](../entities/SCI-UNIV-06.md) · SCI-UNIV-06
+- [华盛顿大学（西雅图）](../entities/SCI-UNIV-07.md) · SCI-UNIV-07
+- [庆应义塾大学](../entities/SCI-UNIV-08.md) · SCI-UNIV-08
+
+## 研究
+- [InnoPulse-SCS 慢性疼痛无线脊髓电刺激（非SCI）](../studies/STD-041592DA23.md) · STD-041592DA23
+- [Polilaminina 大鼠脊髓损伤临床前研究](../studies/STD-20643907.md) · STD-20643907
+- [Glial scar and neuroregeneration in chronic SCI (大鼠)](../studies/STD-20672952.md) · STD-20672952
+- [NT3-chitosan enables de novo regeneration in monkeys after SCI (恒河猴)](../studies/STD-29844162.md) · STD-29844162
+- [半侵入硬膜外脑脊接口 (BSI) SCI IIT（2例）](../studies/STD-315065A044.md) · STD-315065A044
+- [NeuroRegen 支架复合自体BMMNCs急性完全性SCI三年研究 (NCT02510365)](../studies/STD-32862715.md) · STD-32862715
+- [Stemirac 探索性临床试验 STR01-03](../studies/STD-33667953.md) · STD-33667953
+- [微环境失衡在脊髓损伤病理机制中的作用综述](../studies/STD-35431607.md) · STD-35431607
+- [Chronic SCI repair by NT3-chitosan after clearance of lesion scar (大鼠)](../studies/STD-35710784.md) · STD-35710784
+- [An Implantable Self-Driven Diaphragm Pacing System Based on MV-TENG (大鼠)](../studies/STD-39120580.md) · STD-39120580
+- [COFUN 子集研究 (Sci Bull 2024)](../studies/STD-39366832.md) · STD-39366832
+- [帕金森病自适应DBS (aDBS)论文](../studies/STD-40488687.md) · STD-40488687
+- [植入式血流动力学稳定系统四项试验汇总论文](../studies/STD-40962906.md) · STD-40962906
+- [共价偶联体外类脊髓组织工程大鼠研究 (Sci Adv 2023)](../studies/STD-40DCE62695.md) · STD-40DCE62695
+- [高密度μECoG小鼠咖啡因皮层动力学研究（非SCI动物）](../studies/STD-41471545.md) · STD-41471545
+- [COFUN 子集研究 (Commun Med 2026)](../studies/STD-42209714.md) · STD-42209714
+- [Clinical trial landscape of cell therapy for SCI (116项综述)](../studies/STD-42477724.md) · STD-42477724
+- [hUC-MSCs transplantation promotes neurological recovery in female mice](../studies/STD-42740831.md) · STD-42740831
+- [Engineering 2026 脊髓损伤前沿综述 (Engineering SCI Landscape Review)](../studies/STD-6D738EFF25.md) · STD-6D738EFF25
+- [“全能一号”fUSI非侵入脑机接口研发与种子轮](../studies/STD-A6BF73E537.md) · STD-A6BF73E537
+- [电针协同有序胶原支架+hsc-NPCs 治疗全横断大鼠](../studies/STD-AC78F639E6.md) · STD-AC78F639E6
+- [昂赛注射用人脐带 MSC I/II 期试验](../studies/STD-AMCELL-CTR20233388.md) · STD-AMCELL-CTR20233388
+- [hUC-MSC 治疗晚期慢性 SCI 研究方案论文](../studies/STD-AMCELL-JBS-2026.md) · STD-AMCELL-JBS-2026
+- [人源性神经干细胞治疗SCI临床研究（同济牵头）](../studies/STD-ANGELL-SCI-2026.md) · STD-ANGELL-SCI-2026
+- [Empower BP (ARC-IM血压管理三盲RCT)](../studies/STD-ARC-IM-HEMO-4TRIALS.md) · STD-ARC-IM-HEMO-4TRIALS
+- [剪纸结构柔性微电极猕猴研究](../studies/STD-B0D5C65B75.md) · STD-B0D5C65B75
+- [硬膜外脑机接口卒中偏瘫 IIT（2例，非SCI）](../studies/STD-BBE9585F61.md) · STD-BBE9585F61
+- [XS228 临床前小鼠有效性与机制研究 (Cell Death Dis 2025)](../studies/STD-C8AE544E2C.md) · STD-C8AE544E2C
+- [神经妥乐平修复脊髓损伤的临床试验](../studies/STD-CHICTR2000031922.md) · STD-CHICTR2000031922
+- [NeuroRegen 支架随机平行对照探索研究](../studies/STD-CHICTR2100043838.md) · STD-CHICTR2100043838
+- [中国急性脊髓损伤标志物队列的建立及应用研究](../studies/STD-CHICTR2200061504.md) · STD-CHICTR2200061504
+- [脑控外骨骼训练治疗脊髓损伤下肢功能RCT (Annals of Neurology 2026)](../studies/STD-CHICTR2300074503.md) · STD-CHICTR2300074503
+- [脊髓重建系统治疗SCI II期临床试验（与华山去重）](../studies/STD-CHICTR2400088393.md) · STD-CHICTR2400088393
+- [神复健行“三合一”微创脑脊接口概念验证临床研究](../studies/STD-CHICTR2500095359.md) · STD-CHICTR2500095359
+- [天坛医院痉挛性肌张力障碍SCS试验](../studies/STD-CHICTR2600116887.md) · STD-CHICTR2600116887
+- [新疆医大/武汉协和/南京医大外部 SCS ChiCTR 研究](../studies/STD-CHICTR2600129416.md) · STD-CHICTR2600129416
+- [北脑脊接口探索性研究(天坛)](../studies/STD-CHICTR2600136733.md) · STD-CHICTR2600136733
+- [Polilaminina 首次人体试点研究 (Spinal Cord 2026)](../studies/STD-CRISTALIA-PILOT-2026.md) · STD-CRISTALIA-PILOT-2026
+- [UC-MSC 儿童 aGvHD 等非 SCI 管线及 3 项备案](../studies/STD-CTR20262408.md) · STD-CTR20262408
+- [NeuroRegen 胶原支架多中心 RCT](../studies/STD-DUBU-RCT-2024.md) · STD-DUBU-RCT-2024
+- [NeuroRegen 支架复合干细胞 66 例长期临床观察](../studies/STD-DUBU-SCLS-2022.md) · STD-DUBU-SCLS-2022
+- [研究标题在此发布层受限](../studies/STD-EB2273CE57.md) · STD-EB2273CE57
+- [An iPSC-derived neural progenitor cell therapy for subacute spinal cord injury](../studies/STD-JRCTA031190228.md) · STD-JRCTA031190228
+- [NewRal 裸鼠C4模型致瘤性与生物分布研究](../studies/STD-MATRICELF-TUMOR-2026.md) · STD-MATRICELF-TUMOR-2026
+- [人源性神经干细胞治疗缺血性卒中研究（非 SCI）](../studies/STD-MR-N-31-2026-000028.md) · STD-MR-N-31-2026-000028
+- [HCXY-001 国家卫健委818号令生物医学新技术备案](../studies/STD-MR-N-42-2026-000011.md) · STD-MR-N-42-2026-000011
+- [Riluzole in Spinal Cord Injury Study](../studies/STD-NCT01597518.md) · STD-NCT01597518
+- [Safety of Autologous Human Schwann Cells (ahSC) in Subjects With Subacute SCI](../studies/STD-NCT01739023.md) · STD-NCT01739023
+- [Cortical Recording and Stimulating Array Brain-Machine Interface](../studies/STD-NCT01894802.md) · STD-NCT01894802
+- [Botox for Neurogenic Detrusor Overactivity and the Prevention of Autonomic Dysreflexia Following SCI](../studies/STD-NCT02298660.md) · STD-NCT02298660
+- [Dose Escalation Study of AST-OPC1 in Spinal Cord Injury](../studies/STD-NCT02302157.md) · STD-NCT02302157
+- [Epi Stim to Facilitate Standing and Stepping](../studies/STD-NCT02339233.md) · STD-NCT02339233
+- [NeuroRegen 支架联合干细胞慢性SCI I期研究](../studies/STD-NCT02352077.md) · STD-NCT02352077
+- [hUC-MSC 单中心前瞻性单臂I/II期研究 (Cytotherapy 2021)](../studies/STD-NCT02481440.md) · STD-NCT02481440
+- [NeuroRegen 支架复合hUC-MSC急性SCI病例研究](../studies/STD-NCT02510365.md) · STD-NCT02510365
+- [Effects of Exoskeleton-Assisted Gait Training on Bone Health and Quality of Life](../studies/STD-NCT02533713.md) · STD-NCT02533713
+- [Spinal Cord Injury Epidural Stimulation](../studies/STD-NCT02592668.md) · STD-NCT02592668
+- [NeuroRegen 支架联合MSC/NSC慢性AIS A I/II期研究](../studies/STD-NCT02688049.md) · STD-NCT02688049
+- [STIMO: Epidural Electrical Simulation With Robot-assisted Rehabilitation in Patients With Spinal Cord Injury](../studies/STD-NCT02936453.md) · STD-NCT02936453
+- [Epidural Stimulation After Neurologic Damage](../studies/STD-NCT03026816.md) · STD-NCT03026816
+- [Transcutaneous Electrical Spinal Stimulation to Restore Upper Extremity Functions in Spinal Cord Injury](../studies/STD-NCT03184792.md) · STD-NCT03184792
+- [Adipose Stem Cells for Traumatic Spinal Cord Injury](../studies/STD-NCT03308565.md) · STD-NCT03308565
+- [Restoration of Reaching and Grasping Function in Individuals With Spinal Cord Injury Using MyndMove® Neuromodulation Therapy](../studies/STD-NCT03439319.md) · STD-NCT03439319
+- [亚急性期hUC-MSC多中心RCT](../studies/STD-NCT03521336.md) · STD-NCT03521336
+- [NISCI: Nogo-A Inhibition in Acute Cervical Spinal Cord Injury (Phase 2b RCT)](../studies/STD-NCT03935321.md) · STD-NCT03935321
+- [Stem Cells in Spinal Cord Injury](../studies/STD-NCT03935724.md) · STD-NCT03935724
+- [Safety Stem Cells in Spinal Cord Injury](../studies/STD-NCT04205019.md) · STD-NCT04205019
+- [Targeted Plasticity Therapy for Upper Limb Rehabilitation in Spinal Cord Injuries](../studies/STD-NCT04288245.md) · STD-NCT04288245
+- [Intelligent Spine Interface, Clinical (ISI-C)](../studies/STD-NCT04302259.md) · STD-NCT04302259
+- [Autologous Adipose Derived Mesenchymal Stem Cells for Spinal Cord Injury Patients](../studies/STD-NCT04520373.md) · STD-NCT04520373
+- [Below the Belt: Non-invasive Neuromodulation to Treat Bladder, Bowel, and Sexual Dysfunction Following Spinal Cord Injury](../studies/STD-NCT04604951.md) · STD-NCT04604951
+- [STIMO-BSI 脑脊接口(ARC-BCI)研究](../studies/STD-NCT04632290.md) · STD-NCT04632290
+- [Up-LIFT ARC-EX 关键试验与论文](../studies/STD-NCT04697472.md) · STD-NCT04697472
+- [The Efficacy of Upper Extremity Wearable Robotic Orthosis on Improving Upper Extremity Motor Function and Activities of Daily Living in Persons With Spinal Cord Injury](../studies/STD-NCT04855812.md) · STD-NCT04855812
+- [Locomotor and Bladder Function in Individuals With Acute Spinal Cord Injury](../studies/STD-NCT04879862.md) · STD-NCT04879862
+- [COFUN 闭环硬膜外脊髓电刺激可行性与安全性研究](../studies/STD-NCT04969042.md) · STD-NCT04969042
+- [STIMO-HEMO 血压调控临床试验](../studies/STD-NCT04994886.md) · STD-NCT04994886
+- [HEMO 血压调控临床试验](../studies/STD-NCT05044923.md) · STD-NCT05044923
+- [Cell Therapy for Chronic Traumatic Cervical Incomplete Spinal Cord Injury](../studies/STD-NCT05054803.md) · STD-NCT05054803
+- [HemON 血压调控临床试验](../studies/STD-NCT05111093.md) · STD-NCT05111093
+- [Dosing of Overground Robotic Gait Training With Functional Outcomes and Neuroplasticity After Spinal Cord Injury](../studies/STD-NCT05218447.md) · STD-NCT05218447
+- [Closed-loop Spinal Stimulation for Restoration of Upper Extremity Function After Spinal Cord Injury](../studies/STD-NCT05267951.md) · STD-NCT05267951
+- [LIFT Home ARC-EX 居家安全性研究](../studies/STD-NCT05284201.md) · STD-NCT05284201
+- [RIMOFATSCI-1 Ⅰ/Ⅱ期交叉试验](../studies/STD-NCT05398913.md) · STD-NCT05398913
+- [RIMOFATSCI-2 Ⅱb期安慰剂对照试验](../studies/STD-NCT05622994.md) · STD-NCT05622994
+- [Clinical Investigation on Feasibility and Usability of the ABLE Exoskeleton Device for Individuals With Spinal Cord Injury to Perform Skills for Home and Community Environments](../studies/STD-NCT05643313.md) · STD-NCT05643313
+- [Spinal Cord Transcutaneous Stimulation Effect on Blood Pressure in Acute Spinal Cord Injury (SCI)](../studies/STD-NCT05731986.md) · STD-NCT05731986
+- [Remotely Delivered Cognitive Multisensory Rehabilitation for Sensory and Motor Recovery After Spinal Cord Injury](../studies/STD-NCT05870189.md) · STD-NCT05870189
+- [NEO植入式硬膜外脑机接口早期探索性临床研究](../studies/STD-NCT05920174.md) · STD-NCT05920174
+- [HemON-NL 血压调控临床试验](../studies/STD-NCT05941819.md) · STD-NCT05941819
+- [CONNECT SCI 1b/2a 期临床试验](../studies/STD-NCT05965700.md) · STD-NCT05965700
+- [Transcutaneous Spinal Cord Stimulation to Promote Walking Recovery After Spinal Cord Injury](../studies/STD-NCT05982171.md) · STD-NCT05982171
+- [Think2Go ARC-BCI 试验](../studies/STD-NCT06243952.md) · STD-NCT06243952
+- [Neuromodulation With Spinal Stimulation Methods](../studies/STD-NCT06272279.md) · STD-NCT06272279
+- [CE-STAND: Cervical Epidural STimulation After Neurologic Damage](../studies/STD-NCT06410001.md) · STD-NCT06410001
+- [PRIME Study](../studies/STD-NCT06429735.md) · STD-NCT06429735
+- [Task Practice and Spinal Cord Stimulation](../studies/STD-NCT06494020.md) · STD-NCT06494020
+- [Nerve Transfers for Restoration of Hand Function in Cervical Spinal Cord Injury: Effects and Influencing Factors](../studies/STD-NCT06596629.md) · STD-NCT06596629
+- [CAN-PRIME Study](../studies/STD-NCT06700304.md) · STD-NCT06700304
+- [CONVOY Study](../studies/STD-NCT06710626.md) · STD-NCT06710626
+- [SPROUT: NG004 in Spinal Cord Injury Patients (FIH Phase 1)](../studies/STD-NCT06817577.md) · STD-NCT06817577
+- [植入式无线记录系统 WRS 早期可行性研究 (NCT06829212)](../studies/STD-NCT06829212.md) · STD-NCT06829212
+- [A Study to Evaluate the Safety of a Delivery Device for Administering LCTOPC1 in Participants With Spinal Cord Injury](../studies/STD-NCT06841770.md) · STD-NCT06841770
+- [研究标题在此发布层受限](../studies/STD-NCT06847295.md) · STD-NCT06847295
+- [SCS-EXS 时序脊髓电刺激联合外骨骼试验 (10例队列试验)](../studies/STD-NCT06881134.md) · STD-NCT06881134
+- [STUP-001 慢性SCI I/IIa期IIT研究](../studies/STD-NCT06922890.md) · STD-NCT06922890
+- [BCI-SCS-EXS 联合干预临床试验](../studies/STD-NCT06939660.md) · STD-NCT06939660
+- [STAIR 无线植入式脑机接口运动康复研究](../studies/STD-NCT06944834.md) · STD-NCT06944834
+- [XS228细胞注射液治疗亚急性期脊髓损伤II期随机双盲安慰剂对照试验](../studies/STD-NCT06974968.md) · STD-NCT06974968
+- [XS228细胞注射液治疗亚急性期脊髓损伤I期临床试验](../studies/STD-NCT06976229.md) · STD-NCT06976229
+- [NEO无线微创植入式脑机接口手部运动功能代偿多中心确证性临床试验](../studies/STD-NCT06990412.md) · STD-NCT06990412
+- [UAE-PRIME Study](../studies/STD-NCT06992596.md) · STD-NCT06992596
+- [GB-PRIME Study](../studies/STD-NCT07127172.md) · STD-NCT07127172
+- [迈阿密大学/ONWARD EMPOWER BP 血压试验（外部隔离）](../studies/STD-NCT07147296.md) · STD-NCT07147296
+- [VOICE Study](../studies/STD-NCT07224256.md) · STD-NCT07224256
+- [EIGER ARC-IM 下肢康复试验](../studies/STD-NCT07234903.md) · STD-NCT07234903
+- [Development of a Novel Strategy to Analyze the Effect on Gait Using Transcutaneous Spinal Current Stimulation in Incomplete Spinal Cord Injured Patients](../studies/STD-NCT07289191.md) · STD-NCT07289191
+- [Home-Based Digital Rehabilitation Program Optimized With Transcutaneous Spinal Cord Stimulation for Upper Limb Functional Enhancement in Tetraplegia (HOPE): A Safety, Efficacy, and Feasibility Study](../studies/STD-NCT07438353.md) · STD-NCT07438353
+- [AI-Powered Closed-Loop Multielectrode Transcutaneous Spinal Cord Stimulation: Real-Time Adjustments for Enhanced Motor Recovery in Spinal Cord Injury (AIM RECOVER)](../studies/STD-NCT07452133.md) · STD-NCT07452133
+- [阶梯医疗 WRS01 无线脑机接口 III 期试验（外部隔离）](../studies/STD-NCT07603752.md) · STD-NCT07603752
+- [Transcutaneous Spinal Electrical Stimulation to Improve Exercise Function After Spinal Cord Injury.](../studies/STD-NCT07692191.md) · STD-NCT07692191
+- [“三全”脑机接口SCI确证性GCP试验](../studies/STD-NCT07720882.md) · STD-NCT07720882
+- [SCS-PSS 卒中后痉挛多中心双盲 RCT（非 SCI）](../studies/STD-NCT07744659.md) · STD-NCT07744659
+- [LEAP Trial (ZR202601)](../studies/STD-NCT07784088.md) · STD-NCT07784088
+- [RESTORE III 期注册性临床试验](../studies/STD-NCT07799532.md) · STD-NCT07799532
+- [SPROUT-2: NG004 in Incomplete Spinal Cord Injury Patients (NG004-SCI-002)](../studies/STD-NCT07840196.md) · STD-NCT07840196
+- [RIMOHANDOPEN 颈段上肢开放试验](../studies/STD-NCT07843108.md) · STD-NCT07843108
+- [AI-Guided Multi-Electrode Transcutaneous Spinal Cord Stimulation for Gait Rehabilitation in People With Spinal Cord Injury or Stroke](../studies/STD-NCT07895888.md) · STD-NCT07895888
+- [经皮脊髓电刺激联合康复治疗 SCI 截瘫](../studies/STD-NCT07907952.md) · STD-NCT07907952
+- [PRIME2 Study](../studies/STD-NCT07929792.md) · STD-NCT07929792
+- [RIMOSTROKE-2 亚急性卒中 II 期试验（非 SCI）](../studies/STD-NCT07941479.md) · STD-NCT07941479
+- [CREST 硬膜外电刺激多中心临床研究](../studies/STD-NCT07964788.md) · STD-NCT07964788
+- [Feasibility of an Intervention Targeting Injustice Appraisals After Spinal Cord Injury](../studies/STD-NCT07979491.md) · STD-NCT07979491
+- [TEMPO-SCI 脑-机-脊髓接口研究](../studies/STD-NCT07980167.md) · STD-NCT07980167
+- [A Study Of Oral Baclofen In Humans With Spinal Cord Injury](../studies/STD-NCT07990125.md) · STD-NCT07990125
+- [Stemirac 上市后使用成绩比较调查 (206登记 / 198安全 / 73 vs 66疗效)](../studies/STD-NIPRO-STEMIRAC-PMS.md) · STD-NIPRO-STEMIRAC-PMS
+- [研究标题在此发布层受限](../studies/STD-PENDING-ZHIMING.md) · STD-PENDING-ZHIMING
+- [研究标题在此发布层受限](../studies/STD-PMID39675019.md) · STD-PMID39675019
+- [人源脊髓类器官(hSCO)体外损伤修复研究](../studies/STD-PMID41673139.md) · STD-PMID41673139
+- [AMFX-100 脊柱融合骨移植替代物（非SCI）](../studies/STD-SCI-ENT-17-AMFX-100-FUSION.md) · STD-SCI-ENT-17-AMFX-100-FUSION
+- [NewRal 248只动物GLP安全性研究](../studies/STD-SCI-ENT-19-MATRICELF-GLP-2026.md) · STD-SCI-ENT-19-MATRICELF-GLP-2026
+- [大鼠挫伤模型12周BBB评分（9.0 vs 5.4）](../studies/STD-SCI-ENT-19-MATRICELF-RAT-2026.md) · STD-SCI-ENT-19-MATRICELF-RAT-2026
+- [CSPG–PTPσ 靶点机制基础研究](../studies/STD-SCI-ENT-20-SHEN-2009-LANG-2015.md) · STD-SCI-ENT-20-SHEN-2009-LANG-2015
+- [STUP-002 帕金森病基因治疗（非SCI）](../studies/STD-SCI-ENT-22-STUP002-PD-2026.md) · STD-SCI-ENT-22-STUP002-PD-2026
+- [WAP 重拾行走计划 (Walk Again Project)](../studies/STD-SCI-HOS-01-WAP-2018.md) · STD-SCI-HOS-01-WAP-2018
+- [经鼻递送 CeMSN@VK 纳米酶修复脊髓损伤基础研究](../studies/STD-SCI-HOS-06-FDU-HS-CEMSN-2026.md) · STD-SCI-HOS-06-FDU-HS-CEMSN-2026
+- [神经外科宋健团队 SCS 混合病种临床研究](../studies/STD-SCI-HOS-07-2025-017-01.md) · STD-SCI-HOS-07-2025-017-01
+- [hUC-MSC 多次鞘内注射治疗亚急性 SCI IIT](../studies/STD-SCI-HOS-07-ZBZZ-MSC-IIT-2026.md) · STD-SCI-HOS-07-ZBZZ-MSC-IIT-2026
+- [灵长类脊髓单细胞图谱与星形胶质细胞转分化 (PNAS 2025)](../studies/STD-SCI-TEAM-01-CAS-DAIJW-PNAS-2025.md) · STD-SCI-TEAM-01-CAS-DAIJW-PNAS-2025
+- [神复健行“三合一”脑脊接口全国多中心注册临床试验 (GCP)](../studies/STD-SHENFU-BSI-GCP-2026.md) · STD-SHENFU-BSI-GCP-2026
+- [北脑一号 GCP 多中心试验](../studies/STD-XZDNMGCP001.md) · STD-XZDNMGCP001
+- [汉脑·知行 武汉大学中南医院临床落地](../studies/STD-YIRUIDE-ZN-2026.md) · STD-YIRUIDE-ZN-2026
+- [研究标题在此发布层受限](../studies/STD-ZBZ-ZH-2026.md) · STD-ZBZ-ZH-2026
+- [研究标题在此发布层受限](../studies/STD-ZJU2-EES-2025.md) · STD-ZJU2-EES-2025

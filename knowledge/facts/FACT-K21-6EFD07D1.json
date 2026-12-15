@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026-12-13",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K2-19746180",
+      "source_support_status": "Pending",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-K21-6EFD07D1",
+  "predicate": "planned_enrollment",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT07720882",
+  "unit": "participants",
+  "value_access": "withheld_no_affirmative_value_support",
+  "value_state": "numeric_or_text",
+  "verification_status": "partially_verified"
+}

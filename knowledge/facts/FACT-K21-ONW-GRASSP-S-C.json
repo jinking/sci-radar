@@ -1,0 +1,44 @@
+{
+  "effective_at": "2024",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K2-C210CB4F",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-K21-ONW-GRASSP-S-C",
+  "predicate": "grassp_s_change",
+  "publication_context": {
+    "analysis_set": "Up-LIFT/ARC-EX 论文疗效队列；原始档案记录 65 入组、60 完成",
+    "authoritative_subject": "SCI-ENT-02",
+    "denominator": 60,
+    "limits": [
+      "不比较同期随机对照；只描述所报告队列与试验流程。",
+      "不把旧语义键中的内部标签当分母；不外推至所有 SCI 人群、ARC-IM、ARC-BCI 或 LIFT Home。"
+    ],
+    "measurement_conditions": "GRASSP 力量分量平均较基线变化。 治疗师监督；先标准化康复，后叠加经皮刺激，以自身阶段作比较。",
+    "study_ref": "STD-NCT04697472",
+    "timepoint": "论文的干预阶段结局；来源于 2024 年论文，不是 2024 年某日的测量",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-K2-C210CB4F",
+        "locator": "PMC11108781：表2及正文",
+        "raw_availability": "missing",
+        "source_access_status": "legacy_url_only",
+        "source_group": "PUB-PMID38769431",
+        "source_support_status": "直接支持",
+        "source_type": "original_paper"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "SCI-ENT-02",
+  "unit": "points",
+  "value": 2.8,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

@@ -1,0 +1,47 @@
+{
+  "effective_at": "2026-10-23",
+  "evidence": [
+    {
+      "evidence_id": "EVID-M002-NCT07840196",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    },
+    {
+      "evidence_id": "EVID-M002-NOVAGO-SPROUT",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-M002-SPROUT2-PHASE",
+  "predicate": "clinical_stage",
+  "publication_context": {
+    "analysis_set": "不适用（试验阶段标签）",
+    "authoritative_subject": "STD-NCT07840196",
+    "limits": [
+      "仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。"
+    ],
+    "measurement_conditions": "注册 Phase 1；申办方使用 Phase 1b。两个来源在同一研究下，不代表实际临床转期。",
+    "registry_version": "2026-10-23",
+    "study_ref": "STD-NCT07840196",
+    "timepoint": "登记版本日 2026-10-23；申办方公开页日期未核实",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-M002-NCT07840196",
+        "raw_availability": "available",
+        "source_access_status": "accessible",
+        "source_group": "REG-NCT07840196-2026-10-23",
+        "source_support_status": "直接支持",
+        "source_type": "original_registry"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "STD-NCT07840196",
+  "unit": "unitless",
+  "value": "Phase 1（注册 PHASE1；申办方细分 Phase 1b）",
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

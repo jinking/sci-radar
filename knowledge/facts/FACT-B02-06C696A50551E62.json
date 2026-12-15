@@ -1,0 +1,41 @@
+{
+  "effective_at": "2026-03-05",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-NCT07452133",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-06C696A50551E62",
+  "predicate": "primary_endpoint_1_registered",
+  "publication_context": {
+    "analysis_set": "注册方案，不是已观察结果",
+    "authoritative_subject": "STD-NCT07452133",
+    "limits": [
+      "仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。"
+    ],
+    "measurement_conditions": "登记终点安全分类；如无具体条件，仅保留来源定位。",
+    "study_ref": "STD-NCT07452133",
+    "timepoint": "2 week",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-B02-NCT07452133",
+        "raw_availability": "available",
+        "source_access_status": "official_api_full_json",
+        "source_support_status": "直接支持",
+        "source_type": "original_registry"
+      }
+    ]
+  },
+  "revision": 1,
+  "scheduled_window": "2 week",
+  "scope": "controlled_registry",
+  "subject_ref": "STD-NCT07452133",
+  "unit": "文本",
+  "value": "步行/步态功能",
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

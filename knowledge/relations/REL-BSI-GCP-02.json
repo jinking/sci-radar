@@ -1,0 +1,10 @@
+{
+  "attribution_status": "pending",
+  "entity_role": "临床试验参与中心",
+  "evidence_access": "limited",
+  "from_ref": "SCI-HOS-06",
+  "relation_id": "REL-BSI-GCP-02",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-SHENFU-BSI-GCP-2026",
+  "valid_from": "2026"
+}

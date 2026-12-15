@@ -7,6 +7,8 @@ import os
 from pathlib import Path
 import shutil
 import stat
+import subprocess
+import sys
 import tempfile
 import zipfile
 import yaml
@@ -23,6 +25,28 @@ def digest(store):
             h.update(rel.encode("utf-8"))
             h.update(p.read_bytes())
     return h.hexdigest()
+
+def verify_full_audit(root):
+    baseline = root / "baseline"
+    run = subprocess.run(
+        [sys.executable, "-I", "-B", str(baseline / "src/knowledge/cli.py"),
+         "audit", "--scope", "full"],
+        cwd=baseline, capture_output=True, text=True, check=False,
+    )
+    # Do not dump raw output: it may contain restricted records if an audit fails.
+    if run.returncode:
+        raise SystemExit("Full production audit failed; nothing restored.")
+    try:
+        report = json.loads(run.stdout)
+        checks = report["checks"]
+        names = [row["check"] for row in checks]
+        passed = all(row["passed"] is True for row in checks)
+    except (KeyError, TypeError, ValueError):
+        raise SystemExit("Invalid full audit result; nothing restored.")
+    if report.get("status") != "PASSED" or len(names) != 11 or len(set(names)) != 11 or not passed:
+        raise SystemExit("Expected 11/11 full production checks; nothing restored.")
+    return {"scope": "full", "status": "PASSED", "passed_checks": len(names),
+            "check_names": names}
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -61,6 +85,10 @@ def main():
                 seen.add(key)
                 if not info.is_dir():
                     files.append(info)
+            baseline_count = sum(row.filename.startswith("baseline/") for row in files)
+            if (len(files), baseline_count) != (lock["archive_file_count"], lock["baseline_file_count"]):
+                raise SystemExit("Archive inventory differs from the production lock; nothing restored.")
+            compared = 0
             for section in ("src", "config"):
                 for f in sorted((ROOT/section).rglob("*")):
                     if not f.is_file() or "__pycache__" in f.parts or f.suffix == ".pyc":
@@ -68,6 +96,9 @@ def main():
                     logical = f.relative_to(ROOT).as_posix()
                     if f.is_symlink() or f.read_bytes() != z.read("baseline/" + logical):
                         raise SystemExit("Git code/config differs from exact archive: " + logical)
+                    compared += 1
+            if not compared:
+                raise SystemExit("Missing repository code/config to verify; nothing restored.")
             stage = Path(tempfile.mkdtemp(prefix=".sci-restore-", dir=out.parent))
             try:
                 stage.chmod(0o700)
@@ -79,6 +110,10 @@ def main():
                     f.chmod(0o600)
                 if digest(stage/"baseline/store") != lock["store_digest"]:
                     raise SystemExit("Restored Store Digest differs; nothing published.")
+                audit = verify_full_audit(stage)
+                # The read-only audit must not have mutated the authoritative Store.
+                if digest(stage/"baseline/store") != lock["store_digest"]:
+                    raise SystemExit("Authoritative Store changed during validation; nothing restored.")
                 if out.exists() or out.is_symlink():
                     raise SystemExit("Do not overwrite existing output.")
                 os.rename(stage, out)
@@ -86,7 +121,10 @@ def main():
                 if stage.exists():
                     shutil.rmtree(stage)
     print(json.dumps({"manifest_id": meta["manifest_id"], "store_digest": meta["store_digest"],
-                      "restored_archive_members": len(files), "store_counts": meta["store_counts"],
+                      "restored_archive_members": len(files), "restored_baseline_files": baseline_count,
+                      "restored_archive_companions": len(files) - baseline_count,
+                      "matched_repository_code_config_files": compared,
+                      "full_audit": audit, "store_counts": meta["store_counts"],
                       "git_checkout_untouched": True}, ensure_ascii=False))
 if __name__ == "__main__":
     main()

@@ -1,0 +1,18 @@
+{
+  "claims": [
+    {
+      "source_type": "regulatory_file",
+      "status": "disputed_not_authoritative"
+    },
+    {
+      "source_type": "regulatory_file",
+      "status": "disputed_not_authoritative"
+    }
+  ],
+  "conflict_field": "efficacy_analysis_count",
+  "conflict_id": "CONF-NIPRO-PMS-EFFICACY-001",
+  "evidence_access": "limited",
+  "reviewed_at": "2026-12-13",
+  "status": "open",
+  "target_ref": "STD-NIPRO-STEMIRAC-PMS"
+}

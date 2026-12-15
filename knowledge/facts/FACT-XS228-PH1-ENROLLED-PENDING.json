@@ -1,0 +1,19 @@
+{
+  "effective_at": "2025",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K1-NCT06976229",
+      "source_support_status": "Pending",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-XS228-PH1-ENROLLED-PENDING",
+  "predicate": "enrolled_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT06976229",
+  "unit": "participants",
+  "value_access": "pending_not_projected",
+  "value_state": "Pending",
+  "verification_status": "pending"
+}

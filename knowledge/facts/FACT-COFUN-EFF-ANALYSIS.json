@@ -1,0 +1,13 @@
+{
+  "effective_at": "2026-05-29",
+  "evidence_access": "limited",
+  "fact_id": "FACT-COFUN-EFF-ANALYSIS",
+  "predicate": "efficacy_analysis_count",
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "STD-NCT04969042",
+  "unit": "participants",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

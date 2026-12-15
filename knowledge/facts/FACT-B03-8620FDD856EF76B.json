@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026-04",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-DOI-98D531A06B",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-8620FDD856EF76B",
+  "predicate": "investigational_material_provider",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT05054803",
+  "unit": "文本",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

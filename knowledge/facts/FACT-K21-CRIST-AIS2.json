@@ -1,0 +1,40 @@
+{
+  "effective_at": "2026",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K2-E7CE9BAE",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-K21-CRIST-AIS2",
+  "predicate": "ais_improvement_ge2_count",
+  "publication_context": {
+    "analysis_set": "疗效分析集",
+    "authoritative_subject": "SCI-ENT-18",
+    "limits": [
+      "主体归属不表示所有项目的普遍结果；未明确研究归属时不得外推。"
+    ],
+    "measurement_conditions": "权威库未提供可安全发布的具体测量条件",
+    "source_effective_date": "2026",
+    "timepoint": "权威库未明确或不适用",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-K2-E7CE9BAE",
+        "raw_availability": "missing",
+        "source_access_status": "legacy_url_only",
+        "source_support_status": "直接支持",
+        "source_type": "original_paper"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "SCI-ENT-18",
+  "unit": "participants",
+  "value": 6,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

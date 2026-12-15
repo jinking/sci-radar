@@ -1,0 +1,20 @@
+{
+  "detected_at": "2026-12-14",
+  "event_id": "EVT-B02-NCT02339233-PUBLICATION",
+  "event_type": "publication",
+  "evidence_ids": [
+    "EVID-B02-PMID30247091"
+  ],
+  "fact_ids": [
+    "FACT-B02-15C6F8C3732101A",
+    "FACT-B02-2AACDDF9A27F7EB",
+    "FACT-B02-E3725FC995B22CE",
+    "FACT-B02-EADF8845521F008"
+  ],
+  "occurred_at": "2018-09-24",
+  "primary_entity_id": "SCI-UNIV-03",
+  "study_id": "STD-NCT02339233",
+  "time_precision": "day_publication",
+  "title": "研究/监管事项（见类型与安全证据）",
+  "verification_status": "pending"
+}

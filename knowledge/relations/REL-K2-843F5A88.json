@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "产品研发方",
+  "evidence_access": "limited",
+  "from_ref": "SCI-ENT-19",
+  "relation_id": "REL-K2-843F5A88",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-SCI-ENT-19-MATRICELF-RAT-2026",
+  "valid_from": "2026-12-13"
+}

@@ -1,0 +1,12 @@
+{
+  "attribution_status": "pending",
+  "entity_role": "归属待核验",
+  "evidence_ids": [
+    "EVID-K2-709CF30E"
+  ],
+  "from_ref": "SCI-ENT-18",
+  "relation_id": "REL-K2-5CA406C7",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-CRISTALIA-PILOT-2026",
+  "valid_from": "2026-12-13"
+}

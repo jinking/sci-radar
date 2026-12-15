@@ -1,0 +1,41 @@
+{
+  "effective_at": "2017-11-01",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-24DEF34F8920",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-380A4B3A19B189C",
+  "predicate": "treated_count",
+  "publication_context": {
+    "analysis_set": "接受干预者",
+    "authoritative_subject": "STD-NCT01739023",
+    "limits": [
+      "仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。"
+    ],
+    "measurement_conditions": "接受干预者",
+    "source_effective_date": "2017-11-01",
+    "study_ref": "STD-NCT01739023",
+    "timepoint": "权威库未明确或不适用",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-B03-P-24DEF34F8920",
+        "raw_availability": "missing",
+        "source_access_status": "source_located_excerpt_not_original_bytes",
+        "source_support_status": "直接支持",
+        "source_type": "original_paper"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT01739023",
+  "unit": "participants",
+  "value": 6,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

@@ -1,0 +1,16 @@
+{
+  "access_status": "abstract_only_verified",
+  "evidence_id": "EVID-E001-PMID35132264",
+  "locator": {
+    "paragraph": "1"
+  },
+  "raw_availability": "available",
+  "section_tags": [
+    "摘要"
+  ],
+  "source_date": "2022-02-07",
+  "source_type": "original_paper",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/35132264/",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

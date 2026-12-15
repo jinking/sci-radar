@@ -1,0 +1,13 @@
+{
+  "detected_at": "2026-12-13",
+  "event_id": "EVT-K21-C721B289",
+  "event_type": "product_or_policy_event",
+  "evidence_ids": [
+    "EVID-K2-5385832E"
+  ],
+  "occurred_at": "2026-12-13",
+  "primary_entity_id": "SCI-ENT-15",
+  "time_precision": "day",
+  "title": "分布式无线神经记录ASIC硬件论文（非SCI临床）",
+  "verification_status": "isolated_non_sci"
+}

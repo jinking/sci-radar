@@ -1,0 +1,41 @@
+{
+  "effective_at": "2025-09-22",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-A16A20A34F68",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-D2AC8CD07464D23",
+  "predicate": "interim_implanted_count",
+  "publication_context": {
+    "analysis_set": "原始库未明确分析集或不适用",
+    "authoritative_subject": "STD-NCT06847295",
+    "limits": [
+      "仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。"
+    ],
+    "measurement_conditions": "权威库未提供可安全发布的具体测量条件",
+    "source_effective_date": "2025-09-22",
+    "study_ref": "STD-NCT06847295",
+    "timepoint": "权威库未明确或不适用",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-B03-P-A16A20A34F68",
+        "raw_availability": "missing",
+        "source_access_status": "source_located_excerpt_not_original_bytes",
+        "source_support_status": "直接支持",
+        "source_type": "original_paper"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT06847295",
+  "unit": "人",
+  "value": 5,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}
