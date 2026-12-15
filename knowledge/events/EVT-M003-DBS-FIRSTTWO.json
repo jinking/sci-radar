@@ -1,0 +1,19 @@
+{
+  "detected_at": "2026-12-15",
+  "event_id": "EVT-M003-DBS-FIRSTTWO",
+  "event_type": "publication",
+  "evidence_ids": [
+    "EVID-M003-HOFER-40927915"
+  ],
+  "fact_ids": [
+    "FACT-M003-DBS-FIRSTTWO",
+    "FACT-M003-DBS-OFF6MWT",
+    "FACT-M003-DBS-SAE"
+  ],
+  "occurred_at": "2025-09-10",
+  "primary_entity_id": "SCI-HOS-11",
+  "study_id": "STD-NCT03053791",
+  "time_precision": "day_publication",
+  "title": "DBS-SCI 首两例论文在线发表（2026年1月刊；不是试验结题）",
+  "verification_status": "pending"
+}

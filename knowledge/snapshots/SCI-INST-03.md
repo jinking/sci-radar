@@ -1,5 +1,5 @@
 # 贝勒斯科特与怀特研究所：当前发布快照
-返回 [SCI-INST-03](../entities/SCI-INST-03.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-INST-03](../entities/SCI-INST-03.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 研究涵盖闭环迷走神经刺激配合上肢康复与住院步态训练。 刺激安全性和行走、上肢任务功能为独立终点。
 

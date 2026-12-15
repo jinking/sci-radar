@@ -1,5 +1,5 @@
 # 匹兹堡大学：当前发布快照
-返回 [SCI-UNIV-06](../entities/SCI-UNIV-06.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-UNIV-06](../entities/SCI-UNIV-06.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 双向侵入式接口研究把上肢神经假体与体感刺激反馈结合。 比较带与不带反馈的任务表现时需保留实验条件。
 

@@ -1,5 +1,5 @@
 # Laboratório Cristália：当前发布快照
-返回 [SCI-ENT-18](../entities/SCI-ENT-18.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-18](../entities/SCI-ENT-18.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 追踪聚层粘连蛋白的脊髓再生生物材料研究。 区分大学学术试点与企业产业研发和临床项目；来源不能互证归属。
 

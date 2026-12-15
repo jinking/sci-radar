@@ -1,5 +1,5 @@
 # 戎利民团队：当前发布快照
-返回 [SCI-TEAM-03](../entities/SCI-TEAM-03.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-TEAM-03](../entities/SCI-TEAM-03.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 并行细胞移植和脑控外骨骼康复工程研究。 团队、所在医院与产品研发方的贡献分别记在关系统计。
 

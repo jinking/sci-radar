@@ -1,6 +1,6 @@
 # SCI Radar 知识发布层
 
-只读安全投影；不等于权威 Store，不承载 K3 审批，不提供个体临床决策。输入：`MAN-RUN-O001-1-CREST-TEMPORAL-V1`。
+只读安全投影；不等于权威 Store，不承载 K3 审批，不提供个体临床决策。输入：`MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。
 
 - [浏览全部公开投影](indexes/catalog.md) · [搜索索引](indexes/search.json) · [事实核验状态索引](indexes/fact_status.json)
 - [发布清单](manifest.yaml)。受限内容可能未投影，不凭接近或相似的登记号推断个体关联。

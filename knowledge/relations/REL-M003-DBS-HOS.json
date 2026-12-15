@@ -1,0 +1,12 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验参与中心",
+  "evidence_ids": [
+    "EVID-M003-HOFER-40927915",
+    "EVID-M003-NCT03053791"
+  ],
+  "from_ref": "SCI-HOS-11",
+  "relation_id": "REL-M003-DBS-HOS",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT03053791"
+}

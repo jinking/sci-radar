@@ -11,6 +11,7 @@
 
 ## 04 管线与研究进展
 - [STIMO: Epidural Electrical Simulation With Robot-assisted Rehabilitation in Patients With Spinal Cord Injury](../studies/STD-NCT02936453.md)：NR，Completed；planned：未投影；enrolled：12；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
+- [DBS-SCI：中脑楔形核深部脑刺激辅助不完全性脊髓损伤步态训练](../studies/STD-NCT03053791.md)：NA（临床试验注册字段），RECRUITING（登记 2026-05-29；未作实时站点确认）；planned：5；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [NISCI: Nogo-A Inhibition in Acute Cervical Spinal Cord Injury (Phase 2b RCT)](../studies/STD-NCT03935321.md)：Phase 2b，Completed；planned：未投影；enrolled：129；treated：未投影；completed：未投影；efficacy_analysis：126；safety_analysis：未投影。
 - [SPROUT: NG004 in Spinal Cord Injury Patients (FIH Phase 1)](../studies/STD-NCT06817577.md)：Phase 1，Active, not recruiting；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 
@@ -32,6 +33,10 @@
 - [FACT-E001-STIMO-COMPLETION](../facts/FACT-E001-STIMO-COMPLETION.json) · `actual_completion_date`：2026-07-01 date。核验：`verified`；证据：[EVID-E001-NCT02936453](../evidence/EVID-E001-NCT02936453.json)。 研究：[STD-NCT02936453](../studies/STD-NCT02936453.md)；分析集：原始库未明确分析集或不适用；时间点：权威库未明确或不适用；测量：权威库未提供可安全发布的具体测量条件。仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。
 - [FACT-E001-STIMO-ENROLLED](../facts/FACT-E001-STIMO-ENROLLED.json) · `enrolled_count`：12 participants。核验：`verified`；证据：[EVID-E001-NCT02936453](../evidence/EVID-E001-NCT02936453.json)。 研究：[STD-NCT02936453](../studies/STD-NCT02936453.md)；分析集：已入组，不等于治疗或分析集；时间点：权威库未明确或不适用；测量：已入组，不等于治疗或分析集。仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。
 - [FACT-E001-STIMO-UPDATE](../facts/FACT-E001-STIMO-UPDATE.json) · `registry_last_update_date`：2026-08-05 date。核验：`verified`；证据：[EVID-E001-NCT02936453](../evidence/EVID-E001-NCT02936453.json)。 研究：[STD-NCT02936453](../studies/STD-NCT02936453.md)；分析集：登记级字段，不是分析集；时间点：权威库未明确或不适用；测量：依谓词区分登记状态、开始、完成或结果公布；不能互代为论文发表日期。。仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。
+- [FACT-M003-DBS-FIRSTTWO](../facts/FACT-M003-DBS-FIRSTTWO.json) · `preliminary_publication_sample_size`：值未同步；不能作结论 participants。核验：`verified`；证据：[EVID-M003-HOFER-40927915](../evidence/EVID-M003-HOFER-40927915.json)。
+- [FACT-M003-DBS-OFF6MWT](../facts/FACT-M003-DBS-OFF6MWT.json) · `preliminary_6m_off_6mwt_target_count`：2 participants。核验：`verified`；证据：[EVID-M003-HOFER-40927915](../evidence/EVID-M003-HOFER-40927915.json)。 研究：[STD-NCT03053791](../studies/STD-NCT03053791.md)；分析集：原始库未明确分析集或不适用；时间点：权威库未明确或不适用；测量：权威库未提供可安全发布的具体测量条件。仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。
+- [FACT-M003-DBS-PLAN](../facts/FACT-M003-DBS-PLAN.json) · `planned_enrollment`：5 participants。核验：`verified`；证据：[EVID-M003-NCT03053791](../evidence/EVID-M003-NCT03053791.json)。 研究：[STD-NCT03053791](../studies/STD-NCT03053791.md)；分析集：计划入组，不是实际人数；时间点：权威库未明确或不适用；测量：计划入组，不是实际人数。仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。
+- [FACT-M003-DBS-SAE](../facts/FACT-M003-DBS-SAE.json) · `preliminary_publication_serious_ae_count`：0 events。核验：`verified`；证据：[EVID-M003-HOFER-40927915](../evidence/EVID-M003-HOFER-40927915.json)。 研究：[STD-NCT03053791](../studies/STD-NCT03053791.md)；分析集：原始库未明确分析集或不适用；时间点：权威库未明确或不适用；测量：权威库未提供可安全发布的具体测量条件。仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。
 
 ### 待核验（不作为事实值使用）
 - 无可同步记录。
@@ -40,7 +45,7 @@
 - 无可同步记录。
 
 ## 07 关键来源定位
-[EVID-E001-NCT02936453](../evidence/EVID-E001-NCT02936453.json)、[EVID-E001-NCT03935321](../evidence/EVID-E001-NCT03935321.json)、[EVID-E001-NCT06817577](../evidence/EVID-E001-NCT06817577.json)、[EVID-E001-PMID39706632](../evidence/EVID-E001-PMID39706632.json)。不发布论文全文、患者相关证据或内部核验稿。
+[EVID-E001-NCT02936453](../evidence/EVID-E001-NCT02936453.json)、[EVID-E001-NCT03935321](../evidence/EVID-E001-NCT03935321.json)、[EVID-E001-NCT06817577](../evidence/EVID-E001-NCT06817577.json)、[EVID-E001-PMID39706632](../evidence/EVID-E001-PMID39706632.json)、[EVID-M003-HOFER-40927915](../evidence/EVID-M003-HOFER-40927915.json)、[EVID-M003-NCT03053791](../evidence/EVID-M003-NCT03053791.json)。不发布论文全文、患者相关证据或内部核验稿。
 
 ## 08 时间线
 [事件时间线](../timelines/SCI-HOS-11.md) · [当前发布快照](../snapshots/SCI-HOS-11.md)。来源更新 2026-12-14T11:27:53Z；最近核验 2026-12-14。
@@ -57,4 +62,5 @@
 ## 12 研究归属
 - [REL-E001-BAL-NISCI](../relations/REL-E001-BAL-NISCI.json) · [STD-NCT03935321](../studies/STD-NCT03935321.md) · 临床试验参与中心 · `verified`
 - [REL-E001-BAL-SPROUT](../relations/REL-E001-BAL-SPROUT.json) · [STD-NCT06817577](../studies/STD-NCT06817577.md) · 临床试验参与中心 · `verified`
-- [REL-E001-BAL-STIMO](../relations/REL-E001-BAL-STIMO.json) · [STD-NCT02936453](../studies/STD-NCT02936453.md) · 研究负责人 · `verified`。同一 Study 共享，角色不等于独立队列。
+- [REL-E001-BAL-STIMO](../relations/REL-E001-BAL-STIMO.json) · [STD-NCT02936453](../studies/STD-NCT02936453.md) · 研究负责人 · `verified`
+- [REL-M003-DBS-HOS](../relations/REL-M003-DBS-HOS.json) · [STD-NCT03053791](../studies/STD-NCT03053791.md) · 临床试验参与中心 · `verified`。同一 Study 共享，角色不等于独立队列。

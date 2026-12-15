@@ -1,5 +1,5 @@
 # Matricelf：当前发布快照
-返回 [SCI-ENT-19](../entities/SCI-ENT-19.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-19](../entities/SCI-ENT-19.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 研究自体工程化神经组织用于损伤缺损区的桥接。 细胞与组织工程共同构成候选平台，转化里程碑与产品验证分开。
 

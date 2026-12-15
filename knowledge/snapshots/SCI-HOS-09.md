@@ -1,5 +1,5 @@
 # 复旦大学附属中山医院：当前发布快照
-返回 [SCI-HOS-09](../entities/SCI-HOS-09.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-HOS-09](../entities/SCI-HOS-09.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 关注脑脊接口项目的医院实施与临床随访。 数字旁路的设备依赖性与脱机改善需要分别记录。
 

@@ -46,10 +46,11 @@ COHORT_N={'planned_enrollment','screened_count','enrolled_count','treated_count'
 PHASE_IDS={'publication_phase_label','registry_phase_label','clinical_stage','concurrent_comparator','efficacy_outcome','primary_outcome_between_group_difference','between_group_efficacy','long_term_oncologic_observation'}
 DATE_IDS={'actual_completion_date','registry_completion_date','registry_last_update_date','registry_primary_completion','registry_reported_research_start','registry_results_posting_date','registry_study_completion','registry_study_start'}
 ROLE={'临床试验参与中心','临床试验申办方','产品研发方','联合研究方','外部参考研究','研究主导方','通讯作者所属团队','归属待核验','研究负责人','技术授权方'}
+RELATION_LABELS={'technical_predecessor_distinct_trial':'技术前序（独立试验）','technical_successor_distinct_trial':'技术后续（独立试验）'}
 PUBT={'original_registry','original_paper','regulatory_file','institutional_announcement','preprint'}
 PFIELDS={
  'entities':'entity_id entity_type canonical_name_zh canonical_name_en aliases external_ids country_region baseline_ref technology_tags lifecycle_status source_updated_at last_verified_at last_event_at organization_scope legal_name_original parent_organization',
- 'studies':'study_id study_type title external_ids related_study_ids identity_status condition population design interventions sample_size status fact_ids event_ids endpoints',
+ 'studies':'study_id study_type title external_ids related_study_ids related_study_links identity_status condition population design interventions sample_size status fact_ids event_ids endpoints',
  'facts':'fact_id revision subject_ref predicate value value_state unit context effective_at verification_status fact_evidences measurement_conditions',
  'evidence':'evidence_id raw_availability source_url source_type source_date locator access_status verified_at external_ids content_evidence_type',
  'relations':'relation_id from_ref to_ref relation_type entity_role evidence_ids attribution_status valid_from valid_to source_original_label source_locator source_version locator role_boundary',
@@ -59,7 +60,7 @@ PFIELDS={
 }
 STRICT={
  'entities':{'external_ids':{'scheme','value','match_status'},'baseline_ref':{'version'}},
- 'studies':{'external_ids':{'scheme','value','match_status'},'population':{'species','injury_stage','ais','neurological_level'},'design':{'phase','allocation','masking','comparator','intervention_model','interventionModel'},'sample_size':{'planned','enrolled','treated','completed','efficacy_analysis','safety_analysis'},'status':{'registered','recruitment','results'}},
+ 'studies':{'external_ids':{'scheme','value','match_status'},'related_study_links':{'study_id','relation'},'population':{'species','injury_stage','ais','neurological_level'},'design':{'phase','allocation','masking','comparator','intervention_model','interventionModel'},'sample_size':{'planned','enrolled','treated','completed','efficacy_analysis','safety_analysis'},'status':{'registered','recruitment','results'}},
  'facts':{'fact_evidences':{'evidence_id','source_support_status','verified_at'},'context':set(),'measurement_conditions':set()},
  'evidence':{'external_ids':{'scheme','value','match_status'},'locator':{'section','page','table','figure','paragraph'}},
  'conflicts':{'claims':{'claim_value','source_type','evidence_id'}},
@@ -185,6 +186,13 @@ def decisions(db,up_anchor=True):
  out={m:{} for m in KEY}
  def ref(i):return i if isinstance(i,str) and i in allr and i not in deny else None
  def refs(xs):return sorted(set(i for i in (xs or []) if ref(i)))
+ def study_links(xs):
+  links=[]
+  for z in xs or []:
+   sid=z.get('study_id') if isinstance(z,dict) else z
+   relation=z.get('relation') if isinstance(z,dict) else 'related'
+   if ref(sid) and token(relation):links.append({'study_id':sid,'relation':token(relation)})
+  return sorted(links,key=lambda q:(q['relation'],q['study_id']))
  def restricted(xs):return 'limited' if any(not ref(i) for i in (xs or [])) else None
  def evidence(x):return refs(x.get('evidence_ids'))
  def safetext(v,n=180):
@@ -201,7 +209,7 @@ def decisions(db,up_anchor=True):
    o['baseline_ref']={'version':token(v),'access':'restricted_original','reading_layer':'summarized_background_not_verified_fact'}
   elif m=='studies':
    small=i in low
-   o.update(study_type=token(x['study_type']),identity_status=token(x['identity_status']),condition=token(x['condition']),title=safetext(x['title'],240) if (not small or registry[i]) else None,external_ids=ids(x['external_ids']) if (not small or registry[i]) else [],related_study_ids=refs([z.get("study_id") if isinstance(z,dict) else z for z in x["related_study_ids"]]))
+   o.update(study_type=token(x['study_type']),identity_status=token(x['identity_status']),condition=token(x['condition']),title=safetext(x['title'],240) if (not small or registry[i]) else None,external_ids=ids(x['external_ids']) if (not small or registry[i]) else [],related_study_ids=refs([z.get("study_id") if isinstance(z,dict) else z for z in x["related_study_ids"]]),related_study_links=study_links(x["related_study_ids"]))
    if not o['title']:o['title']='研究标题在此发布层受限'
    d=x['design']; pop=x['population']
    o['population']=tidy(dict(species=token(pop.get('species')),injury_stage=None if small else safetext(pop.get('injury_stage'),55)))
@@ -212,7 +220,7 @@ def decisions(db,up_anchor=True):
    if i=='STD-NCT07964788' and x['status'].get('registry_updated_at')=='2026-12-07' and o['status'].get('recruitment')=='RECRUITING':
     o['status']['registry_updated_at']=dt(x['status']['registry_updated_at'])
    o['fact_ids']=refs(x['fact_ids']);o['event_ids']=refs(x['event_ids'])
-   o['reference_access']=restricted([*x['fact_ids'],*x['event_ids'],*x['related_study_ids']])
+   o['reference_access']=restricted([*x['fact_ids'],*x['event_ids'],*[z.get('study_id') if isinstance(z,dict) else z for z in x['related_study_ids']]])
    o['privacy_profile']='limited_cohort_projection' if small else 'aggregate_projection'
    o['sample_size']={} # rebuilt from released, verified, authorized Fact below
   elif m=='facts':
@@ -276,6 +284,8 @@ def decisions(db,up_anchor=True):
   for i,x in out[m].items():
    for k in ('fact_ids','event_ids','evidence_ids','related_study_ids','related_entity_ids'):
     if k in x and any(z not in live for z in x[k]):x[k]=[z for z in x[k] if z in live];x['reference_access']='limited'
+   if 'related_study_links' in x and any(z['study_id'] not in live for z in x['related_study_links']):
+    x['related_study_links']=[z for z in x['related_study_links'] if z['study_id'] in live];x['reference_access']='limited'
    for k in ('study_id','primary_entity_id'):
     if k in x and k!=KEY[m] and x[k] not in live:del x[k];x['reference_access']='limited'
    if 'evidence' in x:x['evidence']=[z for z in x['evidence'] if z['evidence_id'] in live]
@@ -316,6 +326,8 @@ def refscheck(projected):
      assert v in locus,(i,k,v)
     if k in ('related_entity_ids','related_study_ids','fact_ids','event_ids','evidence_ids'):
      assert all(q in locus for q in v),(i,k,v)
+    if k=='related_study_links':
+     assert all(q.get('study_id') in locus and isinstance(q.get('relation'),str) for q in v),(i,k,v)
     if k in ('claims','evidence'):
      assert all('evidence_id' not in q or q['evidence_id'] in locus for q in v),(i,k,v)
  return locus
@@ -325,6 +337,8 @@ def render(knowledge,out,bkg,mnf,src_sha,policy_sha):
  def l(i,prefix='../',title=None):
   return f'[{title or i}]({prefix+relpath(locus[i],i)})'
  def ls(xs):return '、'.join(l(i) for i in sorted(set(xs))) or '无可同步对象'
+ def study_link_text(xs):
+  return '；'.join(f"{RELATION_LABELS.get(q['relation'],'相关研究')}：{l(q['study_id'])}" for q in xs) or '无可同步对象'
  def jsonlines(m,record):
   for i,x in record.items():jd(knowledge/relpath(m,i),x)
  for m in ('facts','evidence','relations','events','conflicts'):jsonlines(m,out[m])
@@ -381,7 +395,7 @@ def render(knowledge,out,bkg,mnf,src_sha,policy_sha):
 - Study：`{i}`；类型：`{x['study_type']}`；身份：`{x['identity_status']}`。
 - 登记或书目：{ext}。隐私投影：`{x['privacy_profile']}`。
 - 对象：{stat(x.get('population',{})) or '此层未同步'}。设计：{stat(x.get('design',{})) or '设计未同步'}。
-- 研究状态：{stat(x.get('status',{})) or '未同步'}。关联研究：{ls(x.get('related_study_ids',[]))}。
+- 研究状态：{stat(x.get('status',{})) or '未同步'}。关联研究：{study_link_text(x.get('related_study_links',[]))}。
 - 研究手段：{'；'.join(x.get('interventions',[])) or '此层未同步'}。已登记终点类别：{'、'.join(x.get('endpoints',[])) or '此层未同步'}。
   
 ## 样本量和口径
@@ -484,7 +498,7 @@ def render(knowledge,out,bkg,mnf,src_sha,policy_sha):
  for i,x in out['entities'].items():
   search.append(dict(id=i,kind='entity',title=x['canonical_name_zh'],title_en=x.get('canonical_name_en'),region=x.get('country_region'),topics=x.get('technology_tags',[]),path=relpath('entities',i)))
  for i,x in out['studies'].items():
-  search.append(dict(id=i,kind='study',title=x['title'],external_ids=x.get('external_ids',[]),study_type=x['study_type'],status=x['identity_status'],phase=x.get('design',{}).get('phase'),path=relpath('studies',i)))
+  search.append(dict(id=i,kind='study',title=x['title'],external_ids=x.get('external_ids',[]),study_type=x['study_type'],status=x['identity_status'],phase=x.get('design',{}).get('phase'),related_study_ids=x.get('related_study_ids',[]),related_study_links=x.get('related_study_links',[]),path=relpath('studies',i)))
  jd(knowledge/'indexes/search.json',search)
  jd(knowledge/'indexes/fact_status.json',{status:sorted(i for i,f in out['facts'].items() if f['verification_status']==status) for status in sorted({f['verification_status'] for f in out['facts'].values()})})
  md(knowledge/'README.md',f"""# SCI Radar 知识发布层

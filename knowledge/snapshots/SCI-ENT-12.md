@@ -1,5 +1,5 @@
 # 脑虎科技：当前发布快照
-返回 [SCI-ENT-12](../entities/SCI-ENT-12.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-12](../entities/SCI-ENT-12.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 关注皮层表面脑机接口与上肢辅助康复。 解码意图可用于联动功能性刺激或外骨骼，形成感觉和运动反馈。
 

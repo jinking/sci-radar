@@ -1,5 +1,5 @@
 # Neuralink：当前发布快照
-返回 [SCI-ENT-01](../entities/SCI-ENT-01.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-01](../entities/SCI-ENT-01.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 皮层内脑机接口面向重度运动障碍，将运动意图转换成外设指令。 重点区分数字终端或机械臂代偿、研究中的脑脊旁路，以及脊髓自身功能恢复。
 

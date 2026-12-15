@@ -3,7 +3,7 @@
 - Study：`STD-SHENFU-BSI-GCP-2026`；类型：`clinical_trial`；身份：`pending_registration`。
 - 登记或书目：无可同步公开编号。隐私投影：`aggregate_projection`。
 - 对象：species：human；injury_stage：Pending。设计：phase：Multicenter Pivotal GCP；allocation：Pending；masking：Pending；comparator：Pending。
-- 研究状态：recruitment：recruiting_per_internal_summary；results：not_published。关联研究：[STD-CHICTR2500095359](../studies/STD-CHICTR2500095359.md)。
+- 研究状态：recruitment：recruiting_per_internal_summary；results：not_published。关联研究：相关研究：[STD-CHICTR2500095359](../studies/STD-CHICTR2500095359.md)。
 - 研究手段：Shenfu implantable closed-loop BSI system。已登记终点类别：此层未同步。
 
 ## 样本量和口径

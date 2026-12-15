@@ -1,5 +1,5 @@
 # 冯世庆团队：当前发布快照
-返回 [SCI-TEAM-04](../entities/SCI-TEAM-04.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-TEAM-04](../entities/SCI-TEAM-04.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 关注损伤微环境、神经保护和跨学科工程干预。 研究路径同时包括基础机制、动物概念验证与临床观察。
 

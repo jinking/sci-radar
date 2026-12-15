@@ -12,7 +12,7 @@
 ## 04 管线与研究进展
 - [植入式血流动力学稳定系统四项试验汇总论文](../studies/STD-40962906.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [Empower BP (ARC-IM血压管理三盲RCT)](../studies/STD-ARC-IM-HEMO-4TRIALS.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
-- [STIMO-BSI 脑脊接口(ARC-BCI)研究](../studies/STD-NCT04632290.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
+- [STIMO-BSI 脑脊接口(ARC-BCI)研究](../studies/STD-NCT04632290.md)：Clinical/Observational，ACTIVE_NOT_RECRUITING；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [Up-LIFT ARC-EX 关键试验与论文](../studies/STD-NCT04697472.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [STIMO-HEMO 血压调控临床试验](../studies/STD-NCT04994886.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [HEMO 血压调控临床试验](../studies/STD-NCT05044923.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。

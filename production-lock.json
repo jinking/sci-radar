@@ -1,13 +1,13 @@
 {
   "target_repository": "jinking/sci-radar",
-  "manifest_id": "MAN-RUN-O001-1-CREST-TEMPORAL-V1",
-  "store_digest": "548e6baa34efb93c197bf32c0669a2871b4f84628be2d460ec88b44369d5af42",
-  "manifest_sha256": "70d593013dce09a26ca20e1b4cdce294498db07cb3f7758e2439848153d4fe8c",
+  "manifest_id": "MAN-RUN-M003-SWISS-LINEAGE-DBS-V1",
+  "store_digest": "44d2d0f2c4f6f4e56f7e46eb2d480191461bccdb115cce009950b792499a47e4",
+  "manifest_sha256": "403283969a40f9589e79b468d5fa15ecdc4a3b491e4de85ca995af4c30d2d23d",
   "archive_url": "https://drive.google.com/file/d/1f7YY1-uke0KDWv1xz4VX1DztEzgVISSO/view",
-  "archive_sha256": "53c7f6d659b9023d6677b80ac6ad945617983dc9a26d2efb18c93f5260638bf7",
-  "archive_size_bytes": 26397141,
-  "archive_file_count": 3846,
-  "baseline_file_count": 3754,
+  "archive_sha256": "9c39dd79a694eddcd85881e722149d73fd6e707a66c3922387f15de5e4cd048c",
+  "archive_size_bytes": 26881159,
+  "archive_file_count": 4037,
+  "baseline_file_count": 3798,
   "store_environment": "production",
   "knowledge_projection": {
     "path": "knowledge/manifest.yaml",
@@ -20,7 +20,7 @@
     "archive_url": "https://drive.google.com/file/d/1FnOKAhuFmTmjEIgQhbGXsUgPBafebXYZ/view"
   },
   "archive_bound_release_files": {
-    "tools/knowledge_release/project.py": "b3a8b66c97887264a8c5893634ccaca943ba8b048df1f0f96e50ae3deb72705d",
+    "tools/knowledge_release/project.py": "d39d987fec82bc8264642d6b9d064e038dbf2c8d6aeb172dc014f44d830d0ac2",
     "tools/knowledge_release/g11_policy.py": "a3b65865dbe08195c30034e5b15fe6bb0cdf211de3defaacd559c46d75747abc",
     "tools/knowledge_release/background.tsv": "ff6b42099cfc3da3dcd607fb84aa517c181b0cb15363e07a3adf02b7c462258b"
   }

@@ -1,5 +1,5 @@
 # 瑞意旭联：当前发布快照
-返回 [SCI-ENT-08](../entities/SCI-ENT-08.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-08](../entities/SCI-ENT-08.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 研究方向是脊髓电刺激、柔性界面与脑脊闭环转化。 需要把原型及早期研究与多中心临床验证分开看。
 

@@ -1,5 +1,5 @@
 # 品驰医疗：当前发布快照
-返回 [SCI-ENT-05](../entities/SCI-ENT-05.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-05](../entities/SCI-ENT-05.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 档案跟踪硬膜外脊髓神经调控与脑脊闭环研究。 重点是利用刺激与训练招募残余运动网络，分别看单纯 SCS 与脑机参与的系统。
 

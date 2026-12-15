@@ -1,5 +1,5 @@
 # 中国人民解放军中部战区总医院：当前发布快照
-返回 [SCI-HOS-07](../entities/SCI-HOS-07.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-HOS-07](../entities/SCI-HOS-07.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 资料将 SCI 和运动障碍相关研究及诊疗分线维护。 区分医院服务、科室项目和经过登记的临床研究。
 
