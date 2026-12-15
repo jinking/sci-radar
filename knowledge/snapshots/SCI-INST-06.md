@@ -1,5 +1,5 @@
 # 国际脊髓损伤修复研究协作中心：当前发布快照
-返回 [SCI-INST-06](../entities/SCI-INST-06.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-INST-06](../entities/SCI-INST-06.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 协作中心关注自主神经、尿动力学及经皮脊髓刺激。 多学科平台与申办方、招募中心分别记录。
 

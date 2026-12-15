@@ -135,6 +135,7 @@
 - [NeuroRegen 支架联合MSC/NSC慢性AIS A I/II期研究](../studies/STD-NCT02688049.md) · STD-NCT02688049
 - [STIMO: Epidural Electrical Simulation With Robot-assisted Rehabilitation in Patients With Spinal Cord Injury](../studies/STD-NCT02936453.md) · STD-NCT02936453
 - [Epidural Stimulation After Neurologic Damage](../studies/STD-NCT03026816.md) · STD-NCT03026816
+- [DBS-SCI：中脑楔形核深部脑刺激辅助不完全性脊髓损伤步态训练](../studies/STD-NCT03053791.md) · STD-NCT03053791
 - [Transcutaneous Electrical Spinal Stimulation to Restore Upper Extremity Functions in Spinal Cord Injury](../studies/STD-NCT03184792.md) · STD-NCT03184792
 - [Adipose Stem Cells for Traumatic Spinal Cord Injury](../studies/STD-NCT03308565.md) · STD-NCT03308565
 - [Restoration of Reaching and Grasping Function in Individuals With Spinal Cord Injury Using MyndMove® Neuromodulation Therapy](../studies/STD-NCT03439319.md) · STD-NCT03439319

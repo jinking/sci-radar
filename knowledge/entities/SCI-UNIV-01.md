@@ -11,7 +11,7 @@
 
 ## 04 管线与研究进展
 - [STIMO: Epidural Electrical Simulation With Robot-assisted Rehabilitation in Patients With Spinal Cord Injury](../studies/STD-NCT02936453.md)：NR，Completed；planned：未投影；enrolled：12；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
-- [STIMO-BSI 脑脊接口(ARC-BCI)研究](../studies/STD-NCT04632290.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
+- [STIMO-BSI 脑脊接口(ARC-BCI)研究](../studies/STD-NCT04632290.md)：Clinical/Observational，ACTIVE_NOT_RECRUITING；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [Think2Go ARC-BCI 试验](../studies/STD-NCT06243952.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [EIGER ARC-IM 下肢康复试验](../studies/STD-NCT07234903.md)：Clinical/Observational，verified_status；planned：未投影；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。
 - [AI-Guided Multi-Electrode Transcutaneous Spinal Cord Stimulation for Gait Rehabilitation in People With Spinal Cord Injury or Stroke](../studies/STD-NCT07895888.md)：NA，ENROLLING_BY_INVITATION；planned：24；enrolled：未投影；treated：未投影；completed：未投影；efficacy_analysis：未投影；safety_analysis：未投影。

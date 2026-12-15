@@ -1,5 +1,5 @@
 # 泓宸生物：当前发布快照
-返回 [SCI-ENT-27](../entities/SCI-ENT-27.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-27](../entities/SCI-ENT-27.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 细胞治疗路线针对慢性 SCI 的运动和感觉功能问题。 重视抑制性回路、痉挛与神经痛等不同机制及测量维度。
 

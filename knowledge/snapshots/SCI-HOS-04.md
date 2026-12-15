@@ -1,5 +1,5 @@
 # 中山大学附属第三医院：当前发布快照
-返回 [SCI-HOS-04](../entities/SCI-HOS-04.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-HOS-04](../entities/SCI-HOS-04.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 医院内 hUC-MSC 队列、企业细胞试验和脑控外骨骼 RCT 是不同项目。 既有研究牵头也有企业项目参与；以 Study/Relation 区分。
 

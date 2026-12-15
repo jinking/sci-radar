@@ -1,5 +1,5 @@
 # Neuroplast：当前发布快照
-返回 [SCI-ENT-31](../entities/SCI-ENT-31.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-ENT-31](../entities/SCI-ENT-31.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 Neuro-Cells 为实验性细胞研究线。 人体研究关注早期安全性、可行性和对照，以及不同版本口径。
 

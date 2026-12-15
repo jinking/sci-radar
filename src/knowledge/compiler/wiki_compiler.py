@@ -448,6 +448,20 @@ def compile_study_wiki(study_id: str, ctx: dict) -> tuple:
         "## 5. 终点指标与已核实研究结果（权威原子事实）",
         "",
     ]
+    lineage_labels = {
+        "technical_predecessor_distinct_trial": "技术前序（独立试验）",
+        "technical_successor_distinct_trial": "技术后续（独立试验）",
+    }
+    lineage = []
+    for link in st.get("related_study_ids", []):
+        other = link.get("study_id")
+        label = lineage_labels.get(link.get("relation"))
+        if label and other in ctx["studies"]:
+            lineage.append(f"- **{label}**：[{ctx['studies'][other]['title']}](./{other}.md)；不继承对方的机构角色或受试者分母。")
+    if lineage:
+        anchor = lines.index("## 2. 研究设计与干预措施")
+        lines[anchor:anchor] = lineage + [""]
+
     if parts["verified"]:
         for ft in parts["verified"]:
             ev_refs = "; ".join(_ev_citation(fe["evidence_id"], ctx["evidence"]) for fe in ft.get("fact_evidences", []))

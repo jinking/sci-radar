@@ -418,6 +418,27 @@ def _build_staged_updates(base_dir: str, cs: dict, staging_dir: str, has_valid_a
             cf_rec["evidence_ids"] = sorted(ev_set)
             _stage_write(cf_rel, cf_rec, "Conflict")
 
+        elif model == "Study" and kind == "link_m003_stimo_lineage":
+            # Narrow M003 maintenance: two distinct studies, never merge or migrate attribution.
+            expected = {
+                "STD-NCT02936453": ("STD-NCT04632290", "technical_successor_distinct_trial"),
+                "STD-NCT04632290": ("STD-NCT02936453", "technical_predecessor_distinct_trial"),
+            }
+            sid = op.get("target_id")
+            if cs.get("run_id") != "RUN-M003-SWISS-LINEAGE-DBS-V1" or sid not in expected:
+                raise ValueError("[M003_SCOPE] unsupported run or Study")
+            other, label = expected[sid]
+            link = {"study_id": other, "relation": label}
+            required = {"EVID-E001-NCT02936453", "EVID-K2-6EFD6B20", "EVID-E001-NCT04632290"}
+            if op.get("payload") != link or set(op.get("evidence_ids") or []) != required or not required <= set(existing_ev):
+                raise ValueError("[M003_LINEAGE_EVIDENCE] exact link and evidence required")
+            path = f"studies/{sid}.yaml"
+            rec = _get_existing(path)
+            if not rec or not _get_existing(f"studies/{other}.yaml") or rec.get("related_study_ids") != []:
+                raise ValueError("[M003_LINEAGE_PRECONDITION] expected two distinct records and empty link list")
+            rec["related_study_ids"] = [link]
+            _stage_write(path, rec, "Study")
+
         elif model == "Study" and kind == "correct_sprout2_phase":
             # M002 only. Not a general-purpose Study patch operation.
             sid = op["target_id"]

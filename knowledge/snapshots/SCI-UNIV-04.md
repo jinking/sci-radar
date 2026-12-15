@@ -1,5 +1,5 @@
 # 明尼苏达大学：当前发布快照
-返回 [SCI-UNIV-04](../entities/SCI-UNIV-04.md)。权威生产基线 `MAN-RUN-O001-1-CREST-TEMPORAL-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
+返回 [SCI-UNIV-04](../entities/SCI-UNIV-04.md)。权威生产基线 `MAN-RUN-M003-SWISS-LINEAGE-DBS-V1`。这是新生成的发布摘要，不是历史快照，不包含病例历史。
 
 关注远程认知多感觉康复与硬膜外刺激。 线上康复方案与植入刺激分别评价，保留是否合并训练。
 
