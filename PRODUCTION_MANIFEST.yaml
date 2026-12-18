@@ -1,5 +1,5 @@
-manifest_id: MAN-RUN-M003-SWISS-LINEAGE-DBS-V1
-parent_manifest_id: MAN-RUN-O001-1-CREST-TEMPORAL-V1
+committed_at: '2026-12-18T02:37:42Z'
+manifest_id: MAN-RUN-STRATEGY-COMBINATION-PILOT-V1
+parent_manifest_id: MAN-RUN-M003-SWISS-LINEAGE-DBS-V1
+store_digest: 6215fff3f1fe1159b1000404b7157281938c4a648bb7ed2197cdab804f1383b9
 store_environment: production
-committed_at: '2026-12-15T09:26:51Z'
-store_digest: 44d2d0f2c4f6f4e56f7e46eb2d480191461bccdb115cce009950b792499a47e4
