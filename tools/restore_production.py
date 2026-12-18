@@ -49,7 +49,7 @@ def verify_full_audit(root):
             "check_names": names}
 
 def verify_development_overlay(archive, lock):
-    """Verify every opt-in overlay against both the locked archive and checkout."""
+    """Verify declared development files against the locked archive and checkout."""
     manifest_path = ROOT / "development-overlay.json"
     if manifest_path.is_symlink():
         raise SystemExit("Unsafe development overlay manifest.")
@@ -78,7 +78,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("archive", type=Path, help="Locked local production ZIP, never a URL or credential")
     p.add_argument("--output", type=Path, required=True, help="New directory outside the Git checkout")
-    p.add_argument("--development-overlay", action="store_true", help="Verify an explicitly selected development overlay")
+    p.add_argument("--development-overlay", action="store_true", help="Require a development overlay manifest")
     a = p.parse_args()
     out = a.output.resolve()
     if out.is_relative_to(ROOT) or ROOT.is_relative_to(out) or a.output.exists() or a.output.is_symlink():
@@ -127,7 +127,11 @@ def main():
             baseline_count = sum(row.filename.startswith("baseline/") for row in files)
             if (len(files), baseline_count) != (lock["archive_file_count"], lock["baseline_file_count"]):
                 raise SystemExit("Archive inventory differs from the production lock; nothing restored.")
-            overlay = verify_development_overlay(z, lock) if a.development_overlay else {}
+            # A declared overlay permits verification of development source files.
+            # Restoration still extracts the exact locked production archive.
+            overlay = (verify_development_overlay(z, lock)
+                       if a.development_overlay or (ROOT / "development-overlay.json").exists()
+                       else {})
             compared = 0
             for section in ("src", "config"):
                 for f in sorted((ROOT/section).rglob("*")):

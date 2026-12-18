@@ -9,15 +9,15 @@
 
 ```sh
 python -m pip install -r requirements.txt
-python -B tools/bootstrap.py --development-overlay --output ../sci-radar-dev
+python -B tools/bootstrap.py --output ../sci-radar-dev
 python -B tools/apply_development_overlay.py --baseline ../sci-radar-dev/baseline
 cd ../sci-radar-dev/baseline
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python -B -m unittest discover -s tests -v
 ```
 
-bootstrap 先校验并恢复原生产归档。开发选项额外校验 overlay 的原始和开发文件哈希。
+bootstrap 校验 overlay 的原始和开发文件哈希，再恢复原生产归档。也可传入 --development-overlay 强制要求存在 overlay 清单。
 apply_development_overlay.py 仅在独立恢复目录应用源码和测试，检查 Store Digest 保持不变。
-默认 bootstrap 保持严格校验，开发分支源码与锁定归档不一致时会拒绝恢复。
+bootstrap 不应用开发代码。未登记的源码差异或哈希不匹配会阻止恢复。
 主干发布须重新完成独立审核和所有者批准。Git 合并不能代替 K3 审批或提交。
 
 ## 已知限制
