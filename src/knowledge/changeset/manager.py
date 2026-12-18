@@ -278,6 +278,48 @@ def _build_staged_updates(base_dir: str, cs: dict, staging_dir: str, has_valid_a
             if ft is None:
                 raise ValueError(f"[FK_ERROR] Fact not found: {fid}")
             pl = op["payload"]
+            if pl.get("revision_mode") == "retire_unproven_plan":
+                # Only the three audited historical plan claims may be retired.
+                allowed = {'FACT-BSI-POC-PLANNED': ('STD-CHICTR2500095359', 4, 'EVID-FIX03-CHICTR', 'bba2c45acfd9b723d2b802496aaf64aa34fa9916c185213b9d0405ab949272fb', 'https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2500095359'), 'FACT-NEO-EXP-PLANNED': ('STD-NCT05920174', 2, 'EVID-FIX03-MEDRXIV', 'bf7a2abed5c57827bb817b0855609a4670879ce5353acab1dd1381fa1d2ada25', 'https://api.biorxiv.org/details/medrxiv/10.1101/2024.09.05.24313041'), 'FACT-NEO-CONF-PLANNED': ('STD-NCT06990412', 32, 'EVID-FIX03-NCT06990412', '01a4246ad71c9ed1929fedd2538a7f1f92fd8d35fee8c4e8cfc1cf52f41fd793', 'https://clinicaltrials.gov/api/v2/studies/NCT06990412')}
+                expected = allowed.get(fid)
+                if not expected or cs.get("run_id") != "RUN-FIX03-PROPOSAL":
+                    raise ValueError("[FIX03_SCOPE] unsupported run or Fact")
+                sid, old, eid, sha, url = expected
+                ev = existing_ev.get(eid, {})
+                keys = {"revision_mode", "expected_revision", "value", "value_state", "evidence_id", "effective_at"}
+                if not (kind == "revise" and set(pl) == keys and ft.get("subject_ref") == sid
+                        and ft.get("predicate") == "planned_enrollment"
+                        and ft.get("revision") == pl["expected_revision"] == 1
+                        and type(ft.get("value")) is int and ft["value"] == old
+                        and ft.get("verification_status") == "verified"
+                        and pl["value"] == pl["value_state"] == "Pending"
+                        and pl["evidence_id"] == eid and ev.get("source_url") == url
+                        and ev.get("source_sha256") == sha):
+                    raise ValueError("[FIX03_PRECONDITION] exact historical claim and source required")
+                historical = dict(ft)
+                ft["revision_history"] = list(ft.get("revision_history", [])) + [{
+                    "revision": 1, "predicate": ft["predicate"], "value": old,
+                    "value_state": ft["value_state"], "verification_status": ft["verification_status"],
+                    "archived_at": cs["created_at"],
+                    "assessment": "historical_planned_count_not_proven", "projection_eligible": False,
+                    "record": historical,
+                }]
+                ft.update(revision=2, value="Pending", value_state="Pending", verification_status="pending",
+                          effective_at=pl["effective_at"],
+                          current_projection={"eligible": False, "reason": "historical_plan_unproven"},
+                          fact_evidences=[{"evidence_id": eid, "source_support_status": "Pending",
+                              "support_note": "当前来源不能证明原记录的历史计划人数。",
+                              "verified_at": "Pending"}])
+                ft.pop("candidate_value", None)
+                _stage_write(f_rel, ft, "Fact")
+                facts_by_id[fid] = ft
+                st_rel = f"studies/{sid}.yaml"
+                st = _get_existing(st_rel)
+                if st is None:
+                    raise ValueError("[FIX03_FK] missing Study")
+                st["sample_size"], _, _, _ = project_study_sample_size(st, facts_by_id)
+                _stage_write(st_rel, st, "Study")
+                continue
             if pl.get("revision_mode") == "crest_registry_counts_not_reported":
                 # O001.1 only: preserve the old assertion, but do not treat an inferred
                 # zero as a current observed count. The standard revise risk gate applies.
@@ -453,6 +495,64 @@ def _build_staged_updates(base_dir: str, cs: dict, staging_dir: str, has_valid_a
                 raise ValueError("[M002_EVIDENCE] both original sources must be in the same validated transaction")
             st["design"]["phase"] = op["new_value"]
             _stage_write(st_rel, st, "Study")
+
+        elif model == "Study" and kind == "correct_parkinson_condition":
+            sid = op.get("target_id")
+            eid = "EVID-FIX07-PMID40488687"
+            ev = existing_ev.get(eid, {})
+            if cs.get("run_id") != "RUN-FIX07-PROPOSAL" or sid != "STD-40488687":
+                raise ValueError("[FIX07_SCOPE] unsupported run or Study")
+            path = f"studies/{sid}.yaml"
+            st = _get_existing(path)
+            if (not st or st.get("condition") != "spinal_cord_injury"
+                    or not any(x.get("scheme") == "PMID" and x.get("value") == "40488687" for x in st.get("external_ids", []))
+                    or set(op.get("evidence_ids") or []) != {eid}
+                    or ev.get("source_url") != "https://pubmed.ncbi.nlm.nih.gov/40488687/"
+                    or ev.get("source_sha256") != "a8dd2f97ebcbf3ffa05ffd63e0c255d6375498ee3dcbafe89e81419b1d6bdb2c"):
+                raise ValueError("[FIX07_PRECONDITION] exact historical condition and source required")
+            st.setdefault("classification_history", []).append({
+                "condition": st["condition"], "assessment": "source_reports_Parkinson_disease", "evidence_id": eid})
+            st["condition"] = "non_sci_or_mixed"
+            _stage_write(path, st, "Study")
+
+        elif model == "Study" and kind == "quarantine_identity":
+            # Quarantine only the two audited ambiguous records. Never merge or rename.
+            expected = {'STD-NCT07147296': ('confirmed', 'NCT', 'NCT07147296', 'EVID-FIX02-NCT07147296', '0cee5fd8c1e165ce80bea54bba49e3dd28174fd799fbda01a78a408a21528463', 'https://clinicaltrials.gov/api/v2/studies/NCT07147296'), 'STD-NCT07603752': ('confirmed', 'ChiCTR', 'ChiCTR2600125165', 'EVID-FIX02-NCT07603752', '3052b9a15f06de7636cec805e540a51c0799ead940573875532306fa5d377fec', 'https://clinicaltrials.gov/api/v2/studies/NCT07603752')}
+            sid = op.get("target_id")
+            if cs.get("run_id") != "RUN-FIX02-PROPOSAL" or sid not in expected:
+                raise ValueError("[FIX02_SCOPE] unsupported run or Study")
+            old, scheme, val, eid, sha, url = expected[sid]
+            ev = existing_ev.get(eid, {})
+            path = f"studies/{sid}.yaml"
+            st = _get_existing(path)
+            if (not st or st.get("identity_status") != old
+                    or not any(x.get("scheme") == scheme and x.get("value") == val for x in st.get("external_ids", []))
+                    or op.get("payload") != {"identity_status": "tentative"}
+                    or set(op.get("evidence_ids") or []) != {eid}
+                    or ev.get("source_url") != url or ev.get("source_sha256") != sha):
+                raise ValueError("[FIX02_PRECONDITION] exact identity and source required")
+            st["identity_status"] = "tentative"
+            _stage_write(path, st, "Study")
+
+        elif model == "Study" and kind == "correct_mouse_42740831":
+            sid = op.get("target_id")
+            eid = "EVID-FIX01-PMID42740831"
+            if cs.get("run_id") != "RUN-FIX01-PROPOSAL" or sid != "STD-42740831":
+                raise ValueError("[FIX01_SCOPE] unsupported run or study")
+            ev = existing_ev.get(eid, {})
+            if (set(op.get("evidence_ids") or []) != {eid}
+                    or ev.get("source_url") != "https://pubmed.ncbi.nlm.nih.gov/42740831/"
+                    or ev.get("source_sha256") != "28d59f8649bbfac07bfeab1e3a901a77cb2d6f816fc13d2d0f6f55a767a8e1f7"):
+                raise ValueError("[FIX01_EVIDENCE] exact source required")
+            path = f"studies/{sid}.yaml"
+            st = _get_existing(path)
+            if not st or st.get("study_type") != "clinical_trial" or st.get("population", {}).get("species") != "human":
+                raise ValueError("[FIX01_PRECONDITION] expected clinical_trial/human")
+            st["study_type"] = "animal_study"
+            st["population"] = {"species": "mouse", "injury_stage": "unspecified", "ais": ["NR"], "neurological_level": None}
+            st["design"] = {"phase": "NR", "allocation": "NR", "masking": "NR", "comparator": "NR"}
+            st["status"] = {"registered": "NR", "recruitment": "NR", "results": "not_applicable"}
+            _stage_write(path, st, "Study")
 
         elif model == "Study" and kind == "update_status":
             sid = op["target_id"]

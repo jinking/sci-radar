@@ -7,7 +7,17 @@ import yaml
 from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts, crest_registry_limit
 
 
-def _compute_state_signature(entity_id: str, manifest_id: str, fact_rev_refs: dict, event_ids: list, conflict_ids: list) -> str:
+SCI_CONDITIONS = frozenset({
+    "spinal_cord_injury", "traumatic_sci", "subacute_traumatic_sci",
+    "chronic_cervical_sci", "thoracolumbar_sci",
+})
+
+
+def _is_sci_study(study: dict) -> bool:
+    return study.get("condition") in SCI_CONDITIONS
+
+
+def _compute_state_signature(entity_id: str, manifest_id: str, fact_rev_refs: dict, event_ids: list, conflict_ids: list, excluded_studies=None) -> str:
     payload = {
         "entity_id": entity_id,
         "input_manifest_id": manifest_id,
@@ -15,6 +25,9 @@ def _compute_state_signature(entity_id: str, manifest_id: str, fact_rev_refs: di
         "event_ids": sorted(event_ids),
         "conflict_ids": sorted(conflict_ids),
     }
+    if excluded_studies:
+        payload["sci_condition_policy"] = "v1"
+        payload["excluded_studies"] = sorted(excluded_studies)
     raw = json.dumps(payload, ensure_ascii=False, sort_keys=True)
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
@@ -43,6 +56,8 @@ def classify_entity_research_stage(entity_id: str, ctx: dict, parts: dict) -> di
     preclinical_studies = []
     for sid in study_ids:
         st = ctx["studies"][sid]
+        if not _is_sci_study(st):
+            continue
         stype = st.get("study_type", "")
         title = str(st.get("title", ""))
         phase = str(st.get("design", {}).get("phase", ""))
@@ -98,7 +113,8 @@ def compile_entity_snapshot(entity_id: str, ctx: dict, snapshots_root: str) -> d
     conflict_ids = [cf["conflict_id"] for cf in conflicts]
 
     fact_rev_refs = {f["fact_id"]: f.get("revision", 1) for f in all_facts}
-    state_sig = _compute_state_signature(entity_id, manifest_id, fact_rev_refs, event_ids, conflict_ids)
+    excluded = [sid for sid in study_ids if not _is_sci_study(ctx["studies"][sid])]
+    state_sig = _compute_state_signature(entity_id, manifest_id, fact_rev_refs, event_ids, conflict_ids, excluded)
 
     ent_snap_dir = os.path.join(snapshots_root, entity_id)
     os.makedirs(ent_snap_dir, exist_ok=True)
@@ -133,7 +149,8 @@ def compile_entity_snapshot(entity_id: str, ctx: dict, snapshots_root: str) -> d
     })[:8]
 
     study_stages = sorted({ctx["studies"][sid].get("study_type", "unknown") for sid in study_ids})
-    clinical_trials = [sid for sid in study_ids if ctx["studies"][sid].get("study_type") == "clinical_trial"]
+    all_clinical_trials = [sid for sid in study_ids if ctx["studies"][sid].get("study_type") == "clinical_trial"]
+    clinical_trials = [sid for sid in all_clinical_trials if _is_sci_study(ctx["studies"][sid])]
     has_human_verified = len(parts["verified"]) > 0
 
     stage_label_str = "、".join(stage_info["stages_present"])
@@ -172,6 +189,8 @@ def compile_entity_snapshot(entity_id: str, ctx: dict, snapshots_root: str) -> d
             "stages_present": stage_info["stages_present"],
             "study_count": len(study_ids),
             "clinical_trial_count": len(clinical_trials),
+            "all_clinical_trial_count": len(all_clinical_trials),
+            "excluded_clinical_trial_ids": sorted(set(all_clinical_trials) - set(clinical_trials)),
             "case_count": len(case_ids),
             "study_types_present": study_stages,
             "registered_studies": stage_info["registered_studies"],

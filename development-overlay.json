@@ -1,0 +1,47 @@
+{
+  "base_commit": "0c172d1acf5c91ea13b61511a979030c6f06203a",
+  "base_archive_sha256": "5daee5f650ab207c511c81b7aa0a0ba403ff4acd887d6ded20388a3a81c7c4c9",
+  "store_digest": "6215fff3f1fe1159b1000404b7157281938c4a648bb7ed2197cdab804f1383b9",
+  "files": {
+    "src/knowledge/changeset/manager.py": {
+      "original_sha256": "5ad92b1ecf18817fa0d5fbad9c049a02d235cacaa40f03ad92bceb70ca70db69",
+      "development_sha256": "9b00ca116fce7d07ba9fa5bbea52f6399e0062ee6a0fb7a1fed5494a584b4788"
+    },
+    "src/knowledge/compiler/snapshot_compiler.py": {
+      "original_sha256": "8662aa9a7e819d233d06ab1a985a5076fcfed14ebeeae7764719974f8bdf8dac",
+      "development_sha256": "a8284fdeb82df9ba4829e181eb8d6e01f359252c3267d6613659dd1529e593e5"
+    },
+    "src/knowledge/evaluation/diff_engine.py": {
+      "original_sha256": "915c9d88880be7ffd66a0ee763ad5caf8aee7e45b927abe801dca29739928ff8",
+      "development_sha256": "b5b3614c3adad2ffeac2c434a78ac03735ea789401413a97e80beabd5adb3a1a"
+    },
+    "tests/fixtures/r01_store/studies/STD-FIXTURE-01.yaml": {
+      "original_sha256": null,
+      "development_sha256": "24e1e308b8e492da0d82e4bd98e1dd906916cb726455f1bab8d07b3a5b8d785b"
+    },
+    "tests/test_e001_b01_1_ingestion.py": {
+      "original_sha256": "d1b596196725db16d35da08d96aabb401e20c506b32eab79aaaabdb45de5da42",
+      "development_sha256": "5f711c2a7631185148c5d76200adc0f227d5c021bce1b40c3184788bf6593a8d"
+    },
+    "tests/test_k1_regression.py": {
+      "original_sha256": "e22546b6f0dffc7b3154ab6cba2ee5172e94e7f80d49bad4c3a45d7b37022847",
+      "development_sha256": "07ab60e4f50392d0af10480cf3ebfe61c7b5a12c1a4a0272fd28c68cfa370eaa"
+    },
+    "tests/test_k3_incremental.py": {
+      "original_sha256": "11172c10ff7c6aef59742ad0af10c46bf808cce07dfd30785a8b637a28b03d53",
+      "development_sha256": "c76fb128960d5a8bf74a5c297e6be45298a92044ff646229dcb4d136049c333f"
+    },
+    "tests/test_k4_compiler.py": {
+      "original_sha256": "21fb6ae281bd0dbd58c2ed82ba3b21fc23322881479e37114a330a3eb1bf1ccc",
+      "development_sha256": "479272085a1957275cc17aeeaa9b444ec4d816e3956fed8a22e4927bafc6b06c"
+    },
+    "tests/test_r01_manifest_guard.py": {
+      "original_sha256": null,
+      "development_sha256": "6efffbc48753a0c7f471264913d34f200a60862f58997118f79dbdaa16e89c0b"
+    },
+    "tests/test_special_remediation.py": {
+      "original_sha256": null,
+      "development_sha256": "3b39463ca9a48ecc5fda9ae9e0e2ebbc75a3914909b64b20d5849a55c1e24429"
+    }
+  }
+}

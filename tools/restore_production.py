@@ -48,10 +48,37 @@ def verify_full_audit(root):
     return {"scope": "full", "status": "PASSED", "passed_checks": len(names),
             "check_names": names}
 
+def verify_development_overlay(archive, lock):
+    """Verify every opt-in overlay against both the locked archive and checkout."""
+    manifest_path = ROOT / "development-overlay.json"
+    if manifest_path.is_symlink():
+        raise SystemExit("Unsafe development overlay manifest.")
+    overlay = json.loads(manifest_path.read_text())
+    if overlay["base_archive_sha256"] != lock["archive_sha256"] or overlay["store_digest"] != lock["store_digest"]:
+        raise SystemExit("Development overlay base mismatch.")
+    files = overlay["files"]
+    if not files:
+        raise SystemExit("Empty development overlay.")
+    for name, hashes in files.items():
+        parts = name.split("/")
+        if parts[0] not in ("src", "tests") or any(p in ("", ".", "..", ".git") for p in parts) or "\\" in name:
+            raise SystemExit("Unsafe development overlay path.")
+        path = ROOT / name
+        if any(p.is_symlink() for p in [path, *path.parents] if p != ROOT.parent) or not path.is_file():
+            raise SystemExit("Missing or unsafe development overlay file: " + name)
+        try:
+            original = sha_bytes(archive.read("baseline/" + name))
+        except KeyError:
+            original = None
+        if original != hashes["original_sha256"] or sha_bytes(path.read_bytes()) != hashes["development_sha256"]:
+            raise SystemExit("Development overlay hash mismatch: " + name)
+    return files
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("archive", type=Path, help="Locked local production ZIP, never a URL or credential")
     p.add_argument("--output", type=Path, required=True, help="New directory outside the Git checkout")
+    p.add_argument("--development-overlay", action="store_true", help="Verify an explicitly selected development overlay")
     a = p.parse_args()
     out = a.output.resolve()
     if out.is_relative_to(ROOT) or ROOT.is_relative_to(out) or a.output.exists() or a.output.is_symlink():
@@ -100,13 +127,14 @@ def main():
             baseline_count = sum(row.filename.startswith("baseline/") for row in files)
             if (len(files), baseline_count) != (lock["archive_file_count"], lock["baseline_file_count"]):
                 raise SystemExit("Archive inventory differs from the production lock; nothing restored.")
+            overlay = verify_development_overlay(z, lock) if a.development_overlay else {}
             compared = 0
             for section in ("src", "config"):
                 for f in sorted((ROOT/section).rglob("*")):
                     if not f.is_file() or "__pycache__" in f.parts or f.suffix == ".pyc":
                         continue
                     logical = f.relative_to(ROOT).as_posix()
-                    if f.is_symlink() or f.read_bytes() != z.read("baseline/" + logical):
+                    if f.is_symlink() or (logical not in overlay and f.read_bytes() != z.read("baseline/" + logical)):
                         raise SystemExit("Git code/config differs from exact archive: " + logical)
                     compared += 1
             if not compared:

@@ -6,7 +6,9 @@ root = Path(__file__).resolve().parents[1]
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=root.parent / (root.name + '-production'))
-    out = parser.parse_args().output.absolute()
+    parser.add_argument("--development-overlay", action="store_true")
+    args = parser.parse_args()
+    out = args.output.absolute()
     lock = json.loads((root / 'production-lock.json').read_bytes())
     with tempfile.TemporaryDirectory() as temp:
         archive = Path(temp) / 'release.zip'
@@ -20,7 +22,8 @@ def main():
                     raise SystemExit('Production part hash mismatch: ' + name)
                 dest.write(data)
         subprocess.run([sys.executable, '-B', str(root / 'tools/restore_production.py'),
-                        str(archive), '--output', str(out)], check=True)
+                        str(archive), '--output', str(out)] +
+                       (['--development-overlay'] if args.development_overlay else []), check=True)
     print('Verified production directory:', out / 'baseline')
 
 if __name__ == '__main__':

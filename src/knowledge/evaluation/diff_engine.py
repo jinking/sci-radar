@@ -84,6 +84,12 @@ def evaluate_operations_risk(operations: list) -> list:
             reasons.append(f"entity_{kind}:{tid}")
         elif model == "Study" and kind == "link_m003_stimo_lineage":
             reasons.append(f"study_lineage_link:{tid}")
+        elif model == "Study" and kind == "correct_parkinson_condition":
+            reasons.append(f"study_indication_correction:{tid}")
+        elif model == "Study" and kind == "quarantine_identity":
+            reasons.append(f"study_identity_quarantine:{tid}")
+        elif model == "Study" and kind == "correct_mouse_42740831":
+            reasons.append(f"study_species_and_type_correction:{tid}")
         elif model == "Study" and kind == "correct_sprout2_phase":
             reasons.append(f"clinical_stage_correction:{tid}")
         elif model == "Study" and kind in ("insert", "promote"):
