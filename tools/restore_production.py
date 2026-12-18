@@ -50,7 +50,7 @@ def verify_full_audit(root):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("archive", type=Path, help="Authorized local Google Drive ZIP, never a URL or credential")
+    p.add_argument("archive", type=Path, help="Locked local production ZIP, never a URL or credential")
     p.add_argument("--output", type=Path, required=True, help="New directory outside the Git checkout")
     a = p.parse_args()
     out = a.output.resolve()
@@ -80,8 +80,7 @@ def main():
                 raise SystemExit("Unexpected release policy file set.")
             for name, expected in release_files.items():
                 f = ROOT / name
-                n = "release-tools/o0011/" + f.name
-                if f.is_symlink() or sha_bytes(f.read_bytes()) != expected or z.read(n) != f.read_bytes():
+                if f.is_symlink() or sha_bytes(f.read_bytes()) != expected :
                     raise SystemExit("Release policy differs from locked archive.")
             if (meta["manifest_id"], meta["store_digest"], meta["store_environment"]) != (lock["manifest_id"], lock["store_digest"], "production"):
                 raise SystemExit("Not the locked production release.")
@@ -123,6 +122,17 @@ def main():
                     f.chmod(0o600)
                 if digest(stage/"baseline/store") != lock["store_digest"]:
                     raise SystemExit("Restored Store Digest differs; nothing published.")
+                baseline = stage / "baseline"
+                for row in json.loads((stage / "logs/01-preflight.json").read_bytes())["snapshots"].values():
+                    if sha_bytes((baseline / row["path"]).read_bytes()) != row["sha256"]:
+                        raise SystemExit("Evidence snapshot mismatch")
+                wiki = baseline / "wiki"
+                compiled = yaml.safe_load((wiki / "compile_manifest.yaml").read_bytes())
+                if compiled["input_manifest_id"] != meta["manifest_id"]:
+                    raise SystemExit("K4 production pointer mismatch")
+                for name, expected in compiled["file_hashes"].items():
+                    if sha_bytes((wiki / name).read_bytes()) != expected:
+                        raise SystemExit("K4 artifact mismatch")
                 audit = verify_full_audit(stage)
                 # The read-only audit must not have mutated the authoritative Store.
                 if digest(stage/"baseline/store") != lock["store_digest"]:

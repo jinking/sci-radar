@@ -1,27 +1,53 @@
 {
   "target_repository": "jinking/sci-radar",
-  "manifest_id": "MAN-RUN-M003-SWISS-LINEAGE-DBS-V1",
-  "store_digest": "44d2d0f2c4f6f4e56f7e46eb2d480191461bccdb115cce009950b792499a47e4",
-  "manifest_sha256": "403283969a40f9589e79b468d5fa15ecdc4a3b491e4de85ca995af4c30d2d23d",
-  "archive_url": "https://drive.google.com/file/d/1f7YY1-uke0KDWv1xz4VX1DztEzgVISSO/view",
-  "archive_sha256": "9c39dd79a694eddcd85881e722149d73fd6e707a66c3922387f15de5e4cd048c",
-  "archive_size_bytes": 26881159,
-  "archive_file_count": 4037,
-  "baseline_file_count": 3798,
+  "manifest_id": "MAN-RUN-STRATEGY-COMBINATION-PILOT-V1",
+  "store_digest": "6215fff3f1fe1159b1000404b7157281938c4a648bb7ed2197cdab804f1383b9",
+  "manifest_sha256": "07a3e602f687174b6c5467821f4e5815b4a7e00e1700e03bab75f985faf3e8b6",
+  "archive_sha256": "5daee5f650ab207c511c81b7aa0a0ba403ff4acd887d6ded20388a3a81c7c4c9",
+  "archive_size_bytes": 14937866,
+  "archive_file_count": 3954,
+  "baseline_file_count": 3939,
   "store_environment": "production",
   "knowledge_projection": {
     "path": "knowledge/manifest.yaml",
-    "role": "read_only_safe_projection_not_store"
-  },
-  "first_release_history": {
-    "tag": "MAN-RUN-M002-SPROUT-2-V1",
-    "commit": "b1c4cb02089e6921c2ed58f06073a65d8334240c",
-    "tag_object": "a151cd83f55247028848d64cee6d97705f35085c",
-    "archive_url": "https://drive.google.com/file/d/1FnOKAhuFmTmjEIgQhbGXsUgPBafebXYZ/view"
+    "role": "read_only_safe_projection_not_store",
+    "manifest_id": "MAN-RUN-M003-SWISS-LINEAGE-DBS-V1"
   },
   "archive_bound_release_files": {
     "tools/knowledge_release/project.py": "d39d987fec82bc8264642d6b9d064e038dbf2c8d6aeb172dc014f44d830d0ac2",
     "tools/knowledge_release/g11_policy.py": "a3b65865dbe08195c30034e5b15fe6bb0cdf211de3defaacd559c46d75747abc",
     "tools/knowledge_release/background.tsv": "ff6b42099cfc3da3dcd607fb84aa517c181b0cb15363e07a3adf02b7c462258b"
+  },
+  "parts": {
+    "part-00": "6125f181eff69f8f17d4e77098540f0a8218db4e5c6dad34d084bb9c6af07431",
+    "part-01": "4b577d7db10d5346f194107fc9071042831046b25899127aef1b3b044d15e47f",
+    "part-02": "777e50272ccf022cfc93845258b5d9c98184b740c03c18cfcd05677b61927b30",
+    "part-03": "5b8ec0e18865586d9290ee3bdaae5de4250e9cafa89e6aad5efb2bdcf717780c",
+    "part-04": "ef98b0d78d6105bec22fe5bdcc96dcb3e0b0465ac632c4e26b5d543081209249",
+    "part-05": "7946ef20a820fdba574a7a288896d478b608e8f982eb65613b72de49423e9714",
+    "part-06": "cd943b3e809a58047c5823c7a3e99009009649392f722885fecad79c8e8664b0",
+    "part-07": "1bcf47f2e3a47f1efe5b585d5ccac643d4a355dc7a8c32150e3c8744d8a723b7",
+    "part-08": "f1e1ac12e74057cbdcf3118da29645e108bfdd4284bb2bd2081602175368b848",
+    "part-09": "2d3830b281aac8003fd0a88bfe0c2adbdbbf8a0d62bb3d9af2b1bceb6f424c36",
+    "part-10": "de578c42f80ecd8e16fb004086616eab0cb56acbcb136a6af89d306b7c2f82aa",
+    "part-11": "ee83a517232b944e28a68d9015f81d3f885cc842890b11463fcf38d576ad69a8",
+    "part-12": "5d3841cb60d2a61d1ea8646c5029f80131800b25f6583d35bf3c001ff09cdd69",
+    "part-13": "f14550d4f24215411e3c63b0a2caa42b7b57a96fef3a3ea4e3f196780fec6f8f",
+    "part-14": "10205e9b182784cea689d5753b5fa84c7dff5f066ec1fc0236b2fda1043bbd11",
+    "part-15": "ac709aebc8f663627801f3541ae71593d604c6f1067af11cb6a7bd10bea2de60",
+    "part-16": "e0d2abdad8a7ab56c3770c6c2d0241445c8fd7c1d069a35210e723b5b8e2b0b4",
+    "part-17": "017dc82188244274f8e3785858c958800a445d460a84c878c3ad58bcd18e2091",
+    "part-18": "014e15871792ddd5efac280ddfe28031f22327c9dde4d4e9bd9f852a56e97029",
+    "part-19": "613d158f21009e99571b2d1686d0cd409397191356940282e2d4e7d8a3cf0141",
+    "part-20": "f31cfef84e7427216e8ac96a526668bafb1fb3fb3ab3ff36a4f819bea5fac684",
+    "part-21": "8426df87671b0f3ee4457b1ee73f8f69259dd047a6119058468794304648df04",
+    "part-22": "3a3d8cd1c20977f136d39a99b495aee0577c9470c6a7273d7669dca6d0d5da35",
+    "part-23": "2367a48b7aebf67efdccd3363330e5dce732409ec7d85b758e94363345b5b301",
+    "part-24": "c2666b2ad32ac59c607da28290e6930231c4c90a63f3d2fea5d0d798bff5b970",
+    "part-25": "8a49e5cbb34ea7faef6642e1413a5c53a0c33306edcdaa09ca672dcd16943eb4",
+    "part-26": "dcca70d0e20ca8f474de53576450f467706e3a10a6acba4994b125822c421bad",
+    "part-27": "e79426cfe7e78188a54aac64d2115009527df6f03dc17a92b1e2720c1d180e5d",
+    "part-28": "3e1a35758d72131c54bf552a456e068f68f84a55a16c9ab8921e4d3ef6e7f683",
+    "part-29": "1b076b44fd8b617ea20a470d502753396aa1d70d2981b7ca36aef9c449686750"
   }
 }
