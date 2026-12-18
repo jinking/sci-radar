@@ -117,6 +117,10 @@ def resolve_identities(base_dir: str, extraction: dict) -> dict:
         st_norm = dict(st)
         st_norm["external_ids"] = normalize_study_external_ids(st_norm)
         sid = st_norm.get("study_id")
+        if sid and sid in study_by_id and study_by_id[sid].get("identity_status") != "confirmed":
+            resolved["weak_matches"].append({"kind": "study_identity_pending", "input": st_norm,
+                "candidate_ids": [sid], "reason": "研究身份未确认，须人工复核"})
+            continue
         if sid and sid in study_by_id:
             resolved["studies"].append({"input": st_norm, "match_type": "exact_id", "matched_id": sid})
             continue
@@ -131,7 +135,10 @@ def resolve_identities(base_dir: str, extraction: dict) -> dict:
                 hits = study_by_ext.get(val_u, [])
             matched_sids.extend(hits)
         matched_sids = sorted(set(matched_sids))
-        if len(matched_sids) == 1:
+        if len(matched_sids) == 1 and study_by_id[matched_sids[0]].get("identity_status") != "confirmed":
+            resolved["weak_matches"].append({"kind": "study_identity_pending", "input": st_norm,
+                "candidate_ids": matched_sids, "reason": "隔离研究禁止自动关联"})
+        elif len(matched_sids) == 1:
             resolved["studies"].append({"input": st_norm, "match_type": "exact_external_id", "matched_id": matched_sids[0]})
         elif len(matched_sids) > 1:
             resolved["weak_matches"].append({
@@ -176,7 +183,7 @@ def resolve_identities(base_dir: str, extraction: dict) -> dict:
             subj = ft.get("subject_ref")
             if not subj and ft.get("study_external_id"):
                 hits = study_by_ext.get(ft["study_external_id"].strip().upper(), [])
-                if len(hits) == 1:
+                if len(hits) == 1 and study_by_id[hits[0]].get("identity_status") == "confirmed":
                     subj = hits[0]
                     ft["subject_ref"] = subj
             sem = f"{subj or 'UNKNOWN'}|{ft['predicate']}|{ft.get('effective_at', 'NA')}"

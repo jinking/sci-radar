@@ -1,5 +1,6 @@
 import os
 import re
+from knowledge.compiler.study_policy import partition_studies, eligible_cases
 
 
 def _ev_citation(ev_id: str, evidence_map: dict) -> str:
@@ -18,10 +19,11 @@ def _collect_facts_for_entity(entity_id: str, ctx: dict) -> list:
     facts = {}
     for ft in ctx["facts_by_subject"].get(entity_id, []):
         facts[ft["fact_id"]] = ft
-    for sid in ctx["entity_to_studies"].get(entity_id, []):
+    study_ids, _, _ = partition_studies(ctx["entity_to_studies"].get(entity_id, []), ctx["studies"])
+    for sid in study_ids:
         for ft in ctx["facts_by_subject"].get(sid, []):
             facts[ft["fact_id"]] = ft
-    for cid in ctx["entity_to_cases"].get(entity_id, []):
+    for cid in eligible_cases(ctx["entity_to_cases"].get(entity_id, []), ctx):
         for ft in ctx["facts_by_subject"].get(cid, []):
             facts[ft["fact_id"]] = ft
     return sorted(facts.values(), key=lambda x: x["fact_id"])
@@ -65,7 +67,7 @@ def _partition_facts(facts: list) -> dict:
             isolated_non_sci.append(ft)
         elif spec and spec not in ("human", "unknown", "NR"):
             isolated_preclinical.append(ft)
-        elif vstat in ("pending", "pending_verification", "unverified") or vstate == "pending":
+        elif vstat not in ("verified", "partially_verified") or vstate in ("pending", "Pending"):
             pending.append(ft)
         else:
             verified.append(ft)
@@ -222,7 +224,9 @@ def compile_entity_wiki(entity_id: str, ctx: dict) -> tuple:
         "",
     ]
 
-    if note := crest_registry_limit(study_ids, ctx):
+    eligible, pending, excluded = partition_studies(study_ids, ctx["studies"])
+    lines += [f"- 已确认 SCI 研究 {len(eligible)} 项，待核验 {len(pending)} 项，非 SCI 或范围未确认 {len(excluded)} 项。", ""]
+    if note := crest_registry_limit(eligible, ctx):
         lines += [f"- {note}", ""]
     if study_ids:
         lines.append("| Study ID | 研究名称与阶段 | 类型 | 身份状态 | 计划 (planned) | 实际入组 (enrolled) | 招募/结果状态 | 参与角色 | 关联 Fact 数 |")

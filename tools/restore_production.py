@@ -80,6 +80,9 @@ def main():
     p.add_argument("--output", type=Path, required=True, help="New directory outside the Git checkout")
     p.add_argument("--development-overlay", action="store_true", help="Require a development overlay manifest")
     a = p.parse_args()
+    supplied = a.output.absolute()
+    if any(p.is_symlink() for p in (supplied, *supplied.parents)):
+        p.error("Output must not contain symlinks.")
     out = a.output.resolve()
     if out.is_relative_to(ROOT) or ROOT.is_relative_to(out) or a.output.exists() or a.output.is_symlink():
         p.error("Output must be a new directory outside the Git checkout.")

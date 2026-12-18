@@ -1,3 +1,4 @@
+from knowledge.compiler.study_policy import partition_studies
 import glob
 import json
 import os
@@ -272,3 +273,9 @@ def build_pilot_indexes(base_dir: str, output_idx_dir: str = None) -> dict:
         "evidence": len(ev_rows),
         "pending": len(pending_rows),
     }
+
+
+def partition_study_index_rows(rows, studies):
+    """Classify search results using authoritative Store records, without changing index format."""
+    eligible, pending, excluded = partition_studies([row["study_id"] for row in rows], studies)
+    return {"eligible": eligible, "pending": pending, "excluded": excluded}

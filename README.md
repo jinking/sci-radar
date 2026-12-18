@@ -20,3 +20,5 @@ python -B src/knowledge/cli.py audit --scope full
 - 72 Entity、169 Study、13 Case、481 Evidence、581 Fact、274 Relation、103 Event、7 Conflict。全量审计须通过 11/11。
 - production/part-* 按编号拼接即原始 ZIP。校验分片、整包 SHA-256、清单、源代码、配置、Store、快照及 K4。不要在 Git 中展开生产目录。完整快照合计约 15 MB，每次新版本必须重新生成生产归档和锁文件并独立复验。
 - 恢复不会提交或发布新事务。知识更新遵守 AGENTS.md。历史 M003 恢复流程保留在提交 418636599e6b87ab6ef381d89538389e265213d0，历史档案不在本次迁移范围。
+
+第二轮工程整改的隔离验证、证据包格式和限制见 [开发整改说明](docs/development-remediation.md)。生产锁和归档保持原样。

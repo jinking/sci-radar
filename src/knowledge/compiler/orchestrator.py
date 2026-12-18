@@ -236,6 +236,21 @@ def _resolve_impacted_targets(ctx: dict, scope: str, run_id: str = None, entity_
                 if cid in cases:
                     imp_cases.add(cid)
                     imp_entities.update(ctx["case_to_entities"].get(cid, []))
+            elif otype == "Evidence":
+                # Evidence changes can change a regulatory decision without an event change.
+                for ev in ctx["events"].values():
+                    if oid not in (ev.get("evidence_ids") or []):
+                        continue
+                    for eid in [ev.get("primary_entity_id"), *(ev.get("related_entity_ids") or [])]:
+                        if eid in entities:
+                            imp_entities.add(eid)
+                    sid, cid = ev.get("study_id"), ev.get("case_id")
+                    if sid in studies:
+                        imp_studies.add(sid)
+                        imp_entities.update(ctx["study_to_entities"].get(sid, []))
+                    if cid in cases:
+                        imp_cases.add(cid)
+                        imp_entities.update(ctx["case_to_entities"].get(cid, []))
             elif otype == "Conflict":
                 cf = payload or ctx["conflicts"].get(oid, {})
                 tref = cf.get("target_ref", "")

@@ -1,3 +1,4 @@
+from knowledge.compiler.study_policy import partition_studies, eligible_cases
 from knowledge.compiler.snapshot_compiler import classify_entity_research_stage
 from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts, crest_registry_limit
 
@@ -5,6 +6,8 @@ from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _col
 def _extract_population_summary(entity_id: str, ctx: dict) -> str:
     study_ids = ctx["entity_to_studies"].get(entity_id, [])
     case_ids = ctx["entity_to_cases"].get(entity_id, [])
+    study_ids, _, _ = partition_studies(study_ids, ctx["studies"])
+    case_ids = eligible_cases(case_ids, ctx)
     stages = set()
     ais_set = set()
     levels = set()
@@ -48,6 +51,8 @@ def compile_entity_intelligence(entity_id: str, ctx: dict, snapshot_history: lis
     case_ids = ctx["entity_to_cases"].get(entity_id, [])
     events = sorted(ctx["entity_to_events"].get(entity_id, []), key=lambda x: str(x.get("occurred_at", "")))
     stage_info = classify_entity_research_stage(entity_id, ctx, parts)
+    study_ids = stage_info["eligible_studies"]
+    case_ids = stage_info["confirmed_cases"]
     pop_summary = _extract_population_summary(entity_id, ctx)
     tech_routes = "、".join((ent.get("technology_tags") or ent.get("tech_routes")) or ["未标注"])
 
@@ -63,7 +68,7 @@ def compile_entity_intelligence(entity_id: str, ctx: dict, snapshot_history: lis
 
     if stage_info["commercial_signals"]:
         for sig in stage_info["commercial_signals"]:
-            lines.append(f"- **【原始事实】** 已商业化/监管许可信号：{sig}。")
+            lines.append(f"- **【原始事实】** 特定 SCI 适应症监管许可：{sig}。")
     if stage_info["registered_studies"]:
         for sid in stage_info["registered_studies"]:
             st = ctx["studies"][sid]
@@ -76,8 +81,10 @@ def compile_entity_intelligence(entity_id: str, ctx: dict, snapshot_history: lis
         lines.append(f"- **【原始事实】** 临床前/动物研究：{', '.join(stage_info['preclinical_studies'])}（已与人体疗效隔离）。")
     if events:
         for ev in events[-3:]:
-            lines.append(f"- **【原始事实】** 事件 `{ev['event_id']}`（{ev.get('occurred_at')}）：{(ev.get('title') or ev.get('summary'))}。")
+            label = "登记事件" if ev.get("verification_status") == "verified" else "待核验事件"
+            lines.append(f"- **【证据记录】** {label} `{ev['event_id']}`（{ev.get('occurred_at')}）：{(ev.get('title') or ev.get('summary'))}。")
 
+    lines.append(f"- **【证据评价】** 待核验研究 {len(stage_info['pending_studies'])} 项，未纳入阶段判断。")
     lines += ["", "## 2. 相对既往知识新增了什么"]
     cs = ctx.get("changeset")
     hist = snapshot_history or []

@@ -9,6 +9,8 @@ def main():
     parser.add_argument("--development-overlay", action="store_true")
     args = parser.parse_args()
     out = args.output.absolute()
+    if any(p.is_symlink() for p in (out, *out.parents)):
+        raise SystemExit("[RESTORE_PATH] symlink output is not allowed")
     lock = json.loads((root / 'production-lock.json').read_bytes())
     with tempfile.TemporaryDirectory() as temp:
         archive = Path(temp) / 'release.zip'

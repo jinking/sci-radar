@@ -52,3 +52,16 @@
 !/tools/knowledge_release/project.py
 !/tools/knowledge_release/g11_policy.py
 !/tools/knowledge_release/background.tsv
+
+# Reviewed engineering remediation only
+!/src/knowledge/compiler/study_policy.py
+!/src/knowledge/compiler/regulatory_policy.py
+!/src/knowledge/validation/
+!/src/knowledge/validation/evidence_integrity.py
+!/src/knowledge/ops_overlay.py
+!/tests/
+/tests/*
+!/tests/test_cr_evidence_integrity.py
+!/tests/test_cr_k4_policy.py
+!/tests/test_cr_overlay.py
+!/tests/test_k4_1_rectification.py

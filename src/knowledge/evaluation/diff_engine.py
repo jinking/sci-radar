@@ -105,7 +105,7 @@ def evaluate_operations_risk(operations: list) -> list:
                 reasons.append(f"recruitment_or_stage_status_change:{tid}")
         elif model == "Event" and kind == "insert":
             pl = op.get("payload") or {}
-            if pl.get("event_type") in ("clinical_followup", "regulatory_approval", "safety_signal", "recruitment_status_change"):
+            if pl.get("event_type") in ("clinical_followup", "regulatory_approval", "regulatory_event", "safety_signal", "recruitment_status_change"):
                 reasons.append(f"high_risk_event:{tid}")
     return sorted(set(reasons))
 

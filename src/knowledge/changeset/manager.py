@@ -21,6 +21,7 @@ from knowledge.store.manifest_manager import (
     load_manifest,
     restore_from_backup,
 )
+from knowledge.validation.evidence_integrity import verify_correction_evidence
 from knowledge.validation.validate_k1 import validate_object_against_spec, validate_store
 
 
@@ -584,6 +585,8 @@ def _build_staged_updates(base_dir: str, cs: dict, staging_dir: str, has_valid_a
                 "evidence_ids": pl.get("evidence_ids", []),
                 "verification_status": pl.get("verification_status", "pending"),
             }
+            if "regulatory_decision" in pl:
+                evt_obj["regulatory_decision"] = pl["regulatory_decision"]
             _stage_write(f"events/{ev_id}.yaml", evt_obj, "Event")
 
         elif model == "Candidate" and kind in ("queue_candidate", "register_candidate"):
@@ -833,6 +836,11 @@ def validate_run(base_dir: str, run_id: str) -> dict:
     os.makedirs(staging_dir, exist_ok=True)
 
     if not errors:
+        try:
+            verify_correction_evidence(base_dir, cs)
+        except ValueError as exc:
+            errors.append(str(exc))
+    if not errors:
         errors = _validate_in_staging_store(base_dir, cs, staging_dir)
 
     recomputed_risks = evaluate_operations_risk(cs.get("operations", []))
@@ -869,7 +877,12 @@ def approve_run(base_dir: str, run_id: str, reviewer: str, decision: str = "appr
             f"[INVALID_STATE_TRANSITION] Cannot approve ChangeSet in state '{cs['status']}'; must pass validate first"
         )
 
+    verify_correction_evidence(base_dir, cs)
+    with open(os.path.join(run_dir, "validation.json"), encoding="utf-8") as f:
+        validation = json.load(f)
     cs_hash = compute_changeset_content_hash(cs)
+    if validation.get("errors") or validation.get("changeset_content_hash") != cs_hash:
+        raise PermissionError("[VALIDATION_TAMPERED] ChangeSet changed after validation")
     approval_id = f"APPR-{run_id}"
     appr = {
         "approval_id": approval_id,
@@ -973,6 +986,7 @@ def commit_run(
         atomic_write_yaml(cs_path, cs)
         raise PermissionError(f"[VALIDATION_TAMPERED] Independent validation mismatch or blocked for {run_id}")
 
+    verify_correction_evidence(base_dir, cs)
     recomputed_risks = evaluate_operations_risk(cs.get("operations", []))
     needs_approval = len(recomputed_risks) > 0
     has_valid_approval = False
@@ -1024,6 +1038,7 @@ def commit_run(
                 f"[MANIFEST_CONFLICT] Base {cs['base_manifest_id']} != current {manifest['manifest_id']}"
             )
 
+        verify_correction_evidence(base_dir, cs)
         backup_files(store_dir, staged_rel_paths, backup_dir, indexes_dir=indexes_dir)
         try:
             for idx, rel in enumerate(staged_rel_paths):

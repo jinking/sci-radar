@@ -59,9 +59,9 @@ class TestSciClassification(unittest.TestCase):
     def test_sci_scope_and_stage_exclusion(self):
         from knowledge.compiler.snapshot_compiler import _is_sci_study, classify_entity_research_stage
         studies = {
-            "SCI": {"study_type":"clinical_trial","condition":"traumatic_sci","title":"pilot"},
-            "OTHER": {"study_type":"clinical_trial","condition":"non_sci_or_mixed","title":"Phase 3"},
-            "UNKNOWN": {"study_type":"clinical_trial","condition":"unknown","title":"Phase 3"},
+            "SCI": {"identity_status":"confirmed","study_type":"clinical_trial","condition":"traumatic_sci","title":"pilot"},
+            "OTHER": {"identity_status":"confirmed","study_type":"clinical_trial","condition":"non_sci_or_mixed","title":"Phase 3"},
+            "UNKNOWN": {"identity_status":"confirmed","study_type":"clinical_trial","condition":"unknown","title":"Phase 3"},
         }
         self.assertTrue(_is_sci_study(studies["SCI"]))
         self.assertFalse(_is_sci_study(studies["OTHER"]))
