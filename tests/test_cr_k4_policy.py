@@ -13,7 +13,8 @@ def study(identity="confirmed", condition="spinal_cord_injury", phase="Phase 3")
 
 
 def context(studies, events=(), evidence=None):
-    return dict(entity_to_studies={"E": list(studies)}, entity_to_cases={},
+    return dict(entity_to_studies={"E": list(studies)},
+                entity_to_relations={"E": [{"from_ref":"E", "to_ref":sid, "attribution_status":"verified", "relation_type":"participates_in_study", "entity_role":"临床试验参与中心"} for sid in studies]}, entity_to_cases={},
                 entity_to_events={"E": list(events)}, studies=studies, cases={},
                 evidence=evidence or {}, entities={"E": {"canonical_name_zh": "测试"}},
                 manifest={"manifest_id": "MAN-TEST"}, facts_by_subject={},

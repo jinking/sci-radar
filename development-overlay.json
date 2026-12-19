@@ -9,7 +9,7 @@
     },
     "src/knowledge/compiler/intelligence_compiler.py": {
       "original_sha256": "ff583ebfcc76a389a5dfd61bb5de70da493e36033712ac6128064a30705b9da3",
-      "development_sha256": "4745fdafd64f6f7c7f598058538eeff9b2cbcb853f1e9a1b36aa16c07c217b0e"
+      "development_sha256": "b92feb784685e40ea4fc75aed63c58ddfd3dad4586abd9cb4c0788a49bfa4c66"
     },
     "src/knowledge/compiler/orchestrator.py": {
       "original_sha256": "4a1bb21b4a29de3476bb298a8168fe7dea8920de0d803587a47b470021f7c4ab",
@@ -21,15 +21,15 @@
     },
     "src/knowledge/compiler/snapshot_compiler.py": {
       "original_sha256": "8662aa9a7e819d233d06ab1a985a5076fcfed14ebeeae7764719974f8bdf8dac",
-      "development_sha256": "bcb8f288ec18e42a15e6f2f48bc29f6b1804a63492bb4dc9e6ce7e75fc06bbd9"
+      "development_sha256": "8d9ad6f9944acd139c210692563859f39099ea1c48e43e6ba32bc4ffb9c5f719"
     },
     "src/knowledge/compiler/study_policy.py": {
       "original_sha256": null,
-      "development_sha256": "390695c4b9ec1c65c11d09dd5b2dce3fe2514c1d2ab57536373c89b2d2cbaff3"
+      "development_sha256": "f95cb9c3c48239b3cdfdb52aacf2b746b746df5b6b6f7ddf78624fb75a8a7f0b"
     },
     "src/knowledge/compiler/wiki_compiler.py": {
       "original_sha256": "8eb46ade034539c698b61ac30cdfd8583b3d1e0a6dd4b8b01e604e83432e53d9",
-      "development_sha256": "64d581407632467130b1fd997d84d1b4987db71ec97e427ef6cd9746e2fb609c"
+      "development_sha256": "af70658f6b7500e36e4f2988098bdff7aa8a674457d7c7ba97eddc605e8d9ef4"
     },
     "src/knowledge/evaluation/diff_engine.py": {
       "original_sha256": "915c9d88880be7ffd66a0ee763ad5caf8aee7e45b927abe801dca29739928ff8",
@@ -61,7 +61,7 @@
     },
     "tests/test_cr_k4_policy.py": {
       "original_sha256": null,
-      "development_sha256": "d3a9bf87a65295ad66389ffa070d5f983aca2ab0b1c6486e9a2930ddf9de2edd"
+      "development_sha256": "c361d224fe5b907007f249ca945e52e69807bae0cb2fffde92d5eeced6216fc4"
     },
     "tests/test_cr_overlay.py": {
       "original_sha256": null,
@@ -73,7 +73,7 @@
     },
     "tests/test_k1_regression.py": {
       "original_sha256": "e22546b6f0dffc7b3154ab6cba2ee5172e94e7f80d49bad4c3a45d7b37022847",
-      "development_sha256": "07ab60e4f50392d0af10480cf3ebfe61c7b5a12c1a4a0272fd28c68cfa370eaa"
+      "development_sha256": "ed643d9fb9bdbe4ed4e01aa25cd2b145331b875585dd21917ce7219ece2babe1"
     },
     "tests/test_k3_incremental.py": {
       "original_sha256": "11172c10ff7c6aef59742ad0af10c46bf808cce07dfd30785a8b637a28b03d53",
@@ -93,7 +93,7 @@
     },
     "tests/test_special_remediation.py": {
       "original_sha256": null,
-      "development_sha256": "48fb25c17e79703affdcac310a45c247819e621ce10bbb4681b9ff0e80706b99"
+      "development_sha256": "4d6819aa259584acaf084bda22a3d89a72c4c2e4269f84658e3eb5a23940c451"
     },
     "tests/test_fix03_bsi_plan.py": {
       "original_sha256": null,
@@ -118,6 +118,10 @@
     "src/knowledge/quality_cli.py": {
       "original_sha256": null,
       "development_sha256": "095f56977c4b23f09102eeb3e26b0d90308388ccae29ec5591ca9a087add23e7"
+    },
+    "tests/test_wiki_attribution_display.py": {
+      "original_sha256": null,
+      "development_sha256": "e7320a8eb4c98a4cff571946d07330e308e69a35d70390c304064ee21ba06366"
     }
   }
 }

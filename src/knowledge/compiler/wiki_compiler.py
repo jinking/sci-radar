@@ -1,6 +1,6 @@
 import os
 import re
-from knowledge.compiler.study_policy import partition_studies, eligible_cases
+from knowledge.compiler.study_policy import partition_studies, partition_entity_studies, eligible_entity_cases
 
 
 def _ev_citation(ev_id: str, evidence_map: dict) -> str:
@@ -19,11 +19,11 @@ def _collect_facts_for_entity(entity_id: str, ctx: dict) -> list:
     facts = {}
     for ft in ctx["facts_by_subject"].get(entity_id, []):
         facts[ft["fact_id"]] = ft
-    study_ids, _, _ = partition_studies(ctx["entity_to_studies"].get(entity_id, []), ctx["studies"])
+    study_ids, _, _ = partition_entity_studies(entity_id, ctx)
     for sid in study_ids:
         for ft in ctx["facts_by_subject"].get(sid, []):
             facts[ft["fact_id"]] = ft
-    for cid in eligible_cases(ctx["entity_to_cases"].get(entity_id, []), ctx):
+    for cid in eligible_entity_cases(entity_id, ctx):
         for ft in ctx["facts_by_subject"].get(cid, []):
             facts[ft["fact_id"]] = ft
     return sorted(facts.values(), key=lambda x: x["fact_id"])
@@ -224,8 +224,8 @@ def compile_entity_wiki(entity_id: str, ctx: dict) -> tuple:
         "",
     ]
 
-    eligible, pending, excluded = partition_studies(study_ids, ctx["studies"])
-    lines += [f"- 已确认 SCI 研究 {len(eligible)} 项，待核验 {len(pending)} 项，非 SCI 或范围未确认 {len(excluded)} 项。", ""]
+    eligible, pending, excluded = partition_entity_studies(entity_id, ctx)
+    lines += [f"- 已确认 SCI 研究 {len(eligible)} 项，待核验 {len(pending)} 项，非 SCI、范围未确认或仅作技术/背景关联 {len(excluded)} 项。", ""]
     if note := crest_registry_limit(eligible, ctx):
         lines += [f"- {note}", ""]
     if study_ids:
@@ -244,7 +244,7 @@ def compile_entity_wiki(entity_id: str, ctx: dict) -> tuple:
                 f"{ss.get('planned') if ss.get('planned') is not None else 'null'} | "
                 f"{ss.get('enrolled') if ss.get('enrolled') is not None else 'null'} | "
                 f"招募: {stat.get('recruitment')} / 结果: {stat.get('results')} | "
-                f"{'、'.join(dict.fromkeys(x.get('entity_role') or x.get('role') or '关联方' for x in rels if x.get('to_ref') == sid)) or '关联方'} ({rel.get('attribution_status', 'unknown')}) | {len(st_facts)} |"
+                f"{'、'.join(dict.fromkeys(_study_roles(x) for x in rels if x.get('to_ref') == sid)) or '关联方'} ({rel.get('attribution_status', 'unknown')}) | {len(st_facts)} |"
             )
     else:
         lines.append("- 当前无已关联的结构化 Study 记录。")
@@ -382,6 +382,9 @@ def compile_entity_wiki(entity_id: str, ctx: dict) -> tuple:
 
 
 def _study_roles(r):
+    # An unverified attribution must never be presented as an established role.
+    if r.get('attribution_status') != 'verified':
+        return '归属待核验'
     return r.get('entity_role') or r.get('role') or '关联方'
 
 def compile_study_wiki(study_id: str, ctx: dict) -> tuple:

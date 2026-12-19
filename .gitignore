@@ -65,3 +65,19 @@
 !/tests/test_cr_k4_policy.py
 !/tests/test_cr_overlay.py
 !/tests/test_k4_1_rectification.py
+
+# Reviewed Wiki attribution and read-only view tools
+!/tools/standard_view.py
+!/tests/test_wiki_attribution_display.py
+!/tests/test_standard_view.py
+!/docs/
+/docs/*
+!/docs/development-remediation.md
+
+!/public-index/
+/public-index/*
+!/public-index/manifest.json
+!/public-index/studies.json
+!/public-index/index.json
+!/public-index/sources.json
+!/public-index/wiki.md

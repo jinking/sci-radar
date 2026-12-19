@@ -1,0 +1,12 @@
+{
+  "schema": "sci-radar-standard-view-v2",
+  "view_id": "PUBLIC-BIBLIOGRAPHIC-INDEX-20261219",
+  "scope": "Partial bibliographic index, not the production Store or a clinical evidence review",
+  "study_count": 1,
+  "files": {
+    "studies.json": "8995a011194a6fc7b44748282ac61323f5b8c8f745ac7904bd49edffad59fcb5",
+    "index.json": "690f14e72f64b53f69a49cefb23c9bf7f2311c1b6ab8df44b2e96b176edd1948",
+    "wiki.md": "d495ded24c3d9a71181da2d05944e2fa21e985b2cd2df42e1687c58c052fbac0",
+    "sources.json": "ad4157200c6e8c761fa106380ebad53cc49f10893934e81954b7a3f6e3286494"
+  }
+}

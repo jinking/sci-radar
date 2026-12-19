@@ -66,7 +66,8 @@ class TestSciClassification(unittest.TestCase):
         self.assertTrue(_is_sci_study(studies["SCI"]))
         self.assertFalse(_is_sci_study(studies["OTHER"]))
         self.assertFalse(_is_sci_study(studies["UNKNOWN"]))
-        ctx = {"entity_to_studies":{"E":list(studies)},"entity_to_cases":{},
+        ctx = {"entity_to_studies":{"E":list(studies)},
+               "entity_to_relations":{"E":[{"from_ref":"E","to_ref":sid,"attribution_status":"verified", "relation_type":"participates_in_study", "entity_role":"临床试验参与中心"} for sid in studies]}, "entity_to_cases":{},
                "entity_to_events":{},"studies":studies}
         stages = classify_entity_research_stage("E",ctx,{"isolated_preclinical":[]})
         self.assertEqual(stages["early_studies"], ["SCI"])
