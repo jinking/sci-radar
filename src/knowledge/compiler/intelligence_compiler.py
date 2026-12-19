@@ -1,4 +1,4 @@
-from knowledge.compiler.study_policy import partition_studies, eligible_cases
+from knowledge.compiler.study_policy import partition_studies, partition_entity_studies, eligible_entity_cases
 from knowledge.compiler.snapshot_compiler import classify_entity_research_stage
 from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts, crest_registry_limit
 
@@ -12,8 +12,8 @@ def _operation_label(operation):
 def _extract_population_summary(entity_id: str, ctx: dict) -> str:
     study_ids = ctx["entity_to_studies"].get(entity_id, [])
     case_ids = ctx["entity_to_cases"].get(entity_id, [])
-    study_ids, _, _ = partition_studies(study_ids, ctx["studies"])
-    case_ids = eligible_cases(case_ids, ctx)
+    study_ids, _, _ = partition_entity_studies(entity_id, ctx)
+    case_ids = eligible_entity_cases(entity_id, ctx)
     stages = set()
     ais_set = set()
     levels = set()

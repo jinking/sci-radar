@@ -17,6 +17,11 @@ from knowledge.indexes.builder import build_pilot_indexes
 from knowledge.validation.validate_k1 import validate_store
 
 
+def load_json(path):
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
 def load_jsonl(path):
     with open(path, "r", encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
@@ -696,7 +701,7 @@ class TestK1PilotRegression(unittest.TestCase):
             self.assertNotIn("NEG-", s["study_id"])
 
     def test_34_k21_summary_rows_not_in_facts_or_reconciliation(self):
-        rec = json.load(open(os.path.join(BASE_DIR, "imports/full_input_reconciliation.json"), "r", encoding="utf-8"))
+        rec = load_json(os.path.join(BASE_DIR, "imports/full_input_reconciliation.json"))
         self.assertEqual(rec["three_distinct_metrics"]["2_structured_sheet_business_migration"]["excluded_summary_rows"], 4)
         for fp in glob.glob(os.path.join(BASE_DIR, "store/facts/*.yaml")):
             ft = load_yaml(fp)
@@ -704,7 +709,7 @@ class TestK1PilotRegression(unittest.TestCase):
             self.assertNotIn("完全核实数", str(ft.get("value")))
 
     def test_35_k21_heterogeneous_sheet_header_mapping_23_26(self):
-        clog = json.load(open(os.path.join(BASE_DIR, "imports/k2_1_correction_log.json"), "r", encoding="utf-8"))
+        clog = load_json(os.path.join(BASE_DIR, "imports/k2_1_correction_log.json"))
         samples = clog["k2_02_fixed_regression_samples"]
         for nid in ("NUM-B07-04", "NUM-B07-07", "NUM-B06-03", "NUM-B06-10"):
             self.assertIn(nid, samples)
@@ -726,19 +731,19 @@ class TestK1PilotRegression(unittest.TestCase):
     def test_37_k21_multi_metric_decomposed_to_atomic_facts(self):
         for fid in ("FACT-K21-NUM-B06-10-IMPLANTATION", "FACT-K21-NUM-B06-10-REMOVAL", "FACT-K21-NUM-B06-10-ADAPTATION", "FACT-K21-NUM-B07-04-WEEKS", "FACT-K21-NUM-B07-04-SIZE"):
             self.assertTrue(os.path.exists(os.path.join(BASE_DIR, f"store/facts/{fid}.yaml")), f"Missing {fid}")
-        hmap = json.load(open(os.path.join(BASE_DIR, "imports/k2_1_historical_id_mapping.json"), "r", encoding="utf-8"))
+        hmap = load_json(os.path.join(BASE_DIR, "imports/k2_1_historical_id_mapping.json"))
         self.assertGreater(len(hmap["study_reclassifications"]), 10)
         self.assertGreater(len(hmap["fact_decompositions"]), 50)
 
     def test_38_k21_duplicate_inputs_have_target_record_id(self):
-        rec = json.load(open(os.path.join(BASE_DIR, "imports/full_input_reconciliation.json"), "r", encoding="utf-8"))
+        rec = load_json(os.path.join(BASE_DIR, "imports/full_input_reconciliation.json"))
         dups = [r for r in rec["records"] if r["status"] == "duplicate"]
         self.assertGreater(len(dups), 0)
         for d in dups:
             self.assertTrue(bool(d.get("target_record_id")), f"Duplicate record missing target_record_id: {d}")
 
     def test_39_k21_three_metrics_computed_from_real_business_rows(self):
-        rec = json.load(open(os.path.join(BASE_DIR, "imports/full_input_reconciliation.json"), "r", encoding="utf-8"))
+        rec = load_json(os.path.join(BASE_DIR, "imports/full_input_reconciliation.json"))
         m = rec["three_distinct_metrics"]
         self.assertIn("1_source_file_archival_coverage", m)
         self.assertIn("2_structured_sheet_business_migration", m)
@@ -750,7 +755,7 @@ class TestK1PilotRegression(unittest.TestCase):
         for fp in glob.glob(os.path.join(BASE_DIR, "store/facts/*.yaml")):
             ft = load_yaml(fp)
             self.assertNotEqual(ft.get("predicate"), "atomic_verified_metric", f"Unsplit predicate found in {ft['fact_id']}")
-        cand = json.load(open(os.path.join(BASE_DIR, "imports/candidate_facts_queue.json"), "r", encoding="utf-8"))
+        cand = load_json(os.path.join(BASE_DIR, "imports/candidate_facts_queue.json"))
         self.assertGreater(cand["total_candidates"], 50)
         for item in cand["items"]:
             ft = load_yaml(os.path.join(BASE_DIR, f"store/facts/{item['fact_id']}.yaml"))
@@ -759,7 +764,7 @@ class TestK1PilotRegression(unittest.TestCase):
             self.assertTrue(bool(ft.get("candidate_value")))
 
     def test_41_shenfu_14_row26_gcp_maps_to_gcp_not_poc(self):
-        rec = json.load(open(os.path.join(BASE_DIR, "imports/full_input_reconciliation.json"), "r", encoding="utf-8"))
+        rec = load_json(os.path.join(BASE_DIR, "imports/full_input_reconciliation.json"))
         row26 = next(r for r in rec["records"] if "14_b03_numbers.xlsx" in r["source"] and r["row_num"] == 26)
         self.assertEqual(row26["status"], "duplicate")
         self.assertEqual(row26["target_record_id"], "FACT-BSI-GCP-ENROLLED-PENDING")
@@ -773,13 +778,22 @@ class TestK1PilotRegression(unittest.TestCase):
                 self.assertNotIn("原理样机", s["title"])
 
     def test_43_honest_reconciliation_and_no_hardcoded_nct06881134(self):
-        ppq = json.load(open(os.path.join(BASE_DIR, "imports/pending_processing_queue.json"), "r", encoding="utf-8"))
+        ppq = load_json(os.path.join(BASE_DIR, "imports/pending_processing_queue.json"))
         self.assertEqual(ppq["total_pending_processing"], 51)
         dedup_items = [x for x in ppq["items"] if x["content_type"] == "cross_batch_dedup_worksheet"]
         self.assertEqual(len(dedup_items), 5)
         for d in dedup_items:
             self.assertEqual(d["processing_status"], "pending_processing")
             self.assertNotIn("target_record_id", d)
+
+class ResourceReleaseTests(unittest.TestCase):
+    def test_load_json_closes_stream(self):
+        import io
+        from unittest.mock import patch
+        stream = io.StringIO('{"value": 1}')
+        with patch("builtins.open", return_value=stream):
+            self.assertEqual(load_json("fixture.json"), {"value": 1})
+        self.assertTrue(stream.closed)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

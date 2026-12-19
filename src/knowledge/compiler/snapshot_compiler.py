@@ -7,7 +7,7 @@ import yaml
 from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts, crest_registry_limit
 
 
-from knowledge.compiler.study_policy import SCI_CONDITIONS, partition_studies, eligible_cases, study_eligibility
+from knowledge.compiler.study_policy import SCI_CONDITIONS, partition_studies, partition_entity_studies, confirmed_entity_study_ids, eligible_entity_cases, study_eligibility
 from knowledge.compiler.regulatory_policy import sci_marketing_decisions
 import re
 
@@ -53,7 +53,7 @@ def classify_entity_research_stage(entity_id: str, ctx: dict, parts: dict) -> di
         f"{d['region']} / {d['decision']} / {d['decided_at']} / {', '.join(d['evidence_ids'])}"
         for d in decisions
     ]
-    eligible, pending, excluded = partition_studies(study_ids, ctx["studies"])
+    eligible, pending, excluded = partition_entity_studies(entity_id, ctx)
     registered_studies, early_studies, preclinical_studies = [], [], []
     for sid in eligible:
         st = ctx["studies"][sid]
@@ -70,7 +70,7 @@ def classify_entity_research_stage(entity_id: str, ctx: dict, parts: dict) -> di
                 early_studies.append(sid)
         elif stype in ("case_report", "observational", "observational_clinical"):
             early_studies.append(sid)
-    confirmed_cases = eligible_cases(case_ids, ctx)
+    confirmed_cases = eligible_entity_cases(entity_id, ctx)
 
     stages_present = []
     if commercial_signals:
@@ -116,7 +116,8 @@ def compile_entity_snapshot(entity_id: str, ctx: dict, snapshots_root: str) -> d
     conflict_ids = [cf["conflict_id"] for cf in conflicts]
 
     fact_rev_refs = {f["fact_id"]: f.get("revision", 1) for f in all_facts}
-    excluded = [sid for sid in study_ids if not _is_sci_study(ctx["studies"][sid])]
+    confirmed_links = confirmed_entity_study_ids(entity_id, ctx)
+    excluded = [sid for sid in study_ids if not _is_sci_study(ctx["studies"][sid]) or sid not in confirmed_links]
     policy_state = {
         "studies": {sid: ctx["studies"][sid] for sid in sorted(study_ids)},
         "cases": {cid: ctx.get("cases", {}).get(cid) for cid in sorted(case_ids)},

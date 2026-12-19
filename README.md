@@ -1,24 +1,56 @@
 # SCI Radar
 
-当前源码含待发布的工程整改。默认 bootstrap 校验开发源码清单并恢复锁定的生产归档。若要在隔离目录测试整改源码，参见 [开发验证](docs/development-remediation.md)。合并工程代码不会修改生产 Store 或批准知识变更。
-本版本在私有仓库内保存完整生产归档。授权人员可从全新克隆恢复 1,700 条记录，无需 Google Drive、ChatGPT 或历史会话。仓库读权限覆盖原始资料、病例和审批记录。不要公开、转发或授予未经授权的 Agent。
+工程源码包含 K3 证据保护、K4 研究归属和监管状态规则、只读质量扫描及隔离恢复工具。知识库写入须单独完成 K3 审批。工程合并不授予生产事务权限。
 
-## 快速开始
-使用 Python 3.11+ 和安装了 PyYAML 的虚拟环境。在仓库根目录运行以下命令。依赖安装需要包源或本地缓存，恢复和审计不联网。
+## 当前版本
+
+仓库已有生产锁仍指向 `MAN-RUN-STRATEGY-COMBINATION-PILOT-V1`，共 1,700 条记录。最新本地正式版本为 `MAN-RUN-FIX03-BSI-PLAN-V2`，共 1,701 条记录。此次代码发布未替换生产归档、锁或历史 Wiki。完整的 1,701 条归档和正式 Wiki 仍需独立授权分发。仓库中的 knowledge/ 是历史阅读投影。
+
+## 工程恢复
+
+使用 Python 3.11+ 安装 requirements.txt。以下命令仅在有权使用仓库已有归档的环境运行。归档包含需单独核验许可的历史资料，请勿外传。
 
 ```sh
 python -m pip install -r requirements.txt
-python -B tools/bootstrap.py --output ../sci-radar-restored
+python -B tools/bootstrap.py --output ../sci-radar-restored --development-overlay
+python -B tools/apply_development_overlay.py --baseline ../sci-radar-restored/baseline
 cd ../sci-radar-restored/baseline
 python -B src/knowledge/cli.py audit --scope full
 ```
 
-输出目录必须是仓库外的新路径。省略 --output 时使用仓库同级的「仓库目录名-production」。已存在的目录不会被覆盖。日常工作进入恢复后的 baseline/，从 store/、wiki/ 和 indexes/ 查询。日志位于恢复目录的 logs/，原始证据在 baseline/snapshots/。仓库根部 knowledge/ 保留 M003 历史阅读投影，不包含最新增量。
+输出目录必须是仓库外的新目录。恢复不会执行生产事务。运行测试时在隔离恢复目录中执行以下命令。
 
-## 验收
-- Manifest 为 MAN-RUN-STRATEGY-COMBINATION-PILOT-V1，Store Digest 为 6215fff3f1fe1159b1000404b7157281938c4a648bb7ed2197cdab804f1383b9。
-- 72 Entity、169 Study、13 Case、481 Evidence、581 Fact、274 Relation、103 Event、7 Conflict。全量审计须通过 11/11。
-- production/part-* 按编号拼接即原始 ZIP。校验分片、整包 SHA-256、清单、源代码、配置、Store、快照及 K4。不要在 Git 中展开生产目录。完整快照合计约 15 MB，每次新版本必须重新生成生产归档和锁文件并独立复验。
-- 恢复不会提交或发布新事务。知识更新遵守 AGENTS.md。历史 M003 恢复流程保留在提交 418636599e6b87ab6ef381d89538389e265213d0，历史档案不在本次迁移范围。
+```sh
+python -B -W always::ResourceWarning -m unittest discover -s tests -v
+```
 
-第二轮工程整改的隔离验证、证据包格式和限制见 [开发整改说明](docs/development-remediation.md)。生产锁和归档保持原样。
+部分 FIX03 测试需要经过授权的独立证据夹具。缺失时不得将未执行或失败的测试记为通过。开发覆盖清单及恢复限制见 [开发整改说明](docs/development-remediation.md)。
+
+## 只读查询与质量检查
+
+恢复后可读取 baseline/store、baseline/wiki 和 baseline/indexes。以下命令在恢复目录运行，输出须为新文件。
+
+```sh
+PYTHONPATH=src python -B -m knowledge.quality_cli --store store --output /tmp/sci-radar-quality.json
+```
+
+质量扫描只报告疑点，不修改事实。独立标准视图可用 `python tools/standard_view.py --view VIEW --manifest-sha256 HASH` 校验。视图须先经许可审核，清单哈希须由所有者通过独立渠道提供。加上 `--wiki` 或 `--query ID` 可读取视图。此模式不执行完整生产审计。
+
+## 证据与分发
+
+日常源码开发不依赖 Google Drive。K3 原件真实性校验需要可信 Evidence Bundle、原始快照和独立固定的 `SCI_RADAR_EVIDENCE_BUNDLE_SHA256`。完整恢复和生产审批须使用匹配的授权归档及锁文件。缺少原件时不得宣称完整验证。禁止上传受限、敏感或许可未知的原件。
+
+## 可分发的独立索引
+
+`public-index/` 是从 PubMed 论文索引摘要提取编号后形成的单项书目索引。分类为本项目派生标签。未复制论文正文或摘要，未核验全文、疗效、机构归属和生产 Fact。它不替代正式 Wiki 或 1,701 条生产 Store。
+
+```sh
+python -B tools/standard_view.py --view public-index --manifest-sha256 319efc8f38041f9f7d8cce834f9b2428cd8e87ad066565638c4f74aad14cf175 --wiki
+python -B tools/standard_view.py --view public-index --manifest-sha256 319efc8f38041f9f7d8cce834f9b2428cd8e87ad066565638c4f74aad14cf175 --sources
+```
+
+清单哈希固定此索引版本。真实证据校验仍须独立获取可信原件。索引只提供离线只读查询，无法代替完整审计或 K3 审批。
+
+标准视图测试在仓库根目录单独运行
+
+    python -B -W always::ResourceWarning -m unittest discover -s tests -p test_standard_view.py -v
