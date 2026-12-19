@@ -3,6 +3,12 @@ from knowledge.compiler.snapshot_compiler import classify_entity_research_stage
 from knowledge.compiler.wiki_compiler import _collect_conflicts_for_entity, _collect_facts_for_entity, _partition_facts, crest_registry_limit
 
 
+def _operation_label(operation):
+    """Render the canonical K3 operation fields in the change narrative."""
+    return " ".join("`" + str(operation.get(key) or "未提供") + "`"
+                    for key in ("operation", "model", "target_id"))
+
+
 def _extract_population_summary(entity_id: str, ctx: dict) -> str:
     study_ids = ctx["entity_to_studies"].get(entity_id, [])
     case_ids = ctx["entity_to_cases"].get(entity_id, [])
@@ -94,7 +100,7 @@ def compile_entity_intelligence(entity_id: str, ctx: dict, snapshot_history: lis
             f"- **【原始事实】** 本次由已提交增量变更集 `{cs.get('run_id')}`（`committed_manifest_id={cs.get('committed_manifest_id')}`）触发，共包含 {len(ops)} 项原子操作："
         )
         for op in ops[:5]:
-            lines.append(f"  - `{op.get('op')}` `{op.get('object_type')}` `{op.get('object_id')}`")
+            lines.append(f"  - {_operation_label(op)}")
     elif len(hist) >= 2:
         prev, curr = hist[-2], hist[-1]
         new_facts = sorted(set(curr.get("fact_revision_refs", {}).keys()) - set(prev.get("fact_revision_refs", {}).keys()))
