@@ -97,3 +97,10 @@
 !/tests/test_restore_projection.py
 
 !/tests/test_projection_release.py
+
+# Synthetic K3 adapter fixture required by the regression suite
+!/tests/fixtures/
+!/tests/fixtures/k3/
+!/tests/fixtures/k3/sample_md_pkg/
+!/tests/fixtures/k3/sample_md_pkg/content.md
+!/tests/fixtures/k3/sample_md_pkg/meta.yaml

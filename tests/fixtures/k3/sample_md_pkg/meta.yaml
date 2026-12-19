@@ -1,0 +1,31 @@
+raw_id: "RAW-SIM-MD-001"
+raw_version_id: "v1"
+title: "[SIMULATED] NCT06881134 6个月随访结果更新"
+source_url: "https://example.org/simulated/nct06881134-6m-followup"
+source_type: "original_paper"
+source_authority: "primary"
+published_at: "2026-12-14"
+event_at: "2026-12-10"
+is_simulated: true
+identifiers:
+  nct_ids: ["NCT06881134"]
+entity_mentions:
+  - entity_id: "SCI-ENT-01"
+    name: "脑虎科技"
+claims:
+  - predicate: "clinical_followup_result"
+    subject_ref: "STD-NCT06881134"
+    value: "6M_ASIA_MOTOR_GAIN_+6_SIMULATED"
+    unit: "score_points"
+    effective_at: "2026-12-10"
+    verification_status: "verified"
+    source_support_status: "直接支持"
+    risk_category: "clinical_efficacy_or_safety"
+    support_note: "模拟随访结果用于 K3 增量加工验证，不进入正式医学记录"
+event_mentions:
+  - event_type: "clinical_followup"
+    title: "[SIMULATED] NCT06881134 6个月随访结果发布"
+    occurred_at: "2026-12-10"
+    primary_entity_id: "SCI-ENT-01"
+    study_id: "STD-NCT06881134"
+    risk_category: "clinical_efficacy_or_safety"
