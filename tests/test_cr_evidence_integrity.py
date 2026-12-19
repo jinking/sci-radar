@@ -12,6 +12,7 @@ from knowledge.validation.evidence_integrity import (
     evidence_availability, verify_correction_evidence, verify_local_evidence,
 )
 from knowledge.changeset.manager import validate_run, approve_run, commit_run, compute_changeset_content_hash
+from knowledge.store.manifest_manager import compute_store_digest
 
 
 def digest(data):
@@ -133,7 +134,7 @@ class EvidenceIntegrityTests(unittest.TestCase):
 
     def prepare_run(self):
         (self.base / "store").mkdir(exist_ok=True)
-        (self.base / "store/manifest.yaml").write_text("manifest_id: MAN-TEST\nstore_environment: sandbox\n")
+        (self.base / "store/manifest.yaml").write_text("manifest_id: MAN-TEST\nstore_environment: sandbox\nstore_digest: " + compute_store_digest(str(self.base / "store")) + "\n")
         run = self.base / "runs/RUN-TEST"
         run.mkdir(parents=True)
         self.cs["changeset_content_hash"] = compute_changeset_content_hash(self.cs)
@@ -164,3 +165,20 @@ class EvidenceIntegrityTests(unittest.TestCase):
         result = validate_run(str(self.base), "RUN-TEST")
         self.assertEqual(result["status"], "BLOCKED")
         self.assertIn("EVIDENCE_SNAPSHOT_UNAVAILABLE", result["validation_errors"][0])
+
+    def test_store_change_after_validation_blocks_approval(self):
+        self.prepare_run()
+        with patch("knowledge.changeset.manager._validate_in_staging_store", return_value=[]):
+            self.assertEqual(validate_run(str(self.base), "RUN-TEST")["status"], "PENDING_REVIEW")
+        (self.base / "store/tamper.yaml").write_text("changed: true\n")
+        with self.assertRaisesRegex(ValueError, "STORE_BASELINE_MISMATCH"):
+            approve_run(str(self.base), "RUN-TEST", "reviewer")
+
+    def test_store_change_after_approval_blocks_commit(self):
+        self.prepare_run()
+        with patch("knowledge.changeset.manager._validate_in_staging_store", return_value=[]):
+            validate_run(str(self.base), "RUN-TEST")
+        approve_run(str(self.base), "RUN-TEST", "reviewer")
+        (self.base / "store/tamper.yaml").write_text("changed: true\n")
+        with self.assertRaisesRegex(ValueError, "STORE_BASELINE_MISMATCH"):
+            commit_run(str(self.base), "RUN-TEST")

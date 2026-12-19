@@ -52,3 +52,21 @@ python -B tools/apply_development_overlay.py --baseline ../sci-radar-dev/baselin
 ```
 
 Windows 原生环境尚未验证。证据快照的安全读取使用 POSIX 的 O_NOFOLLOW 和 dir_fd。工程测试使用合成夹具。真实医学审核仍需取得原件和独立核验清单。
+
+## V3 独立审查后的纠正保护
+
+FIX03 BSI 和 NEO EXP 的 `effective_at` 使用 `Pending`。WHO 的刷新日期属于来源日期。审核日期保存在 `reviewed_at`。原始 Fact 和证据关系保留在修订历史中。任何候选内容变化都需要重新生成并审核内容哈希。
+
+K3 在 validate、approve、commit 前检查 Store 与 Manifest 摘要。commit 在写锁内再次检查。FIX03 限定事务只接受指定的 Evidence 和 Fact 操作。证据清单由所有者独立核验并通过 `SCI_RADAR_EVIDENCE_BUNDLE_SHA256` 固定。环境变量本身不提供身份认证。生产部署须保护清单、快照、环境变量和审批记录的写权限。
+
+本次保留两组 FIX03 的窄范围约束。后续可将经所有者签署的授权规则与通用校验分离。迁移前须验证授权内容哈希、基线、字段和原始证据，禁止使用候选自声明规则。
+
+K4 Intelligence 使用 K3 的 operation、model、target_id 输出变更记录。增量产物只包含受影响对象。全量和增量的变更叙述、快照时间与清单范围可以不同。
+
+## 只读数据质量检查
+
+```bash
+PYTHONPATH=src python -B -m knowledge.quality_cli --store store --stage audit --output /new/path/quality.json
+```
+
+输出路径须位于 Store 外且尚不存在。stage 可取 ingestion、k3、k4、audit。检查只生成报告，不修改 Store，也不阻断提交。采集人员可在归一化时检查物种和来源；K3 审核人员可检查 Fact、身份和人数口径；K4 发布人员可检查阶段和监管结构。规则说明和人工复核范围见交付包。任何强制阻断需要独立评估和另行部署。

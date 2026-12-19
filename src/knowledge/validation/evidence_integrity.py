@@ -8,7 +8,8 @@ import os
 from pathlib import Path, PurePosixPath
 import re
 import stat
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qs
+from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
 import yaml
 
@@ -86,6 +87,22 @@ def load_bundle(base_dir, pin=None):
     return bundle
 
 
+class _RegistryText(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+
+    def handle_data(self, data):
+        if data.strip():
+            self.parts.append(data.strip())
+
+
+def registry_text(data):
+    parser = _RegistryText()
+    parser.feed(data.decode("utf-8-sig"))
+    return " ".join(parser.parts)
+
+
 def check_source_identity(url, data):
     """Check machine-readable registry and PubMed identities when applicable."""
     parsed = urlparse(url)
@@ -98,6 +115,21 @@ def check_source_identity(url, data):
             fail("EVIDENCE_SOURCE_IDENTITY", "missing registry identity")
         if not match or actual.upper() != match.group(1).upper():
             fail("EVIDENCE_SOURCE_IDENTITY", url)
+    elif host == "api.biorxiv.org":
+        match = re.search(r"/details/medrxiv/(10\.1101/[0-9.]+)(?:/|$)", parsed.path, re.I)
+        try:
+            records = json.loads(data)["collection"]
+            valid = bool(records) and all(str(r.get("doi", "")).lower() == match.group(1).lower()
+                                          and str(r.get("version", "")).isdigit() for r in records)
+        except (ValueError, KeyError, TypeError, AttributeError):
+            valid = False
+        if not match or not valid:
+            fail("EVIDENCE_SOURCE_IDENTITY", "medRxiv DOI or version mismatch")
+    elif host == "trialsearch.who.int":
+        ids = parse_qs(parsed.query).get("TrialID", [])
+        actual = re.search(r"\bMain ID:\s*(ChiCTR[0-9]+)\b", registry_text(data))
+        if len(ids) != 1 or not actual or actual.group(1) != ids[0]:
+            fail("EVIDENCE_SOURCE_IDENTITY", "WHO registry identity mismatch")
     elif host == "pubmed.ncbi.nlm.nih.gov":
         match = re.search(r"/(\d+)(?:/|$)", parsed.path)
         try:
@@ -137,8 +169,51 @@ def verify_local_evidence(base_dir, ev, anchor, raw_ref, transactions):
             fail("EVIDENCE_RAW_REF_MISMATCH", str(ev["evidence_id"]))
 
 
+def check_fix03_transaction_scope(cs):
+    """Constrain the two reviewed transactions to their declared operations."""
+    contracts = {
+        "RUN-FIX03-BSI-PLAN-V2": ("EVID-FIX03-CHICTR", "FACT-BSI-POC-PLANNED",
+                                  "STD-CHICTR2500095359", "correct_bsi_registered_plan_v2"),
+        "RUN-FIX03-NEO-EXP-PENDING-V2": ("EVID-FIX03-MEDRXIV", "FACT-NEO-EXP-PLANNED",
+                                         "STD-NCT05920174", "retire_unproven_plan_v2"),
+    }
+    contract = contracts.get(cs.get("run_id"))
+    if not contract:
+        return
+    eid, fid, sid, mode = contract
+    ops = cs.get("operations") or []
+    if len(ops) != 2 or cs.get("affected_study_ids") != [sid] or cs.get("affected_entity_ids") or cs.get("affected_case_ids"):
+        fail("CORRECTION_SCOPE", "unexpected operations or affected objects")
+    expected = {("Evidence", "insert", eid), ("Fact", "revise", fid)}
+    actual = set()
+    for op in ops:
+        if set(op) != {"model", "operation", "target_id", "payload"} or not isinstance(op["payload"], dict):
+            fail("CORRECTION_SCOPE", "unexpected operation fields")
+        actual.add((op["model"], op["operation"], op["target_id"]))
+        if op["model"] == "Evidence":
+            fields = {"evidence_id", "raw_id", "raw_version_id", "source_sha256", "source_url",
+                      "source_snapshot_path", "raw_availability", "access_status", "source_type",
+                      "source_authority", "content_evidence_type", "source_date", "verified_at",
+                      "locator", "excerpt", "provenance_group_id"}
+            metadata = {
+                "EVID-FIX03-CHICTR": ("registry_mirror", "WHO ICTRP", "official_registry_page", "2025-01-13"),
+                "EVID-FIX03-MEDRXIV": ("preprint", "medRxiv via bioRxiv API", "preprint_version_metadata", "2026-10-30"),
+            }[eid]
+            ev = op["payload"]
+            if (set(ev) != fields or ev.get("evidence_id") != eid
+                    or tuple(ev.get(k) for k in ("source_type", "source_authority", "content_evidence_type", "source_date")) != metadata
+                    or ev.get("verified_at") != "2026-12-19"):
+                fail("CORRECTION_SCOPE", "unexpected evidence metadata")
+        if op["model"] == "Fact" and (op["payload"].get("revision_mode") != mode
+                                     or op["payload"].get("evidence_id") != eid):
+            fail("CORRECTION_SCOPE", "unexpected revision")
+    if actual != expected:
+        fail("CORRECTION_SCOPE", "unexpected target")
+
+
 def verify_correction_evidence(base_dir, cs):
     """Verify exact-source operations at transaction boundaries."""
+    check_fix03_transaction_scope(cs)
     refs = set()
     for op in cs.get("operations", []):
         kind = op.get("operation", "")
@@ -150,7 +225,7 @@ def verify_correction_evidence(base_dir, cs):
                 fail("EVIDENCE_REQUIRED", "regulatory decision")
             refs.update(ids)
         exact = (kind.startswith("correct_") or kind in ("quarantine_identity", "link_m003_stimo_lineage")
-                 or (kind == "revise" and payload.get("revision_mode") == "retire_unproven_plan"))
+                 or (kind == "revise" and payload.get("revision_mode") in ("retire_unproven_plan", "retire_unproven_plan_v2", "correct_bsi_registered_plan_v2")))
         if exact:
             ids = list(op.get("evidence_ids") or [])
             if payload.get("evidence_id"):
@@ -189,3 +264,19 @@ def verify_correction_evidence(base_dir, cs):
                 store_verified = True
             anchor = stored
         verify_local_evidence(base_dir, ev, anchor, cs.get("raw_ref") or {}, bundle.get("transactions", {}))
+
+    for op in cs.get("operations", []):
+        payload = op.get("payload") or {}
+        if op.get("operation") != "revise" or payload.get("revision_mode") != "correct_bsi_registered_plan_v2":
+            continue
+        eid = payload.get("evidence_id")
+        ev = inserted.get(eid) or {}
+        if not (eid == "EVID-FIX03-CHICTR"
+                and ev.get("source_url") == "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2500095359"
+                and ev.get("source_sha256") == "bba2c45acfd9b723d2b802496aaf64aa34fa9916c185213b9d0405ab949272fb"
+                and type(payload.get("value")) is int and payload["value"] == 3):
+            fail("FIX03_SOURCE_SCOPE", "unexpected source or value")
+        content = registry_text(read_snapshot(base_dir, ev["source_snapshot_path"]))
+        if not (re.search(r"\bStudy design:\s*Single arm\b", content)
+                and re.search(r"\bTarget sample size:\s*Experimental group:\s*3\s*;", content)):
+            fail("FIX03_SOURCE_CONTENT", "single-arm target count not found")

@@ -5,6 +5,7 @@ import os
 import re
 import shutil
 import time
+from datetime import date
 import yaml
 
 from knowledge.adapters.raw_adapter import load_raw_package
@@ -279,21 +280,83 @@ def _build_staged_updates(base_dir: str, cs: dict, staging_dir: str, has_valid_a
             if ft is None:
                 raise ValueError(f"[FK_ERROR] Fact not found: {fid}")
             pl = op["payload"]
-            if pl.get("revision_mode") == "retire_unproven_plan":
+            if pl.get("revision_mode") == "correct_bsi_registered_plan_v2":
+                sid = "STD-CHICTR2500095359"
+                eid = "EVID-FIX03-CHICTR"
+                source = existing_ev.get(eid, {})
+                manifest = load_manifest(base_dir)
+                keys = {"revision_mode", "expected_revision", "value", "value_state", "evidence_id", "effective_at", "reviewed_at"}
+                if not (
+                    kind == "revise" and cs.get("run_id") == "RUN-FIX03-BSI-PLAN-V2"
+                    and manifest.get("manifest_id") == "MAN-RUN-STRATEGY-COMBINATION-PILOT-V1"
+                    and manifest.get("store_digest") == "6215fff3f1fe1159b1000404b7157281938c4a648bb7ed2197cdab804f1383b9"
+                    and compute_store_digest(os.path.join(base_dir, "store")) == manifest["store_digest"]
+                    and fid == "FACT-BSI-POC-PLANNED" and set(pl) == keys
+                    and ft.get("subject_ref") == sid and ft.get("predicate") == "planned_enrollment"
+                    and type(pl["expected_revision"]) is int and ft.get("revision") == pl["expected_revision"] == 1
+                    and type(ft.get("value")) is int and ft["value"] == 4
+                    and ft.get("value_state") == "numeric_or_text" and ft.get("verification_status") == "verified"
+                    and any(e.get("evidence_id") == "EVID-K1-CHICTR2500095359" for e in ft.get("fact_evidences", []))
+                    and type(pl["value"]) is int and pl["value"] == 3 and pl["value_state"] == "numeric_or_text"
+                    and pl["evidence_id"] == eid and pl["effective_at"] == "Pending"
+                    and pl["reviewed_at"] == "2026-12-19"
+                    and source.get("source_url") == "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2500095359"
+                    and source.get("source_sha256") == "bba2c45acfd9b723d2b802496aaf64aa34fa9916c185213b9d0405ab949272fb"
+                ):
+                    raise ValueError("[FIX03_BSI_PRECONDITION] exact baseline, claim and source required")
+                historical = {k: v for k, v in ft.items() if k != "revision_history"}
+                ft = dict(ft)
+                ft["revision_history"] = list(ft.get("revision_history", [])) + [{
+                    "revision": 1, "predicate": ft["predicate"], "value": 4,
+                    "value_state": ft["value_state"], "verification_status": ft["verification_status"],
+                    "archived_at": pl["reviewed_at"], "assessment": "cohort_count_not_registered_target",
+                    "projection_eligible": False, "record": historical,
+                }]
+                ft.update(revision=2, value=3, value_state="numeric_or_text",
+                          verification_status="verified" if has_valid_approval else "pending",
+                          effective_at=pl["effective_at"],
+                          fact_evidences=[{"evidence_id": eid, "source_support_status": "直接支持",
+                                           "support_note": "WHO ICTRP 单臂登记目标人数为 3。",
+                                           "verified_at": pl["reviewed_at"] if has_valid_approval else "Pending"}])
+                ft.pop("candidate_value", None)
+                _stage_write(f_rel, ft, "Fact")
+                facts_by_id[fid] = ft
+                st_rel = f"studies/{sid}.yaml"
+                st = _get_existing(st_rel)
+                if st is None or fid not in st.get("fact_ids", []):
+                    raise ValueError("[FIX03_FK] missing Study or Fact link")
+                st["sample_size"], _, _, _ = project_study_sample_size(st, facts_by_id)
+                _stage_write(st_rel, st, "Study")
+                continue
+            if pl.get("revision_mode") in ("retire_unproven_plan", "retire_unproven_plan_v2"):
+                deterministic = pl["revision_mode"] == "retire_unproven_plan_v2"
                 # Only the three audited historical plan claims may be retired.
                 allowed = {'FACT-BSI-POC-PLANNED': ('STD-CHICTR2500095359', 4, 'EVID-FIX03-CHICTR', 'bba2c45acfd9b723d2b802496aaf64aa34fa9916c185213b9d0405ab949272fb', 'https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2500095359'), 'FACT-NEO-EXP-PLANNED': ('STD-NCT05920174', 2, 'EVID-FIX03-MEDRXIV', 'bf7a2abed5c57827bb817b0855609a4670879ce5353acab1dd1381fa1d2ada25', 'https://api.biorxiv.org/details/medrxiv/10.1101/2024.09.05.24313041'), 'FACT-NEO-CONF-PLANNED': ('STD-NCT06990412', 32, 'EVID-FIX03-NCT06990412', '01a4246ad71c9ed1929fedd2538a7f1f92fd8d35fee8c4e8cfc1cf52f41fd793', 'https://clinicaltrials.gov/api/v2/studies/NCT06990412')}
                 expected = allowed.get(fid)
-                if not expected or cs.get("run_id") != "RUN-FIX03-PROPOSAL":
+                if deterministic and (fid != "FACT-NEO-EXP-PLANNED" or cs.get("run_id") != "RUN-FIX03-NEO-EXP-PENDING-V2"):
+                    raise ValueError("[FIX03_SCOPE] unsupported deterministic correction")
+                if not expected or (not deterministic and cs.get("run_id") != "RUN-FIX03-PROPOSAL"):
                     raise ValueError("[FIX03_SCOPE] unsupported run or Fact")
                 sid, old, eid, sha, url = expected
                 ev = existing_ev.get(eid, {})
                 keys = {"revision_mode", "expected_revision", "value", "value_state", "evidence_id", "effective_at"}
+                keys.add("reviewed_at")
+                try:
+                    reviewed = date.fromisoformat(pl.get("reviewed_at", ""))
+                    if reviewed.isoformat() != pl["reviewed_at"]:
+                        raise ValueError()
+                except (ValueError, TypeError):
+                    raise ValueError("[FIX03_REVIEW_DATE] ISO review date required")
                 if not (kind == "revise" and set(pl) == keys and ft.get("subject_ref") == sid
                         and ft.get("predicate") == "planned_enrollment"
-                        and ft.get("revision") == pl["expected_revision"] == 1
+                        and type(pl["expected_revision"]) is int and ft.get("revision") == pl["expected_revision"] == 1
+                        and ft.get("value_state") == "numeric_or_text"
+                        and any(e.get("evidence_id") == {"FACT-BSI-POC-PLANNED":"EVID-K1-CHICTR2500095359", "FACT-NEO-EXP-PLANNED":"EVID-K1-MEDRXIV-NEO-P01", "FACT-NEO-CONF-PLANNED":"EVID-K1-NCT06990412"}[fid] for e in ft.get("fact_evidences", []))
+                        and (not deterministic or pl["effective_at"] == "Pending")
                         and type(ft.get("value")) is int and ft["value"] == old
                         and ft.get("verification_status") == "verified"
                         and pl["value"] == pl["value_state"] == "Pending"
+                        and (not deterministic or pl["reviewed_at"] == "2026-12-19")
                         and pl["evidence_id"] == eid and ev.get("source_url") == url
                         and ev.get("source_sha256") == sha):
                     raise ValueError("[FIX03_PRECONDITION] exact historical claim and source required")
@@ -301,7 +364,7 @@ def _build_staged_updates(base_dir: str, cs: dict, staging_dir: str, has_valid_a
                 ft["revision_history"] = list(ft.get("revision_history", [])) + [{
                     "revision": 1, "predicate": ft["predicate"], "value": old,
                     "value_state": ft["value_state"], "verification_status": ft["verification_status"],
-                    "archived_at": cs["created_at"],
+                    "archived_at": pl["reviewed_at"],
                     "assessment": "historical_planned_count_not_proven", "projection_eligible": False,
                     "record": historical,
                 }]
@@ -316,8 +379,8 @@ def _build_staged_updates(base_dir: str, cs: dict, staging_dir: str, has_valid_a
                 facts_by_id[fid] = ft
                 st_rel = f"studies/{sid}.yaml"
                 st = _get_existing(st_rel)
-                if st is None:
-                    raise ValueError("[FIX03_FK] missing Study")
+                if st is None or fid not in st.get("fact_ids", []):
+                    raise ValueError("[FIX03_FK] missing Study or Fact link")
                 st["sample_size"], _, _, _ = project_study_sample_size(st, facts_by_id)
                 _stage_write(st_rel, st, "Study")
                 continue
@@ -812,6 +875,14 @@ def _validate_in_staging_store(base_dir: str, cs: dict, staging_dir: str) -> lis
     return errors
 
 
+def _assert_store_baseline(base_dir, cs, manifest):
+    """Check the live Store as well as its manifest identifier at each boundary."""
+    if cs.get("base_manifest_id") != manifest.get("manifest_id"):
+        raise RuntimeError("[MANIFEST_CONFLICT] ChangeSet base differs from current manifest")
+    if compute_store_digest(os.path.join(base_dir, "store")) != manifest.get("store_digest"):
+        raise ValueError("[STORE_BASELINE_MISMATCH] Store differs from manifest")
+
+
 def validate_run(base_dir: str, run_id: str) -> dict:
     run_dir = os.path.join(base_dir, "runs", run_id)
     cs_path = os.path.join(run_dir, "changeset.yaml")
@@ -819,12 +890,17 @@ def validate_run(base_dir: str, run_id: str) -> dict:
     manifest = load_manifest(base_dir)
     errors = list(cs.get("validation_errors", []))
 
+    try:
+        _assert_store_baseline(base_dir, cs, manifest)
+    except (ValueError, RuntimeError) as exc:
+        errors.append(str(exc))
+
     if cs["base_manifest_id"] != manifest["manifest_id"]:
         errors.append(
             f"[MANIFEST_STALE] ChangeSet base {cs['base_manifest_id']} != current {manifest['manifest_id']}"
         )
 
-    if cs["status"] == "NO_CHANGE":
+    if cs["status"] == "NO_CHANGE" and not errors:
         cs["validated_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
         atomic_write_yaml(cs_path, cs)
         _write_json(os.path.join(run_dir, "validation.json"), {"run_id": run_id, "status": "NO_CHANGE", "errors": []})
@@ -877,11 +953,12 @@ def approve_run(base_dir: str, run_id: str, reviewer: str, decision: str = "appr
             f"[INVALID_STATE_TRANSITION] Cannot approve ChangeSet in state '{cs['status']}'; must pass validate first"
         )
 
+    _assert_store_baseline(base_dir, cs, load_manifest(base_dir))
     verify_correction_evidence(base_dir, cs)
     with open(os.path.join(run_dir, "validation.json"), encoding="utf-8") as f:
         validation = json.load(f)
     cs_hash = compute_changeset_content_hash(cs)
-    if validation.get("errors") or validation.get("changeset_content_hash") != cs_hash:
+    if validation.get("run_id") != run_id or validation.get("errors") or validation.get("status") not in ("PENDING_REVIEW", "VALIDATED") or validation.get("changeset_content_hash") != cs_hash:
         raise PermissionError("[VALIDATION_TAMPERED] ChangeSet changed after validation")
     approval_id = f"APPR-{run_id}"
     appr = {
@@ -981,11 +1058,12 @@ def commit_run(
         raise PermissionError(f"[VALIDATION_REQUIRED] Missing independent validation record for {run_id}")
     with open(val_path, "r", encoding="utf-8") as vf:
         val_rec = json.load(vf)
-    if val_rec.get("errors") or val_rec.get("status") == "BLOCKED" or val_rec.get("changeset_content_hash") != current_cs_hash:
+    if val_rec.get("run_id") != run_id or val_rec.get("errors") or val_rec.get("status") not in ("PENDING_REVIEW", "VALIDATED") or val_rec.get("changeset_content_hash") != current_cs_hash:
         cs["status"] = "BLOCKED"
         atomic_write_yaml(cs_path, cs)
         raise PermissionError(f"[VALIDATION_TAMPERED] Independent validation mismatch or blocked for {run_id}")
 
+    _assert_store_baseline(base_dir, cs, load_manifest(base_dir))
     verify_correction_evidence(base_dir, cs)
     recomputed_risks = evaluate_operations_risk(cs.get("operations", []))
     needs_approval = len(recomputed_risks) > 0
@@ -995,7 +1073,8 @@ def commit_run(
     if os.path.exists(appr_path):
         appr = _load_yaml(appr_path)
         if (
-            appr.get("decision") == "approved"
+            appr.get("run_id") == run_id
+            and appr.get("decision") == "approved"
             and bool(appr.get("reviewer"))
             and appr.get("changeset_content_hash") == current_cs_hash
             and appr.get("base_manifest_id") == cs["base_manifest_id"]
@@ -1038,6 +1117,7 @@ def commit_run(
                 f"[MANIFEST_CONFLICT] Base {cs['base_manifest_id']} != current {manifest['manifest_id']}"
             )
 
+        _assert_store_baseline(base_dir, cs, manifest)
         verify_correction_evidence(base_dir, cs)
         backup_files(store_dir, staged_rel_paths, backup_dir, indexes_dir=indexes_dir)
         try:

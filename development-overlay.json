@@ -5,11 +5,11 @@
   "files": {
     "src/knowledge/changeset/manager.py": {
       "original_sha256": "5ad92b1ecf18817fa0d5fbad9c049a02d235cacaa40f03ad92bceb70ca70db69",
-      "development_sha256": "e79c2b3a3e71beff0df3ba2d43b40c5f52dcdb547094e10f7ef3f2c3726601e4"
+      "development_sha256": "fe10fe3058e8c441033c1d13f7856bdee9c3c2331247408ee23ba356748a5027"
     },
     "src/knowledge/compiler/intelligence_compiler.py": {
       "original_sha256": "ff583ebfcc76a389a5dfd61bb5de70da493e36033712ac6128064a30705b9da3",
-      "development_sha256": "25170f5bf0a3337eb8501ef38f343128be6b0d7c8ac710d2b179578382dc07fe"
+      "development_sha256": "4745fdafd64f6f7c7f598058538eeff9b2cbcb853f1e9a1b36aa16c07c217b0e"
     },
     "src/knowledge/compiler/orchestrator.py": {
       "original_sha256": "4a1bb21b4a29de3476bb298a8168fe7dea8920de0d803587a47b470021f7c4ab",
@@ -49,7 +49,7 @@
     },
     "src/knowledge/validation/evidence_integrity.py": {
       "original_sha256": null,
-      "development_sha256": "51b201ce159ea3283049fb22908b17aeb8db23d24a70de304113e6e65a968abc"
+      "development_sha256": "bca54f5ab69bc53f3194d4976cf88e16f9fd26c5c807da3b7bd2cdce7badae2e"
     },
     "tests/fixtures/r01_store/studies/STD-FIXTURE-01.yaml": {
       "original_sha256": null,
@@ -57,7 +57,7 @@
     },
     "tests/test_cr_evidence_integrity.py": {
       "original_sha256": null,
-      "development_sha256": "3477c2150a10057470ed12cf5ccaf15f3d9899af7b3bd636b9aea924bc8b87af"
+      "development_sha256": "02dce5ed730c98fedc187cb56f2371676ee35351c9fb48cee26cbd686f3589e8"
     },
     "tests/test_cr_k4_policy.py": {
       "original_sha256": null,
@@ -94,6 +94,30 @@
     "tests/test_special_remediation.py": {
       "original_sha256": null,
       "development_sha256": "48fb25c17e79703affdcac310a45c247819e621ce10bbb4681b9ff0e80706b99"
+    },
+    "tests/test_fix03_bsi_plan.py": {
+      "original_sha256": null,
+      "development_sha256": "62fc62b8f5fdb6a43a1c737fd4004b197f45e56cacf79297267091f33b933ed6"
+    },
+    "tests/test_fix03_neo_pending_v2.py": {
+      "original_sha256": null,
+      "development_sha256": "061e2da3451c8628b44bf4a277ffc6110fb2ab464e737151aa545bbd9b267623"
+    },
+    "tests/test_correction_gate_review.py": {
+      "original_sha256": null,
+      "development_sha256": "e30566015851d2aa5dcd5130356761c552649b19f171ac0356ba349ac1fc882b"
+    },
+    "src/knowledge/quality.py": {
+      "original_sha256": null,
+      "development_sha256": "9986b1e1668edf93c8b33bffd8c991d6a3c01e6af27dfbf1643eeef3d90272e8"
+    },
+    "tests/test_knowledge_quality.py": {
+      "original_sha256": null,
+      "development_sha256": "31f39062d2eff7869d366b61fc5faa6a5f558b8dff39aa0490049aa0fbb10f9f"
+    },
+    "src/knowledge/quality_cli.py": {
+      "original_sha256": null,
+      "development_sha256": "095f56977c4b23f09102eeb3e26b0d90308388ccae29ec5591ca9a087add23e7"
     }
   }
 }
