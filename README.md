@@ -54,3 +54,9 @@ python -B tools/standard_view.py --view public-index --manifest-sha256 319efc8f3
 标准视图测试在仓库根目录单独运行
 
     python -B -W always::ResourceWarning -m unittest discover -s tests -p test_standard_view.py -v
+
+## V4 只读知识投影
+
+`views/distributable-v4/knowledge.zip` 是独立的只读投影。生产锁仍指向原归档。V4 含 1,362 条投影记录，来源基线为 1,701 条生产记录。两者不能互相替代。
+
+使用说明、固定哈希及证据边界见 [V4 投影说明](views/distributable-v4/README.md)。日常查询无需连接 Google Drive。K3 审批和完整生产审计仍需独立授权证据包及完整生产归档。

@@ -81,3 +81,17 @@
 !/public-index/index.json
 !/public-index/sources.json
 !/public-index/wiki.md
+
+# Read-only V4 projection and review tools
+!/views/
+!/views/distributable-v4/
+!/views/distributable-v4/README.md
+!/views/distributable-v4/knowledge.zip
+!/tools/evidence_review.py
+!/tools/evidence_fetch.py
+!/tools/projection_query.py
+!/tools/restore_projection.py
+!/tests/test_evidence_review.py
+!/tests/test_evidence_fetch.py
+!/tests/test_projection_query.py
+!/tests/test_restore_projection.py
