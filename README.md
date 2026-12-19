@@ -55,7 +55,7 @@ python -B tools/standard_view.py --view public-index --manifest-sha256 319efc8f3
 
     python -B -W always::ResourceWarning -m unittest discover -s tests -p test_standard_view.py -v
 
-## V4 只读知识投影
+## V4.1 只读知识投影
 
 `views/distributable-v4/knowledge.zip` 是独立的只读投影。生产锁仍指向原归档。V4 含 1,362 条投影记录，来源基线为 1,701 条生产记录。两者不能互相替代。
 

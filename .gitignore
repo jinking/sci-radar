@@ -95,3 +95,5 @@
 !/tests/test_evidence_fetch.py
 !/tests/test_projection_query.py
 !/tests/test_restore_projection.py
+
+!/tests/test_projection_release.py
