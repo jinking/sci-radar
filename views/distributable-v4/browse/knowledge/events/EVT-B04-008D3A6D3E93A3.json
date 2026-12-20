@@ -1,0 +1,15 @@
+{
+  "detected_at": "2026-12-15",
+  "event_id": "EVT-B04-008D3A6D3E93A3",
+  "event_type": "clinical_update",
+  "evidence_ids": [
+    "EVID-B04-K-JRCT"
+  ],
+  "fact_ids": [
+    "FACT-B04-78741EC97720041"
+  ],
+  "primary_entity_id": "SCI-UNIV-08",
+  "study_id": "STD-JRCTA031190228",
+  "title": "研究/监管事项（见类型与安全证据）",
+  "verification_status": "pending"
+}

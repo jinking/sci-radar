@@ -1,0 +1,12 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验申办方",
+  "evidence_ids": [
+    "EVID-K2-9891EA49"
+  ],
+  "from_ref": "SCI-ENT-02",
+  "relation_id": "REL-K2-91CDF492",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-ARC-IM-HEMO-4TRIALS",
+  "valid_from": "2026-12-13"
+}

@@ -1,0 +1,11 @@
+{
+  "attribution_status": "pending",
+  "entity_role": "临床试验申办方",
+  "evidence_ids": [
+    "EVID-STRAT-E11-NCT"
+  ],
+  "from_ref": "SCI-HOS-15",
+  "relation_id": "REL-STRAT-GNR",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT06981338"
+}

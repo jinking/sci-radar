@@ -1,0 +1,18 @@
+{
+  "effective_at": "2025-10-29",
+  "evidence": [
+    {
+      "evidence_id": "EVID-STRAT-E07",
+      "source_support_status": "直接支持"
+    }
+  ],
+  "fact_id": "FACT-STRAT-E07",
+  "predicate": "strategy_observation",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-41162703",
+  "unit": "unitless",
+  "value_access": "pending_not_projected",
+  "value_state": "numeric_or_text",
+  "verification_status": "pending"
+}

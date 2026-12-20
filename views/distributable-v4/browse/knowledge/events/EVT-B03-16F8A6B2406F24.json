@@ -1,0 +1,18 @@
+{
+  "detected_at": "2026-12-14",
+  "event_id": "EVT-B03-16F8A6B2406F24",
+  "event_type": "publication",
+  "evidence_ids": [
+    "EVID-B03-P-8F6EC80CCC37"
+  ],
+  "fact_ids": [
+    "FACT-B03-1A957DD8D68A1F9",
+    "FACT-B03-C4D4BF7F84821C3"
+  ],
+  "occurred_at": "2026-03-11",
+  "primary_entity_id": "SCI-HOS-20",
+  "study_id": "STD-NCT04302259",
+  "time_precision": "day_publication",
+  "title": "研究/监管事项（见类型与安全证据）",
+  "verification_status": "pending"
+}

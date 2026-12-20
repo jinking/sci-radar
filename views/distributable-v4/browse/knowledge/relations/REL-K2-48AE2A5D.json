@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "研究负责人",
+  "evidence_access": "limited",
+  "from_ref": "SCI-TEAM-04",
+  "relation_id": "REL-K2-48AE2A5D",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-CHICTR2000031922",
+  "valid_from": "2026-12-13"
+}

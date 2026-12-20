@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-PMID43149705",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-4945810E3937D90",
+  "predicate": "ain_transfer_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT06596629",
+  "unit": "次移位",
+  "value_access": "withheld_pending_independent_source_review",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

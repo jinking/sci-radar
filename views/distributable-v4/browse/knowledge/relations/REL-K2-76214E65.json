@@ -1,0 +1,10 @@
+{
+  "attribution_status": "pending",
+  "entity_role": "归属待核验",
+  "evidence_access": "limited",
+  "from_ref": "SCI-HOS-01",
+  "relation_id": "REL-K2-76214E65",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-PENDING-ZHIMING",
+  "valid_from": "2026-12-13"
+}

@@ -60,3 +60,7 @@ python -B tools/standard_view.py --view public-index --manifest-sha256 319efc8f3
 `views/distributable-v4/knowledge.zip` 是独立的只读投影。生产锁仍指向原归档。V4 含 1,362 条投影记录，来源基线为 1,701 条生产记录。两者不能互相替代。
 
 使用说明、固定哈希及证据边界见 [V4 投影说明](views/distributable-v4/README.md)。日常查询无需连接 Google Drive。K3 审批和完整生产审计仍需独立授权证据包及完整生产归档。
+
+## GitHub 直接浏览
+
+最新只读投影也以 [可浏览目录](views/distributable-v4/browse/knowledge/README.md) 保存。它与 V4.1 ZIP 逐文件一致，包含当前 Wiki、时间线、索引、事实与审核状态。此目录不包含完整历史快照正文、病例或受限原件。完整生产库和正式事务仍需授权归档及独立证据包。

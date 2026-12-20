@@ -1,0 +1,19 @@
+{
+  "effective_at": "2017-11-01",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-24DEF34F8920",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-896840140E82996",
+  "predicate": "cell_therapy_related_adverse_events",
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "STD-NCT01739023",
+  "unit": "events",
+  "value_access": "withheld_pending_independent_source_review",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

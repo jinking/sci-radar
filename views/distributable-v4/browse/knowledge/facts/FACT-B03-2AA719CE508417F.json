@@ -1,0 +1,19 @@
+{
+  "effective_at": "2021-05-21",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-6BFB7616C25A",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-2AA719CE508417F",
+  "predicate": "median_successful_robotic_task_time_with_tactile_feedback",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT01894802",
+  "unit": "seconds",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

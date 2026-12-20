@@ -1,0 +1,11 @@
+{
+  "detected_at": "2026-12-13",
+  "event_id": "EVT-K21-329E7FC7",
+  "event_type": "regulatory_event",
+  "evidence_access": "limited",
+  "occurred_at": "2026-12-13",
+  "primary_entity_id": "SCI-ENT-30",
+  "time_precision": "day",
+  "title": "研究/监管事项（见类型与安全证据）",
+  "verification_status": "isolated_non_sci"
+}

@@ -104,3 +104,8 @@
 !/tests/fixtures/k3/sample_md_pkg/
 !/tests/fixtures/k3/sample_md_pkg/content.md
 !/tests/fixtures/k3/sample_md_pkg/meta.yaml
+
+# The browsable projection is byte-identical to the pinned V4.1 archive.
+!/views/distributable-v4/browse/
+!/views/distributable-v4/browse/**
+!/tests/test_browsable_projection.py

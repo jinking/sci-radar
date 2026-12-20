@@ -1,0 +1,13 @@
+{
+  "effective_at": "2025-09",
+  "evidence_access": "limited",
+  "fact_id": "FACT-K21-NUM-B06-03",
+  "predicate": "nmpa_class3_certificate_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "SCI-ENT-03",
+  "unit": "certificates",
+  "value_access": "isolated_not_projected",
+  "value_state": "numeric_or_text",
+  "verification_status": "isolated_non_sci"
+}

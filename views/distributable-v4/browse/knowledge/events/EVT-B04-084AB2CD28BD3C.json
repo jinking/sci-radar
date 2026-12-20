@@ -1,0 +1,18 @@
+{
+  "detected_at": "2026-12-15",
+  "event_id": "EVT-B04-084AB2CD28BD3C",
+  "event_type": "publication",
+  "evidence_ids": [
+    "EVID-B04-K-PAPER"
+  ],
+  "fact_ids": [
+    "FACT-B04-47CB9BE9E6F7F14",
+    "FACT-B04-8A2C022D7698397"
+  ],
+  "occurred_at": "2026-07-21",
+  "primary_entity_id": "SCI-UNIV-08",
+  "study_id": "STD-JRCTA031190228",
+  "time_precision": "day_publication",
+  "title": "研究/监管事项（见类型与安全证据）",
+  "verification_status": "pending"
+}

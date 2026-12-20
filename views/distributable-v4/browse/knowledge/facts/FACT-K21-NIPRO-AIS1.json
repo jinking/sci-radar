@@ -1,0 +1,13 @@
+{
+  "effective_at": "2026",
+  "evidence_access": "limited",
+  "fact_id": "FACT-K21-NIPRO-AIS1",
+  "predicate": "ais_improvement_ge1_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "SCI-ENT-29",
+  "unit": "participants",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

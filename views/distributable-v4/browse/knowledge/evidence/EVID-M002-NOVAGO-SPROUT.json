@@ -1,0 +1,15 @@
+{
+  "access_status": "accessible",
+  "evidence_id": "EVID-M002-NOVAGO-SPROUT",
+  "raw_availability": "available",
+  "source_merge": {
+    "counting_scope": "申办方细分说明，与注册同属一个试验，不是独立临床样本",
+    "group_id": "SPONSOR-SPROUT2-PHASE",
+    "kind": "sponsor_statement_same_trial",
+    "registered_study": "STD-NCT07840196"
+  },
+  "source_type": "institutional_announcement",
+  "source_url": "https://www.novagotherapeutics.com/sprout-trial/",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

@@ -1,0 +1,54 @@
+{
+  "effective_at": "2020-07-23",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-8CA0E15554F2",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-72ADFAF6B91FDD6",
+  "predicate": "urodynamic_ad_severity_improved_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "完成研究的34人",
+    "authoritative_subject": "STD-NCT02298660",
+    "limits": [
+      "仅限所列论文人群、时间点及统计口径。"
+    ],
+    "measurement_conditions": "尿动力学期间AD严重度下降28/34。",
+    "study_ref": "STD-NCT02298660",
+    "timepoint": "筛查与分配为治疗前；结局在注射后约1个月"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Walter Matthias",
+      "Kran Stephanie L.",
+      "Ramirez Andrea L.",
+      "Rapoport Daniel",
+      "Nigro Mark K.",
+      "Stothers Lynn",
+      "Kavanagh Alex",
+      "Krassioukov Andrei V."
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "独立表述的结构化事实；未复制原文或图表",
+    "retrieved_url": "https://www.ncbi.nlm.nih.gov/pmc/oai/oai.cgi?verb=GetRecord&metadataPrefix=pmc&identifier=oai:pubmedcentral.nih.gov:7470218",
+    "rights_note": "仅独立表述的客观事实，不分发原文或图表。第三方权利及具体用途仍须审查。",
+    "source_date": "2020-09-04",
+    "source_locator": "Abstract / Results；Results",
+    "source_sha256": "09c70e7c0483db2bb980f7f200a9db2d746072fac85b942e8481b3e1a707a586",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7470218/",
+    "source_version": "PMC7470218.1",
+    "title": "Intradetrusor OnabotulinumtoxinA Injections Ameliorate Autonomic Dysreflexia while Improving Lower Urinary Tract Function and Urinary Incontinence-Related Quality of Life in Individuals with Cervical and Upper Thoracic Spinal Cord Injury"
+  },
+  "subject_ref": "STD-NCT02298660",
+  "unit": "人",
+  "value": 28,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

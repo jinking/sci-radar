@@ -1,0 +1,18 @@
+{
+  "claims": [
+    {
+      "source_type": "original_registry",
+      "status": "disputed_not_authoritative"
+    },
+    {
+      "source_type": "media_report",
+      "status": "disputed_not_authoritative"
+    }
+  ],
+  "conflict_field": "principal_investigator",
+  "conflict_id": "CONF-STANDUP-PI-001",
+  "evidence_access": "limited",
+  "reviewed_at": "2026-12-13",
+  "status": "open",
+  "target_ref": "STD-NCT06922890"
+}

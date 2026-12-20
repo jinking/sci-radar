@@ -1,0 +1,61 @@
+{
+  "effective_at": "2025-09-22",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-A16A20A34F68",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-D2AC8CD07464D23",
+  "predicate": "interim_implanted_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "胸段SCI，阶段性分析中植入者",
+    "authoritative_subject": "STD-NCT06847295",
+    "limits": [
+      "仅限所列论文人群、时间点及统计口径。"
+    ],
+    "measurement_conditions": "阶段性分析含5名植入者；并非全部完成12个月。",
+    "study_ref": "STD-NCT06847295",
+    "timepoint": "阶段性分析；基线或12个月，见各条测量口径"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "MM Porceban",
+      "LG Angelin",
+      "E Gabana",
+      "C Prota",
+      "MEM De Byase",
+      "RJR Ferreira",
+      "RM Marcon",
+      "AF Cristante",
+      "JMD Greve",
+      "A Arévalo",
+      "B Sitthinamsunwan",
+      "N Majeed",
+      "K Jarernpratumdee",
+      "H Charles",
+      "GA Lepski"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "modification": "独立表述的结构化事实；未复制原文或图表",
+    "retrieved_url": "https://www.ncbi.nlm.nih.gov/pmc/oai/oai.cgi?verb=GetRecord&metadataPrefix=pmc&identifier=oai:pubmedcentral.nih.gov:12454953",
+    "rights_note": "仅独立表述的客观事实，不分发原文或图表。第三方权利及具体用途仍须审查。",
+    "source_date": "2025-09-24",
+    "source_locator": "Methods / Clinical Assessments",
+    "source_sha256": "2aa053b7415e02c08f5d5728d15a0860460d64394e7d95b40f971a332d15a0e0",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12454953/",
+    "source_version": "PMC12454953.1",
+    "title": "Time Course of Motor Improvement by Epidural Stimulation After Spinal Cord Injury: An Interim Analysis of a Phase II Trial"
+  },
+  "subject_ref": "STD-NCT06847295",
+  "unit": "人",
+  "value": 5,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

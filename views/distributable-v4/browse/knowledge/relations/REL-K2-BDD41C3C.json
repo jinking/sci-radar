@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "外部参考研究",
+  "evidence_access": "limited",
+  "from_ref": "SCI-ENT-20",
+  "relation_id": "REL-K2-BDD41C3C",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-SCI-ENT-20-SHEN-2009-LANG-2015",
+  "valid_from": "2026-12-13"
+}

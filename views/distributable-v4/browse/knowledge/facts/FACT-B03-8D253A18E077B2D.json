@@ -1,0 +1,51 @@
+{
+  "effective_at": "2021-01-04",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-03D6C23F029A",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-8D253A18E077B2D",
+  "predicate": "publication_participant_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "论文报告的6名脊髓损伤参与者",
+    "authoritative_subject": "STD-NCT03184792",
+    "limits": [
+      "仅限所列论文人群、时间点及统计口径。"
+    ],
+    "measurement_conditions": "论文明确提及6名参与者；仅限论文报告人群。",
+    "study_ref": "STD-NCT03184792",
+    "timepoint": "论文报告及治疗后3至6个月随访"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Inanici F",
+      "Brighton LN",
+      "Samejima S",
+      "Hofstetter CP",
+      "Moritz CT"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "modification": "独立表述的结构化事实；未复制原文或图表",
+    "retrieved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A33400652%20AND%20SRC%3AMED&format=json&resultType=core",
+    "rights_note": "仅独立表述的客观事实，不分发原文或图表。第三方权利及具体用途仍须审查。",
+    "source_date": "2021-03-02",
+    "source_locator": "Abstract / Results",
+    "source_sha256": "fda40c3bb154e15b3bea8bcb6ff01ae023d1caa0161e77c9d1de492bd95da3fe",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33400652",
+    "source_version": "current_published_abstract_snapshot",
+    "title": "Transcutaneous Spinal Cord Stimulation Restores Hand and Arm Function After Spinal Cord Injury"
+  },
+  "subject_ref": "STD-NCT03184792",
+  "unit": "人",
+  "value": 6,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

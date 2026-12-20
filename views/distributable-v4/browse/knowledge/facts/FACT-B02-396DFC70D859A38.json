@@ -1,0 +1,50 @@
+{
+  "effective_at": "2023-09-29",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-NCT03935724",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-396DFC70D859A38",
+  "predicate": "enrolled_count",
+  "publication_context": {
+    "analysis_set": "已入组，不等于治疗或分析集",
+    "authoritative_subject": "STD-NCT03935724",
+    "limits": [
+      "仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。"
+    ],
+    "measurement_conditions": "已入组，不等于治疗或分析集",
+    "source_effective_date": "2023-09-29",
+    "study_ref": "STD-NCT03935724",
+    "timepoint": "权威库未明确或不适用",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-B02-NCT03935724",
+        "raw_availability": "available",
+        "source_access_status": "official_api_full_json",
+        "source_support_status": "直接支持",
+        "source_type": "original_registry"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "modification": "仅投影对应登记字段，保留原登记值。",
+    "registry_last_update_posted": "2023-09-29",
+    "source": "ClinicalTrials.gov",
+    "source_sha256": "b13d44a7747034a0fa37dfc4ff83858109be60ef4eb3b587f0130db709496fdf",
+    "source_url": "https://clinicaltrials.gov/study/NCT03935724",
+    "source_version": "historical_snapshot",
+    "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions"
+  },
+  "subject_ref": "STD-NCT03935724",
+  "unit": "人",
+  "value": 16,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

@@ -1,0 +1,18 @@
+{
+  "claims": [
+    {
+      "source_type": "original_registry",
+      "status": "disputed_not_authoritative"
+    },
+    {
+      "source_type": "institutional_announcement",
+      "status": "disputed_not_authoritative"
+    }
+  ],
+  "conflict_field": "planned_enrollment",
+  "conflict_id": "CONF-ZHIRAN-LEAP-SAMPLESIZE-001",
+  "evidence_access": "limited",
+  "reviewed_at": "2026-12-13",
+  "status": "open",
+  "target_ref": "STD-NCT07784088"
+}

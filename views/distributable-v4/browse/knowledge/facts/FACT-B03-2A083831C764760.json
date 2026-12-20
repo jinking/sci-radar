@@ -1,0 +1,55 @@
+{
+  "effective_at": "2024-09-26",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-5FA4434414AD",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-2A083831C764760",
+  "predicate": "device_related_adverse_events",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "两中心使用ABLE设备期间的设备相关事件次数，含治疗师受伤事件",
+    "authoritative_subject": "STD-NCT05643313",
+    "limits": [
+      "研究结果限于所列人群与比较条件，不代表机构全部研究。"
+    ],
+    "measurement_conditions": "事件次数，不是发生事件人数。",
+    "study_ref": "STD-NCT05643313",
+    "timepoint": "见原文定位及对应研究阶段"
+  },
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "source_attribution": {
+    "authors": [
+      "Nadorf, Franziska ",
+      "Wright, Mark Andrew ",
+      "López-Matas, Helena ",
+      "Porras, Erika ",
+      "Carnicero-Carmona, Alfons ",
+      "Hensel, Cornelia ",
+      "Franz, Steffen ",
+      "Weidner, Norbert ",
+      "Vidal, Joan ",
+      "Opisso, Eloy ",
+      "Rupp, Rüdiger "
+    ],
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "结构化事实摘要；未复制原文图表或段落",
+    "retrieved_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2024.1437358/full",
+    "source_locator": "Results / Adverse events",
+    "source_sha256": "ff3cb28e46d89f76c73b26850a882d596f20fdf76a9e965a59c7db6f300b8f37",
+    "source_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2024.1437358/full",
+    "title": "User-centered design of a personal-use exoskeleton: a clinical investigation on the feasibility and usability of the ABLE Exoskeleton device for individuals with spinal cord injury to perform skills for home and community environments"
+  },
+  "subject_ref": "STD-NCT05643313",
+  "unit": "事件",
+  "value": 6,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

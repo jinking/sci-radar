@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验申办方",
+  "evidence_access": "limited",
+  "from_ref": "SCI-ENT-15",
+  "relation_id": "REL-K2-DD49C9DD",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT06829212",
+  "valid_from": "2026-12-13"
+}

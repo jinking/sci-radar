@@ -1,0 +1,15 @@
+{
+  "access_status": "original_bytes_preserved",
+  "evidence_id": "EVID-B04-K-FOLLOW",
+  "raw_availability": "available",
+  "source_merge": {
+    "counting_scope": "原始干预与后续观察承接同一队列；不能视为独立临床复现",
+    "group_id": "FOLLOW-UMIN000050104",
+    "kind": "same_cohort_distinct_source",
+    "registered_study": "STD-JRCTA031190228"
+  },
+  "source_type": "original_registry",
+  "source_url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000056992",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-15"
+}

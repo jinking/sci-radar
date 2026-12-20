@@ -1,0 +1,18 @@
+{
+  "effective_at": "2026-07-28",
+  "evidence": [
+    {
+      "evidence_id": "EVID-STRAT-E06-CORR",
+      "source_support_status": "直接支持"
+    }
+  ],
+  "fact_id": "FACT-STRAT-E06-CORR",
+  "predicate": "correction_notice",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-ACTRN12620001241921",
+  "unit": "unitless",
+  "value_access": "pending_not_projected",
+  "value_state": "numeric_or_text",
+  "verification_status": "pending"
+}

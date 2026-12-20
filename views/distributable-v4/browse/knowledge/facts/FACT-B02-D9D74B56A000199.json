@@ -1,0 +1,40 @@
+{
+  "effective_at": "2026-12-08",
+  "endpoint_category": "可用性与训练负担",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-NCT07979491",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-D9D74B56A000199",
+  "predicate": "primary_endpoint_1_registered",
+  "publication_context": {
+    "analysis_set": "注册方案，不是已观察结果",
+    "authoritative_subject": "STD-NCT07979491",
+    "limits": [
+      "仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。"
+    ],
+    "measurement_conditions": "登记终点安全分类；如无具体条件，仅保留来源定位。",
+    "source_effective_date": "2026-12-08",
+    "study_ref": "STD-NCT07979491",
+    "timepoint": "权威库未明确或不适用",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-B02-NCT07979491",
+        "raw_availability": "available",
+        "source_access_status": "official_api_full_json",
+        "source_support_status": "直接支持",
+        "source_type": "original_registry"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "controlled_registry",
+  "subject_ref": "STD-NCT07979491",
+  "unit": "文本",
+  "value_access": "derived_category_only_not_registered_endpoint",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

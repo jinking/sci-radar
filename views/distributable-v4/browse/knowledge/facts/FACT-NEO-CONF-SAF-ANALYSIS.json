@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026-03-13",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K1-NMPA-NEO",
+      "source_support_status": "部分支持",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-NEO-CONF-SAF-ANALYSIS",
+  "predicate": "safety_analysis_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT06990412",
+  "unit": "participants",
+  "value_access": "withheld_pending_independent_source_review",
+  "value_state": "numeric_or_text",
+  "verification_status": "partially_verified"
+}

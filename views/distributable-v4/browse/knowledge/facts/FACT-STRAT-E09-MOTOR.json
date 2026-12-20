@@ -1,0 +1,18 @@
+{
+  "effective_at": "2025-10-16",
+  "evidence": [
+    {
+      "evidence_id": "EVID-STRAT-E09",
+      "source_support_status": "直接支持"
+    }
+  ],
+  "fact_id": "FACT-STRAT-E09-MOTOR",
+  "predicate": "strategy_observation",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-41169607",
+  "unit": "unitless",
+  "value_access": "pending_not_projected",
+  "value_state": "numeric_or_text",
+  "verification_status": "pending"
+}

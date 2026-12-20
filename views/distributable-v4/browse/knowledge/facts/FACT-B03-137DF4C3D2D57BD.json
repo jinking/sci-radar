@@ -1,0 +1,19 @@
+{
+  "effective_at": "2017-11-01",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-24DEF34F8920",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-137DF4C3D2D57BD",
+  "predicate": "additional_lesion_or_syrinx",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT01739023",
+  "unit": "文本",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

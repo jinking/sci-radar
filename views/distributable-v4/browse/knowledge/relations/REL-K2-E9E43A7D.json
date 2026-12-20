@@ -1,0 +1,12 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "研究负责人",
+  "evidence_ids": [
+    "EVID-K2-82CC0497"
+  ],
+  "from_ref": "SCI-TEAM-03",
+  "relation_id": "REL-K2-E9E43A7D",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT03521336",
+  "valid_from": "2026-12-13"
+}

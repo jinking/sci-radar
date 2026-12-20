@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026-12-13",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K2-FD3F6786",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-K21-CAND-F0A1486F",
+  "predicate": "unsplit_candidate_metric",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "SCI-TEAM-01",
+  "unit": "unsplit_candidate",
+  "value_access": "pending_not_projected",
+  "value_state": "Pending",
+  "verification_status": "pending"
+}

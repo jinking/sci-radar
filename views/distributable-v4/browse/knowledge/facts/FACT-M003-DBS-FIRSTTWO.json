@@ -1,0 +1,19 @@
+{
+  "effective_at": "2025-09-10",
+  "evidence": [
+    {
+      "evidence_id": "EVID-M003-HOFER-40927915",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-M003-DBS-FIRSTTWO",
+  "predicate": "preliminary_publication_sample_size",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT03053791",
+  "unit": "participants",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

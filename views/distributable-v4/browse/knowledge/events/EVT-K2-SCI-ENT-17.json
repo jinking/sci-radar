@@ -1,0 +1,11 @@
+{
+  "detected_at": "2026-12-13",
+  "event_id": "EVT-K2-SCI-ENT-17",
+  "event_type": "baseline_milestone",
+  "evidence_access": "limited",
+  "occurred_at": "2026-02-11",
+  "primary_entity_id": "SCI-ENT-17",
+  "time_precision": "day",
+  "title": "研究/监管事项（见类型与安全证据）",
+  "verification_status": "partially_verified"
+}

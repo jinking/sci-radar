@@ -1,0 +1,19 @@
+{
+  "detected_at": "2026-12-14",
+  "event_id": "EVT-B03-3E51BCA24FF22C",
+  "event_type": "publication",
+  "evidence_ids": [
+    "EVID-B03-P-03D6C23F029A"
+  ],
+  "fact_ids": [
+    "FACT-B03-242AB1E27D3437F",
+    "FACT-B03-8D253A18E077B2D",
+    "FACT-B03-927FF8A43A3976F"
+  ],
+  "occurred_at": "2021-01-04",
+  "primary_entity_id": "SCI-UNIV-07",
+  "study_id": "STD-NCT03184792",
+  "time_precision": "day_publication",
+  "title": "原始研究报告发表：NCT03184792",
+  "verification_status": "pending"
+}

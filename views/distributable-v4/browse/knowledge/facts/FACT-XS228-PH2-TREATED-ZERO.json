@@ -1,0 +1,13 @@
+{
+  "effective_at": "2025",
+  "evidence_access": "limited",
+  "fact_id": "FACT-XS228-PH2-TREATED-ZERO",
+  "predicate": "treated_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT06974968",
+  "unit": "participants",
+  "value_access": "pending_not_projected",
+  "value_state": "numeric_or_text",
+  "verification_status": "pending"
+}

@@ -1,0 +1,9 @@
+{
+  "attribution_status": "verified",
+  "evidence_access": "limited",
+  "from_ref": "STD-NCT06990412",
+  "relation_id": "REL-NEO-ISO-STUDY",
+  "relation_type": "distinct_from",
+  "to_ref": "STD-NCT05920174",
+  "valid_from": "2025"
+}

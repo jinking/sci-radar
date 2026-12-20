@@ -1,0 +1,12 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "产品研发方",
+  "evidence_ids": [
+    "EVID-K2-E27A8834"
+  ],
+  "from_ref": "SCI-ENT-09",
+  "relation_id": "REL-K2-0B997D93",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-40488687",
+  "valid_from": "2026-12-13"
+}

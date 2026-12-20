@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "通讯作者所属团队",
+  "evidence_access": "limited",
+  "from_ref": "SCI-HOS-09",
+  "relation_id": "REL-BSI-POC-02",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-CHICTR2500095359",
+  "valid_from": "2025-01"
+}

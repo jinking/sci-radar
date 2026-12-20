@@ -1,0 +1,61 @@
+{
+  "effective_at": "2025-05-21",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-PMID40399668",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-EF478C95BA2BA7F",
+  "predicate": "blinded_between_group_p_value",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "慢性不完全颈髓损伤；19人；合并前后变化与随机盲法比较分开，后18次均为活性刺激",
+    "authoritative_subject": "STD-NCT04288245",
+    "limits": [
+      "研究结果限于所列人群与比较条件，不代表机构全部研究。"
+    ],
+    "measurement_conditions": "随机盲法阶段组间比较，研究未按显著性检验充分把握度设计。",
+    "study_ref": "STD-NCT04288245",
+    "timepoint": "见原文定位及对应研究阶段"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Kilgard, Michael P.",
+      "Epperson, Joseph D.",
+      "Adehunoluwa, Emmanuel A.",
+      "Swank, Chad",
+      "Porter, Amy L.",
+      "Pruitt, David T.",
+      "Gallaway, Holle L.",
+      "Stevens, Christi",
+      "Gillespie, Jaime",
+      "Arnold, Dannae",
+      "Powers, Mark B.",
+      "Hamilton, Rita G.",
+      "Naftalis, Richard C.",
+      "Foreman, Michael L.",
+      "Wigginton, Jane G.",
+      "Hays, Seth A.",
+      "Rennaker, Robert L."
+    ],
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "结构化事实摘要；未复制原文图表或段落",
+    "retrieved_url": "https://www.nature.com/articles/s41586-025-09028-5",
+    "source_locator": "Results / Clinical outcomes；Fig. 5a",
+    "source_sha256": "bef8191c40ffaad9f28507fd99fbceaf1e2acc225a5a0ddcdf7247b93fe07a17",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12286844/",
+    "title": "Closed-loop vagus nerve stimulation aids recovery from spinal cord injury | Nature"
+  },
+  "subject_ref": "STD-NCT04288245",
+  "unit": "p",
+  "value": 0.3,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

@@ -1,0 +1,20 @@
+{
+  "current_projection_eligible": false,
+  "effective_at": "2026-12-07",
+  "evidence": [
+    {
+      "evidence_id": "EVID-O001-NCT07964788-20261207",
+      "source_support_status": "Pending",
+      "verified_at": "2026-12-15"
+    }
+  ],
+  "fact_id": "FACT-CREST-ENROLLED-ZERO",
+  "predicate": "enrolled_count",
+  "revision": 2,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT07964788",
+  "unit": "participants",
+  "value_access": "not_reported_in_current_registry",
+  "value_state": "NR",
+  "verification_status": "pending"
+}

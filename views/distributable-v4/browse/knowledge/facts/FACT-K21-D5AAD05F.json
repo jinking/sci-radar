@@ -1,0 +1,42 @@
+{
+  "effective_at": "2026-12-13",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K2-B9D62623",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-K21-D5AAD05F",
+  "predicate": "planned_enrollment",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "登记方案字段",
+    "authoritative_subject": "SCI-ENT-20",
+    "limits": [
+      "计划值不代表实际入组。"
+    ],
+    "measurement_conditions": "登记字段 enrollmentInfo",
+    "study_ref": "STD-NCT07799532",
+    "timepoint": "2026-12-18"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "modification": "仅投影对应登记字段，保留原登记值。",
+    "registry_last_update_posted": "2026-12-18",
+    "retrieved_url": "https://clinicaltrials.gov/api/v2/studies/NCT07799532",
+    "source": "ClinicalTrials.gov",
+    "source_sha256": "b9c6db96a0e101ce4039bb29ceafe6d147e61bd839ee52d38bb73f7578ce2bec",
+    "source_url": "https://clinicaltrials.gov/study/NCT07799532",
+    "source_version": "current_api_snapshot",
+    "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions"
+  },
+  "subject_ref": "SCI-ENT-20",
+  "unit": "participants",
+  "value": 150,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

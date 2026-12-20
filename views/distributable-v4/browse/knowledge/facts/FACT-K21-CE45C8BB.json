@@ -1,0 +1,13 @@
+{
+  "effective_at": "2026-12-13",
+  "evidence_access": "limited",
+  "fact_id": "FACT-K21-CE45C8BB",
+  "predicate": "planned_enrollment",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-CHICTR2600136733",
+  "unit": "participants",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

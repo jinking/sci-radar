@@ -1,0 +1,13 @@
+{
+  "detected_at": "2026-12-13",
+  "event_id": "EVT-K21-5706698A",
+  "event_type": "product_or_policy_event",
+  "evidence_ids": [
+    "EVID-K2-B68A149D"
+  ],
+  "occurred_at": "2026-12-13",
+  "primary_entity_id": "SCI-ENT-12",
+  "time_precision": "day",
+  "title": "柔性电极颅脑术中解码研究",
+  "verification_status": "isolated_non_sci"
+}

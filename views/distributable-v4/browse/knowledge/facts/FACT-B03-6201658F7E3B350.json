@@ -1,0 +1,53 @@
+{
+  "effective_at": "2022-09-09",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-ROLE-2BEA835A6BA4",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-6201658F7E3B350",
+  "predicate": "randomized_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "不完全性四肢瘫痪；51人随机分组；主要终点为SCIM-SC变化，未见显著组间差异，不能推断等效",
+    "authoritative_subject": "STD-NCT03439319",
+    "limits": [
+      "研究结果限于所列人群与比较条件，不代表机构全部研究。"
+    ],
+    "measurement_conditions": "按该研究对应口径统计，见原文定位。",
+    "study_ref": "STD-NCT03439319",
+    "timepoint": "见原文定位及对应研究阶段"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Anderson, Kim D. ",
+      "Korupolu, Radha ",
+      "Musselman, Kristin E. ",
+      "Pierce, Jacqueline ",
+      "Wilson, James R. ",
+      "Yozbatiran, Nuray ",
+      "Desai, Naaz ",
+      "Popovic, Milos R. ",
+      "Thabane, Lehana "
+    ],
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "结构化事实摘要；未复制原文图表或段落",
+    "retrieved_url": "https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2022.995244/full",
+    "source_locator": "Results；Table 5；Abstract",
+    "source_sha256": "6ea451110c4facba0e5381eda99cefe84f89fffa0aa1e637f75a81a4c0f1da47",
+    "source_url": "https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2022.995244/full",
+    "title": "Multi-center, single-blind randomized controlled trial comparing functional electrical stimulation therapy to conventional therapy in incomplete tetraplegia"
+  },
+  "subject_ref": "STD-NCT03439319",
+  "unit": "participants",
+  "value": 51,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

@@ -1,0 +1,24 @@
+{
+  "access_status": "original_bytes_preserved",
+  "evidence_id": "EVID-B03-ROLE-2BEA835A6BA4",
+  "external_ids": [
+    {
+      "scheme": "DOI",
+      "value": "10.3389/fresc.2022.995244"
+    },
+    {
+      "scheme": "PMCID",
+      "value": "pmc9500231"
+    },
+    {
+      "scheme": "PMID",
+      "value": "36188946"
+    }
+  ],
+  "raw_availability": "available",
+  "source_date": "2022-09-09",
+  "source_type": "original_paper",
+  "source_url": "https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2022.995244/full",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

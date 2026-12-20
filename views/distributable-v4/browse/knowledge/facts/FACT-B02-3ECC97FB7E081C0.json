@@ -1,0 +1,50 @@
+{
+  "effective_at": "2025-09-02",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-NCT05731986",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-3ECC97FB7E081C0",
+  "predicate": "registry_primary_completion",
+  "publication_context": {
+    "analysis_set": "登记级字段，不是分析集",
+    "authoritative_subject": "STD-NCT05731986",
+    "limits": [
+      "仅限本试验、分析集及已列支持范围；不是机构全部项目或同类产品的疗效。"
+    ],
+    "measurement_conditions": "依谓词区分登记状态、开始、完成或结果公布；不能互代为论文发表日期。",
+    "source_effective_date": "2025-09-02",
+    "study_ref": "STD-NCT05731986",
+    "timepoint": "权威库未明确或不适用",
+    "value_support_sources": [
+      {
+        "evidence_id": "EVID-B02-NCT05731986",
+        "raw_availability": "available",
+        "source_access_status": "official_api_full_json",
+        "source_support_status": "直接支持",
+        "source_type": "original_registry"
+      }
+    ]
+  },
+  "revision": 1,
+  "scope": "controlled_registry",
+  "source_attribution": {
+    "modification": "仅投影对应登记字段，保留原登记值。",
+    "registry_last_update_posted": "2025-09-02",
+    "source": "ClinicalTrials.gov",
+    "source_sha256": "e3df850a616713b0887799ee4cb0b00613a120cc523b1f7e99a97396fab8014b",
+    "source_url": "https://clinicaltrials.gov/study/NCT05731986",
+    "source_version": "historical_snapshot",
+    "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions"
+  },
+  "subject_ref": "STD-NCT05731986",
+  "unit": "日期",
+  "value": "2026-08",
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_within_scope",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

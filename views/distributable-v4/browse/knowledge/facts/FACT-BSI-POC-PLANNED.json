@@ -1,0 +1,12 @@
+{
+  "evidence_access": "limited",
+  "fact_id": "FACT-BSI-POC-PLANNED",
+  "predicate": "planned_enrollment",
+  "revision": 2,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-CHICTR2500095359",
+  "unit": "participants",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

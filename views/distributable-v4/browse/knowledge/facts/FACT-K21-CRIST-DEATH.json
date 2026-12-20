@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K2-E7CE9BAE",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-K21-CRIST-DEATH",
+  "predicate": "mortality_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "SCI-ENT-18",
+  "unit": "deaths",
+  "value_access": "withheld_pending_independent_source_review",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}
