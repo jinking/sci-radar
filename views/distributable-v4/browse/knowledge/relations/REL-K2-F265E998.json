@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验申办方",
+  "evidence_access": "limited",
+  "from_ref": "SCI-ENT-29",
+  "relation_id": "REL-K2-F265E998",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NIPRO-STEMIRAC-PMS",
+  "valid_from": "2026-12-13"
+}

@@ -1,0 +1,11 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验申办方",
+  "evidence_ids": [
+    "EVID-B04-K-UMIN"
+  ],
+  "from_ref": "SCI-UNIV-08",
+  "relation_id": "REL-B04-066493CC0E500B",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-JRCTA031190228"
+}

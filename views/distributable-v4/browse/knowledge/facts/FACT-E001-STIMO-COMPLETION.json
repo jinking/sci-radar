@@ -1,0 +1,42 @@
+{
+  "effective_at": "2026-07-01",
+  "evidence": [
+    {
+      "evidence_id": "EVID-E001-NCT02936453",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-E001-STIMO-COMPLETION",
+  "predicate": "actual_completion_date",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "登记方案字段",
+    "authoritative_subject": "STD-NCT02936453",
+    "limits": [
+      "仅限登记记录。"
+    ],
+    "measurement_conditions": "登记字段 completionDateStruct",
+    "study_ref": "STD-NCT02936453",
+    "timepoint": "2026-08-05"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "modification": "仅投影对应登记字段，保留原登记值。",
+    "registry_last_update_posted": "2026-08-05",
+    "retrieved_url": "https://clinicaltrials.gov/api/v2/studies/NCT02936453",
+    "source": "ClinicalTrials.gov",
+    "source_sha256": "c26f15195dbe944a0179258b15120669f9421589178b879eb2b4490983ec7de1",
+    "source_url": "https://clinicaltrials.gov/study/NCT02936453",
+    "source_version": "current_api_snapshot",
+    "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions"
+  },
+  "subject_ref": "STD-NCT02936453",
+  "unit": "date",
+  "value": "2026-07-01",
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

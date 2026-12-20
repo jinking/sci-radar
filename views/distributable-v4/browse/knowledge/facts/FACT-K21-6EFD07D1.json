@@ -1,0 +1,42 @@
+{
+  "effective_at": "2026-12-13",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K2-19746180",
+      "source_support_status": "Pending",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-K21-6EFD07D1",
+  "predicate": "planned_enrollment",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "当前登记计划人数，不代表实际入组；历史版本未独立确认。",
+    "authoritative_subject": "STD-NCT07720882",
+    "limits": [
+      "登记当前版本，仅限所列口径。"
+    ],
+    "measurement_conditions": "designModule / enrollmentInfo",
+    "study_ref": "STD-NCT07720882",
+    "timepoint": "2026-07-22"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "modification": "登记字段投影；分组人数按所列分母求和。",
+    "registry_last_update_posted": "2026-07-22",
+    "retrieved_url": "https://clinicaltrials.gov/api/v2/studies/NCT07720882",
+    "source": "ClinicalTrials.gov",
+    "source_sha256": "b7324c8284bf8959752b074bafa811a12b03546dd25d7091daa77337acd6053d",
+    "source_url": "https://clinicaltrials.gov/study/NCT07720882",
+    "source_version": "current_api_snapshot",
+    "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions"
+  },
+  "subject_ref": "STD-NCT07720882",
+  "unit": "participants",
+  "value": 32,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "partially_verified"
+}

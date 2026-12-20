@@ -1,0 +1,12 @@
+{
+  "attribution_status": "pending",
+  "entity_role": "归属待核验",
+  "evidence_ids": [
+    "EVID-K2-15933B88"
+  ],
+  "from_ref": "SCI-ENT-21",
+  "relation_id": "REL-K2-F558C449",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT05398913",
+  "valid_from": "2026-12-13"
+}

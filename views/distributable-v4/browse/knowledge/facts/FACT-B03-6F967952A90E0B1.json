@@ -1,0 +1,19 @@
+{
+  "effective_at": "2024-09-26",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B03-P-5FA4434414AD",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B03-6F967952A90E0B1",
+  "predicate": "completed_followup_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT05643313",
+  "unit": "人",
+  "value_access": "withheld_pending_independent_source_review",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

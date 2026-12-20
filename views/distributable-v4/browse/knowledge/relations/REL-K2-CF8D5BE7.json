@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "联合研究方",
+  "evidence_access": "limited",
+  "from_ref": "SCI-ENT-22",
+  "relation_id": "REL-K2-CF8D5BE7",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT06922890",
+  "valid_from": "2026-12-13"
+}

@@ -1,0 +1,18 @@
+{
+  "claims": [
+    {
+      "source_type": "original_paper",
+      "status": "disputed_not_authoritative"
+    },
+    {
+      "source_type": "original_registry",
+      "status": "disputed_not_authoritative"
+    }
+  ],
+  "conflict_field": "clinical_trial_sponsor",
+  "conflict_id": "CONF-COFUN-SPONSOR-001",
+  "evidence_access": "limited",
+  "reviewed_at": "2026-12-13",
+  "status": "open",
+  "target_ref": "STD-NCT04969042"
+}

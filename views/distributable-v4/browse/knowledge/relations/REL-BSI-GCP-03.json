@@ -1,0 +1,10 @@
+{
+  "attribution_status": "pending",
+  "entity_role": "归属待核验",
+  "evidence_access": "limited",
+  "from_ref": "SCI-HOS-09",
+  "relation_id": "REL-BSI-GCP-03",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-SHENFU-BSI-GCP-2026",
+  "valid_from": "2026"
+}

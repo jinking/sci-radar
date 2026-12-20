@@ -1,0 +1,17 @@
+{
+  "detected_at": "2026-12-14",
+  "event_id": "EVT-M002-SPROUT2-PHASE-CORRECTION",
+  "event_type": "knowledge_correction",
+  "evidence_ids": [
+    "EVID-M002-NCT07840196",
+    "EVID-M002-NOVAGO-SPROUT"
+  ],
+  "fact_ids": [
+    "FACT-M002-SPROUT2-PHASE"
+  ],
+  "primary_entity_id": "SCI-HOS-21",
+  "study_id": "STD-NCT07840196",
+  "time_precision": "unknown",
+  "title": "知识库分期纠错提案：旧 Phase 2，注册 Phase 1，申办方细分 Phase 1b；非试验动力学或临床转期事件。",
+  "verification_status": "pending"
+}

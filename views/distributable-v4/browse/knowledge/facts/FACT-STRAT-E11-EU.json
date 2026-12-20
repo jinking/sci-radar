@@ -1,0 +1,13 @@
+{
+  "effective_at": "2026-04-08",
+  "evidence_access": "limited",
+  "fact_id": "FACT-STRAT-E11-EU",
+  "predicate": "recruitment_start",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT06981338",
+  "unit": "unitless",
+  "value_access": "pending_not_projected",
+  "value_state": "numeric_or_text",
+  "verification_status": "pending"
+}

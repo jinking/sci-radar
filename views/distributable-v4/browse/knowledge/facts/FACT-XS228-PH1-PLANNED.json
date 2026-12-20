@@ -1,0 +1,42 @@
+{
+  "effective_at": "2025",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K1-NCT06976229",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-XS228-PH1-PLANNED",
+  "predicate": "planned_enrollment",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "登记方案字段",
+    "authoritative_subject": "STD-NCT06976229",
+    "limits": [
+      "计划值不代表实际入组。"
+    ],
+    "measurement_conditions": "登记字段 enrollmentInfo",
+    "study_ref": "STD-NCT06976229",
+    "timepoint": "2025-11-25"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "modification": "仅投影对应登记字段，保留原登记值。",
+    "registry_last_update_posted": "2025-11-25",
+    "retrieved_url": "https://clinicaltrials.gov/api/v2/studies/NCT06976229",
+    "source": "ClinicalTrials.gov",
+    "source_sha256": "6cc98682cd7a676c7a0d4c45b3df772f2929a1942c6ab6840b52ef3783854c4a",
+    "source_url": "https://clinicaltrials.gov/study/NCT06976229",
+    "source_version": "current_api_snapshot",
+    "terms_url": "https://clinicaltrials.gov/about-site/terms-conditions"
+  },
+  "subject_ref": "STD-NCT06976229",
+  "unit": "participants",
+  "value": 12,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

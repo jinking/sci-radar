@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026-03-13",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K1-NMPA-NEO",
+      "source_support_status": "Pending",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-NEO-CONF-OFFDEVICE-6M",
+  "predicate": "off_device_grasp_improvement_rate",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT06990412",
+  "unit": "proportion",
+  "value_access": "pending_not_projected",
+  "value_state": "numeric_or_text",
+  "verification_status": "pending"
+}

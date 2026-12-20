@@ -1,0 +1,54 @@
+{
+  "effective_at": "2022-07-08",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-PMID35901693",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-BB4464A07C9DC53",
+  "predicate": "treated_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "接受LCTOPC1的颈髓损伤患者",
+    "authoritative_subject": "STD-NCT02302157",
+    "limits": [
+      "仅限所列论文人群、时间点及统计口径。"
+    ],
+    "measurement_conditions": "25人接受单次给药。",
+    "study_ref": "STD-NCT02302157",
+    "timepoint": "治疗及1年随访"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Fessler RG",
+      "Ehsanian R",
+      "Liu CY",
+      "Steinberg GK",
+      "Jones L",
+      "Lebkowski JS",
+      "Wirth ED",
+      "McKenna SL"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "modification": "独立表述的结构化事实；未复制原文或图表",
+    "retrieved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A35901693%20AND%20SRC%3AMED&format=json&resultType=core",
+    "rights_note": "仅独立表述的客观事实，不分发原文或图表。第三方权利及具体用途仍须审查。",
+    "source_date": "2022-07-08",
+    "source_locator": "Abstract / Methods and Results",
+    "source_sha256": "06cf0f2b4a809326562ab16d98b3dab00e809de84e79407197d2342b93b5f069",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35901693/",
+    "source_version": "current_published_abstract_snapshot",
+    "title": "A phase 1/2a dose-escalation study of oligodendrocyte progenitor cells in individuals with subacute cervical spinal cord injury"
+  },
+  "subject_ref": "STD-NCT02302157",
+  "unit": "人",
+  "value": 25,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

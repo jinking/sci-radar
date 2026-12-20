@@ -1,0 +1,24 @@
+{
+  "effective_at": "2026-10-23",
+  "evidence": [
+    {
+      "evidence_id": "EVID-M002-NCT07840196",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    },
+    {
+      "evidence_id": "EVID-M002-NOVAGO-SPROUT",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-M002-SPROUT2-PHASE",
+  "predicate": "clinical_stage",
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "STD-NCT07840196",
+  "unit": "unitless",
+  "value_access": "withheld_pending_independent_source_review",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

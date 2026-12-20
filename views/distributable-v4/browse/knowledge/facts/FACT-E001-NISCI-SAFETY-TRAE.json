@@ -1,0 +1,19 @@
+{
+  "effective_at": "2025-01-15",
+  "evidence": [
+    {
+      "evidence_id": "EVID-E001-PMID39706632",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-E001-NISCI-SAFETY-TRAE",
+  "predicate": "safety_treatment_related_ae_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-NCT03935321",
+  "unit": "events",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

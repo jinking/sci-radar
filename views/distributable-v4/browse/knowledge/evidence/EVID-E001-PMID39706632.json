@@ -1,0 +1,22 @@
+{
+  "access_status": "abstract_only_verified",
+  "evidence_id": "EVID-E001-PMID39706632",
+  "locator": {
+    "paragraph": "1"
+  },
+  "raw_availability": "available",
+  "section_tags": [
+    "摘要"
+  ],
+  "source_date": "2025-01-15",
+  "source_merge": {
+    "counting_scope": "同一篇主要结果论文",
+    "group_id": "PUB-PMID39706632",
+    "kind": "same_publication",
+    "registered_study": "STD-NCT03935321"
+  },
+  "source_type": "original_paper",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/39706632/",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

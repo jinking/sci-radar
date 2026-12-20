@@ -1,0 +1,82 @@
+{
+  "effective_at": "2025-01-15",
+  "evidence": [
+    {
+      "evidence_id": "EVID-E001-PMID39706632",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-E001-NISCI-SCREENED",
+  "predicate": "screened_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "急性创伤性颈髓损伤筛查者",
+    "authoritative_subject": "STD-NCT03935321",
+    "limits": [
+      "仅限所列论文人群、时间点及统计口径。"
+    ],
+    "measurement_conditions": "筛查463人；129人随机分组，不能混用。",
+    "study_ref": "STD-NCT03935321",
+    "timepoint": "筛查、随机后至6个月的主要终点及安全性报告"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Weidner N",
+      "Abel R",
+      "Maier D",
+      "Röhl K",
+      "Röhrich F",
+      "Baumberger M",
+      "Hund-Georgiadis M",
+      "Saur M",
+      "Benito J",
+      "Rehahn K",
+      "Aach M",
+      "Badke A",
+      "Kriz J",
+      "Barkovits K",
+      "Killeen T",
+      "Farner L",
+      "Seif M",
+      "Hubli M",
+      "Marcus K",
+      "Maurer MA",
+      "Robert B",
+      "Rupp R",
+      "Scheuren PS",
+      "Schubert M",
+      "Schuld C",
+      "Sina C",
+      "Steiner B",
+      "Weis T",
+      "Hug A",
+      "Bolliger M",
+      "Weiskopf N",
+      "Freund P",
+      "Hothorn T",
+      "Schwab ME",
+      "Curt A",
+      ""
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "独立表述的结构化事实；未复制原文或图表",
+    "retrieved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39706632%20AND%20SRC%3AMED&format=json&resultType=core",
+    "rights_note": "仅独立表述的客观事实，不分发原文或图表。第三方权利及具体用途仍须审查。",
+    "source_date": "2025-01-01",
+    "source_locator": "Abstract / Findings",
+    "source_sha256": "2df86db44ccb4df66b7fcc5a591bdce872b6b02fd771b2d34b56cc434e43fb94",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39706632/",
+    "source_version": "current_published_abstract_snapshot",
+    "title": "Safety and efficacy of intrathecal antibodies to Nogo-A in patients with acute cervical spinal cord injury: a randomised, double-blind, multicentre, placebo-controlled, phase 2b trial"
+  },
+  "subject_ref": "STD-NCT03935321",
+  "unit": "participants",
+  "value": 463,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

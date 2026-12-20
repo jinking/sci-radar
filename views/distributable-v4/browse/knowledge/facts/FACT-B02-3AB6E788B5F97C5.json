@@ -1,0 +1,62 @@
+{
+  "effective_at": "2024-03-26",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-PMID38561341",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-3AB6E788B5F97C5",
+  "predicate": "screened_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "CELLTOP单臂一期；10人接受治疗并随访96周；无同期对照，不能归因于治疗",
+    "authoritative_subject": "STD-NCT03308565",
+    "limits": [
+      "研究结果限于所列人群与比较条件，不代表机构全部研究。"
+    ],
+    "measurement_conditions": "按该研究对应口径统计，见原文定位。",
+    "study_ref": "STD-NCT03308565",
+    "timepoint": "见原文定位及对应研究阶段"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Bydon, Mohamad",
+      "Qu, Wenchun",
+      "Moinuddin, F. M.",
+      "Hunt, Christine L.",
+      "Garlanger, Kristin L.",
+      "Reeves, Ronald K.",
+      "Windebank, Anthony J.",
+      "Zhao, Kristin D.",
+      "Jarrah, Ryan",
+      "Trammell, Brandon C.",
+      "El Sammak, Sally",
+      "Michalopoulos, Giorgos D.",
+      "Katsos, Konstantinos",
+      "Graepel, Stephen P.",
+      "Seidel-Miller, Kimberly L.",
+      "Beck, Lisa A.",
+      "Laughlin, Ruple S.",
+      "Dietz, Allan B."
+    ],
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "结构化事实摘要；未复制原文图表或段落",
+    "retrieved_url": "https://www.nature.com/articles/s41467-024-46259-y",
+    "source_locator": "Study design；Safety and adverse events；Results",
+    "source_sha256": "3b49c791102232821dd2830163c840822c1b89b9070f690402045f8bf43dc2d8",
+    "source_url": "https://www.nature.com/articles/s41467-024-46259-y",
+    "title": "Intrathecal delivery of adipose-derived mesenchymal stem cells in traumatic spinal cord injury: Phase I trial | Nature Communications"
+  },
+  "subject_ref": "STD-NCT03308565",
+  "unit": "人",
+  "value": 14,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

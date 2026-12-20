@@ -1,0 +1,12 @@
+{
+  "access_status": "official_raw_pdf_or_html",
+  "evidence_id": "EVID-B02-C017-IDENTITY",
+  "raw_availability": "available",
+  "section_tags": [
+    "摘要"
+  ],
+  "source_type": "regulatory_file",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/876343/000149315219012036/form8-k.htm",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

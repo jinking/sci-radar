@@ -1,0 +1,11 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验申办方",
+  "evidence_ids": [
+    "EVID-B02-NCT06841770"
+  ],
+  "from_ref": "SCI-ENT-32",
+  "relation_id": "REL-B02-C4248B564C6D0FA",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT06841770"
+}

@@ -1,0 +1,16 @@
+{
+  "access_status": "accessible",
+  "evidence_id": "EVID-E001-NCT04632290",
+  "locator": {
+    "paragraph": "1"
+  },
+  "raw_availability": "available",
+  "section_tags": [
+    "研究角色与中心"
+  ],
+  "source_date": "2026-10-03",
+  "source_type": "original_registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT04632290",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

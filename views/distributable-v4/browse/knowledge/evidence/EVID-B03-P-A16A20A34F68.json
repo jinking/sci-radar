@@ -1,0 +1,29 @@
+{
+  "access_status": "source_located_excerpt_not_original_bytes",
+  "evidence_id": "EVID-B03-P-A16A20A34F68",
+  "external_ids": [
+    {
+      "scheme": "DOI",
+      "value": "10.1177/11795735251379220"
+    },
+    {
+      "scheme": "PMCID",
+      "value": "pmc12454953"
+    },
+    {
+      "scheme": "PMID",
+      "value": "40994969"
+    }
+  ],
+  "raw_availability": "missing",
+  "section_tags": [
+    "结果",
+    "方法与试验设计",
+    "安全性"
+  ],
+  "source_date": "2025-09-22",
+  "source_type": "original_paper",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12454953/",
+  "source_view": "public_locator_only_no_excerpt_or_fulltext",
+  "verified_at": "2026-12-14"
+}

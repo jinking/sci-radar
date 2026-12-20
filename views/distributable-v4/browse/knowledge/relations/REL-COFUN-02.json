@@ -1,0 +1,10 @@
+{
+  "attribution_status": "conflict_open",
+  "entity_role": "归属待核验",
+  "evidence_access": "limited",
+  "from_ref": "SCI-ENT-05",
+  "relation_id": "REL-COFUN-02",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT04969042",
+  "valid_from": "2021-07-14"
+}

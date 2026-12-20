@@ -1,0 +1,19 @@
+{
+  "effective_at": "2025-09-18",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B04-K-JRCT",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B04-59AAAAB67422D53",
+  "predicate": "possibly_research_related_adverse_event_participants_registry",
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "subject_ref": "STD-JRCTA031190228",
+  "unit": "人",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

@@ -1,0 +1,4055 @@
+[
+  {
+    "id": "SCI-ENT-01",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-01.md",
+    "region": "美国",
+    "title": "Neuralink",
+    "title_en": "Neuralink Corp.",
+    "topics": [
+      "脑机接口",
+      "脊髓电刺激/神经调控",
+      "脑脊接口"
+    ]
+  },
+  {
+    "id": "SCI-ENT-02",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-02.md",
+    "region": "荷兰/瑞士",
+    "title": "ONWARD Medical",
+    "title_en": "ONWARD Medical N.V.",
+    "topics": [
+      "脑机接口",
+      "脊髓电刺激/神经调控",
+      "脑脊接口"
+    ]
+  },
+  {
+    "id": "SCI-ENT-03",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-03.md",
+    "region": "中国·杭州",
+    "title": "佳量医疗",
+    "title_en": "Hangzhou Genlight MedTech Co., Ltd.",
+    "topics": [
+      "脊髓电刺激/神经调控"
+    ]
+  },
+  {
+    "id": "SCI-ENT-04",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-04.md",
+    "region": "中国·上海",
+    "title": "博睿康医疗",
+    "title_en": "Neuracle（博睿康医疗科技（上海）有限公司）",
+    "topics": [
+      "脑机接口",
+      "硬膜外无线微创BCI"
+    ]
+  },
+  {
+    "id": "SCI-ENT-05",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-05.md",
+    "region": "中国·北京",
+    "title": "品驰医疗",
+    "title_en": "PINS Medical（北京品驰医疗设备有限公司）",
+    "topics": [
+      "硬膜外脊髓电刺激",
+      "脑深部电刺激"
+    ]
+  },
+  {
+    "id": "SCI-ENT-06",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-06.md",
+    "region": "中国·深圳",
+    "title": "微灵医疗",
+    "title_en": "Shenzhen We-Linking Medical Technology Co., Ltd.",
+    "topics": [
+      "脊髓损伤前沿技术"
+    ]
+  },
+  {
+    "id": "SCI-ENT-07",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-07.md",
+    "region": "中国·北京",
+    "title": "智冉医疗",
+    "title_en": "Zhiran Medical / BCIFlex Medical Technology Co., Ltd.",
+    "topics": [
+      "脑机接口",
+      "脊髓电刺激/神经调控",
+      "脑脊接口"
+    ]
+  },
+  {
+    "id": "SCI-ENT-08",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-08.md",
+    "region": "中国·苏州",
+    "title": "瑞意旭联",
+    "title_en": "Suzhou Intellizon Medical Technology Co., Ltd.",
+    "topics": [
+      "脊髓电刺激/神经调控"
+    ]
+  },
+  {
+    "id": "SCI-ENT-09",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-09.md",
+    "region": "中国·常州",
+    "title": "瑞神安",
+    "title_en": "Rishena（常州瑞神安医疗器械有限公司）",
+    "topics": [
+      "脑机接口",
+      "脊髓电刺激/神经调控",
+      "脑脊接口"
+    ]
+  },
+  {
+    "id": "SCI-ENT-10",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-10.md",
+    "region": "中国·上海",
+    "title": "神复健行",
+    "title_en": "Shenfu Jianxing（神复健行（上海）医疗器械有限公司）",
+    "topics": [
+      "脑脊接口",
+      "闭环神经刺激"
+    ]
+  },
+  {
+    "id": "SCI-ENT-11",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-11.md",
+    "region": "中国·上海",
+    "title": "脑器时代",
+    "title_en": "CereSonix (Shanghai) Technology Co., Ltd.",
+    "topics": [
+      "脊髓损伤前沿技术"
+    ]
+  },
+  {
+    "id": "SCI-ENT-12",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-12.md",
+    "region": "中国·上海",
+    "title": "脑虎科技",
+    "title_en": "NeuroXess（上海脑虎科技有限公司）",
+    "topics": [
+      "脑机接口",
+      "脊髓电刺激/神经调控",
+      "脑脊接口"
+    ]
+  },
+  {
+    "id": "SCI-ENT-13",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-13.md",
+    "region": "中国·北京",
+    "title": "芯智达",
+    "title_en": "Xinzhida（北京芯智达神经技术有限公司）",
+    "topics": [
+      "脑机接口",
+      "脊髓电刺激/神经调控",
+      "脑脊接口"
+    ]
+  },
+  {
+    "id": "SCI-ENT-14",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-14.md",
+    "region": "中国·武汉",
+    "title": "衷华脑机",
+    "title_en": "Wuhan Zhonghua Brain-Computer Integration Technology Development Co., Ltd.",
+    "topics": [
+      "脑机接口"
+    ]
+  },
+  {
+    "id": "SCI-ENT-15",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-15.md",
+    "region": "中国·上海",
+    "title": "阶梯医疗",
+    "title_en": "Shanghai StairMed Technology Co., Ltd.",
+    "topics": [
+      "脊髓损伤前沿技术"
+    ]
+  },
+  {
+    "id": "SCI-ENT-16",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-16.md",
+    "region": "中国",
+    "title": "领创医谷",
+    "title_en": "Lingchuang Yigu",
+    "topics": [
+      "脊髓损伤前沿技术"
+    ]
+  },
+  {
+    "id": "SCI-ENT-17",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-17.md",
+    "region": "美国",
+    "title": "Amphix Bio",
+    "title_en": "Amphix Bio",
+    "topics": [
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-18",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-18.md",
+    "region": "巴西",
+    "title": "Laboratório Cristália",
+    "title_en": "Laboratório Cristália",
+    "topics": [
+      "细胞治疗",
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-19",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-19.md",
+    "region": "以色列",
+    "title": "Matricelf",
+    "title_en": "Matricelf Ltd.",
+    "topics": [
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-20",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-20.md",
+    "region": "加拿大",
+    "title": "NervGen Pharma",
+    "title_en": "NervGen Pharma Corp.",
+    "topics": [
+      "细胞治疗",
+      "生物材料/再生医学",
+      "神经修复药物"
+    ]
+  },
+  {
+    "id": "SCI-ENT-21",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-21.md",
+    "region": "西班牙",
+    "title": "Sinfatin",
+    "title_en": "Sinfatin",
+    "topics": [
+      "细胞治疗",
+      "生物材料/再生医学",
+      "神经修复药物"
+    ]
+  },
+  {
+    "id": "SCI-ENT-22",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-22.md",
+    "region": "韩国",
+    "title": "StandUp Therapeutics",
+    "title_en": "StandUp Therapeutics",
+    "topics": [
+      "神经修复药物"
+    ]
+  },
+  {
+    "id": "SCI-ENT-23",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-23.md",
+    "region": "中国·苏州",
+    "title": "士泽生物",
+    "title_en": "XellSmart（士泽生物医药（苏州）有限公司）",
+    "topics": [
+      "干细胞与细胞移植",
+      "iPSC衍生神经前体细胞"
+    ]
+  },
+  {
+    "id": "SCI-ENT-24",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-24.md",
+    "region": "中国·上海",
+    "title": "安集协康",
+    "title_en": "AngellGene / 安集协康（上海安集协康生物技术股份有限公司）",
+    "topics": [
+      "细胞治疗",
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-25",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-25.md",
+    "region": "中国·天津",
+    "title": "昂赛细胞",
+    "title_en": "Amcellgene（天津昂赛细胞基因工程有限公司 / 汉联药业）",
+    "topics": [
+      "细胞治疗",
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-26",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-26.md",
+    "region": "中国",
+    "title": "智枢医疗",
+    "title_en": "Zhishu Medical",
+    "topics": [
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-27",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-27.md",
+    "region": "中国·武汉",
+    "title": "泓宸生物",
+    "title_en": "Hongchen Bio（武汉泓宸生物科技有限公司）",
+    "topics": [
+      "细胞治疗"
+    ]
+  },
+  {
+    "id": "SCI-ENT-28",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-28.md",
+    "region": "中国·镇江",
+    "title": "独步吾奇",
+    "title_en": "Dubuwuqi（独步吾奇生物医疗科技（江苏）有限公司）",
+    "topics": [
+      "细胞治疗",
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-29",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-29.md",
+    "region": "日本",
+    "title": "尼普洛",
+    "title_en": "Nipro Corporation",
+    "topics": [
+      "细胞治疗",
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-30",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-30.md",
+    "region": "中国·武汉",
+    "title": "依瑞德",
+    "title_en": "Yiruide（武汉依瑞德医疗设备新技术有限公司）",
+    "topics": [
+      "细胞治疗",
+      "生物材料/再生医学"
+    ]
+  },
+  {
+    "id": "SCI-ENT-31",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-31.md",
+    "region": "荷兰",
+    "title": "Neuroplast",
+    "title_en": "Neuroplast B.V.",
+    "topics": [
+      "早期实验性自体细胞疗法 Neuro-Cells",
+      "只跟踪临床证据",
+      "监管节点"
+    ]
+  },
+  {
+    "id": "SCI-ENT-32",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-32.md",
+    "region": "美国",
+    "title": "Lineage Cell Therapeutics",
+    "title_en": "Lineage Cell Therapeutics, Inc.",
+    "topics": [
+      "OPC1/AST-OPC1 项目及给药器械安全"
+    ]
+  },
+  {
+    "id": "SCI-ENT-33",
+    "kind": "entity",
+    "path": "entities/SCI-ENT-33.md",
+    "region": "Spain",
+    "title": "加泰罗尼亚血液与组织库",
+    "title_en": "Banc de Sang i Teixits",
+    "topics": [
+      "细胞治疗与再生医学",
+      "临床试验申办和细胞产品提供"
+    ]
+  },
+  {
+    "id": "SCI-HOS-01",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-01.md",
+    "region": "中国·北京",
+    "title": "首都医科大学宣武医院",
+    "title_en": "Xuanwu Hospital, Capital Medical University",
+    "topics": [
+      "脑机接口",
+      "硬膜外脊髓电刺激",
+      "生物材料与组织工程"
+    ]
+  },
+  {
+    "id": "SCI-HOS-02",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-02.md",
+    "region": "中国·北京",
+    "title": "首都医科大学附属北京天坛医院",
+    "title_en": "Beijing Tiantan Hospital, Capital Medical University",
+    "topics": [
+      "临床中心"
+    ]
+  },
+  {
+    "id": "SCI-HOS-03",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-03.md",
+    "region": "中国·上海",
+    "title": "同济大学附属同济医院",
+    "title_en": "Tongji Hospital of Tongji University",
+    "topics": [
+      "临床中心"
+    ]
+  },
+  {
+    "id": "SCI-HOS-04",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-04.md",
+    "region": "中国·广州",
+    "title": "中山大学附属第三医院",
+    "title_en": "The Third Affiliated Hospital of Sun Yat-sen University",
+    "topics": [
+      "干细胞与细胞移植",
+      "外骨骼与机器人"
+    ]
+  },
+  {
+    "id": "SCI-HOS-05",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-05.md",
+    "region": "中国·杭州",
+    "title": "浙江大学医学院附属第二医院",
+    "title_en": "The Second Affiliated Hospital Zhejiang University School of Medicine",
+    "topics": [
+      "临床中心"
+    ]
+  },
+  {
+    "id": "SCI-HOS-06",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-06.md",
+    "region": "中国·上海",
+    "title": "复旦大学附属华山医院",
+    "title_en": "Huashan Hospital, Fudan University",
+    "topics": [
+      "脑机接口",
+      "脑脊接口"
+    ]
+  },
+  {
+    "id": "SCI-HOS-07",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-07.md",
+    "region": "中国·武汉",
+    "title": "中国人民解放军中部战区总医院",
+    "title_en": "General Hospital of Central Theater Command",
+    "topics": [
+      "临床中心"
+    ]
+  },
+  {
+    "id": "SCI-HOS-08",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-08.md",
+    "region": "中国·武汉",
+    "title": "武汉大学中南医院",
+    "title_en": "Zhongnan Hospital of Wuhan University",
+    "topics": [
+      "临床中心"
+    ]
+  },
+  {
+    "id": "SCI-HOS-09",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-09.md",
+    "region": "中国·上海",
+    "title": "复旦大学附属中山医院",
+    "title_en": "Zhongshan Hospital, Fudan University",
+    "topics": [
+      "脑脊接口"
+    ]
+  },
+  {
+    "id": "SCI-HOS-10",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-10.md",
+    "region": "中国·北京",
+    "title": "北京清华长庚医院",
+    "title_en": "Beijing Tsinghua Changgung Hospital",
+    "topics": [
+      "硬膜外脊髓电刺激",
+      "脑脊接口",
+      "经皮脊髓电刺激"
+    ]
+  },
+  {
+    "id": "SCI-HOS-11",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-11.md",
+    "region": "瑞士·苏黎世",
+    "title": "巴尔格里斯特大学医院",
+    "title_en": "Balgrist University Hospital",
+    "topics": [
+      "抗Nogo-A抗体",
+      "神经康复",
+      "神经调控"
+    ]
+  },
+  {
+    "id": "SCI-HOS-12",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-12.md",
+    "region": "瑞士·洛桑",
+    "title": "洛桑大学医院",
+    "title_en": "Lausanne University Hospital (CHUV)",
+    "topics": [
+      "脑脊接口",
+      "硬膜外脊髓电刺激"
+    ]
+  },
+  {
+    "id": "SCI-HOS-13",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-13.md",
+    "region": "瑞士·诺特维尔",
+    "title": "瑞士截瘫中心",
+    "title_en": "Swiss Paraplegic Centre (SPZ Nottwil)",
+    "topics": [
+      "抗Nogo-A抗体",
+      "临床试验中心"
+    ]
+  },
+  {
+    "id": "SCI-HOS-14",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-14.md",
+    "region": "美国·明尼苏达州",
+    "title": "梅奥诊所",
+    "title_en": "Mayo Clinic",
+    "topics": [
+      "罗切斯特脊髓损伤临床研究：CELLTOP 系列及硬膜外刺激"
+    ]
+  },
+  {
+    "id": "SCI-HOS-15",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-15.md",
+    "region": "西班牙·巴达洛纳",
+    "title": "古特曼神经康复医院",
+    "title_en": "Institut Guttmann",
+    "topics": [
+      "神经康复",
+      "经皮刺激",
+      "慢性不完全颈髓损伤细胞疗法多中心研究"
+    ]
+  },
+  {
+    "id": "SCI-HOS-16",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-16.md",
+    "region": "新加坡",
+    "title": "新加坡中央医院",
+    "title_en": "Singapore General Hospital",
+    "topics": [
+      "社区/居家经皮刺激上肢康复和闭环步态研究"
+    ]
+  },
+  {
+    "id": "SCI-HOS-17",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-17.md",
+    "region": "Brazil",
+    "title": "圣保罗大学医学院临床医院",
+    "title_en": "University of São Paulo General Hospital",
+    "topics": [
+      "SCI 硬膜外刺激与康复",
+      "经皮刺激与步态"
+    ]
+  },
+  {
+    "id": "SCI-HOS-18",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-18.md",
+    "region": "United States",
+    "title": "克雷格医院",
+    "title_en": "Craig Hospital",
+    "topics": [
+      "SCI/TBI 专科康复",
+      "SCIMS",
+      "步行/外骨骼",
+      "SCI 照护及长期功能"
+    ]
+  },
+  {
+    "id": "SCI-HOS-19",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-19.md",
+    "region": "美国",
+    "title": "谢泼德康复中心",
+    "title_en": "Shepherd Center",
+    "topics": [
+      "脊髓损伤专科康复",
+      "上肢神经调控",
+      "多中心临床试验",
+      "直立血压研究"
+    ]
+  },
+  {
+    "id": "SCI-HOS-20",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-20.md",
+    "region": "美国",
+    "title": "罗得岛医院",
+    "title_en": "Rhode Island Hospital",
+    "topics": [
+      "脊髓损伤神经外科",
+      "侵入式神经调控早期临床研究"
+    ]
+  },
+  {
+    "id": "SCI-HOS-21",
+    "kind": "entity",
+    "path": "entities/SCI-HOS-21.md",
+    "region": "德国",
+    "title": "海德堡大学医院",
+    "title_en": "Heidelberg University Hospital",
+    "topics": [
+      "神经康复",
+      "外骨骼与损伤修复多中心临床研究"
+    ]
+  },
+  {
+    "id": "SCI-INST-01",
+    "kind": "entity",
+    "path": "entities/SCI-INST-01.md",
+    "region": "美国·新泽西州",
+    "title": "凯斯勒基金会",
+    "title_en": "Kessler Foundation",
+    "topics": [
+      "上肢可穿戴机器人",
+      "经皮刺激与脊髓损伤自主神经/血压"
+    ]
+  },
+  {
+    "id": "SCI-INST-02",
+    "kind": "entity",
+    "path": "entities/SCI-INST-02.md",
+    "region": "荷兰·恩斯赫德",
+    "title": "Roessingh 研究与开发部门",
+    "title_en": "Roessingh Research and Development",
+    "topics": [
+      "上肢神经移位结局及辅助康复器械研究"
+    ]
+  },
+  {
+    "id": "SCI-INST-03",
+    "kind": "entity",
+    "path": "entities/SCI-INST-03.md",
+    "region": "美国·得克萨斯州",
+    "title": "贝勒斯科特与怀特研究所",
+    "title_en": "Baylor Scott & White Research Institute",
+    "topics": [
+      "闭环迷走神经刺激结合上肢康复",
+      "住院步态训练"
+    ]
+  },
+  {
+    "id": "SCI-INST-04",
+    "kind": "entity",
+    "path": "entities/SCI-INST-04.md",
+    "region": "Canada",
+    "title": "KITE 康复研究所",
+    "title_en": "KITE Research Institute",
+    "topics": [
+      "上肢 FES",
+      "平衡训练",
+      "康复工程及组合干预"
+    ]
+  },
+  {
+    "id": "SCI-INST-05",
+    "kind": "entity",
+    "path": "entities/SCI-INST-05.md",
+    "region": "United States",
+    "title": "迈阿密瘫痪治愈项目",
+    "title_en": "The Miami Project to Cure Paralysis",
+    "topics": [
+      "SCI 细胞安全性转化研究",
+      "临床神经调控及任务练习"
+    ]
+  },
+  {
+    "id": "SCI-INST-06",
+    "kind": "entity",
+    "path": "entities/SCI-INST-06.md",
+    "region": "加拿大",
+    "title": "国际脊髓损伤修复研究协作中心",
+    "title_en": "International Collaboration on Repair Discoveries (ICORD)",
+    "topics": [
+      "SCI 自主神经",
+      "尿动力学",
+      "经皮脊髓刺激及多中心研究"
+    ]
+  },
+  {
+    "id": "SCI-TEAM-01",
+    "kind": "entity",
+    "path": "entities/SCI-TEAM-01.md",
+    "region": "中国·北京",
+    "title": "戴建武团队",
+    "title_en": "Dai Jianwu Team",
+    "topics": [
+      "生物材料/再生医学",
+      "科研团队"
+    ]
+  },
+  {
+    "id": "SCI-TEAM-02",
+    "kind": "entity",
+    "path": "entities/SCI-TEAM-02.md",
+    "region": "中国·北京",
+    "title": "李晓光团队",
+    "title_en": "Li Xiaoguang Team",
+    "topics": [
+      "生物材料/再生医学",
+      "科研团队"
+    ]
+  },
+  {
+    "id": "SCI-TEAM-03",
+    "kind": "entity",
+    "path": "entities/SCI-TEAM-03.md",
+    "region": "中国·广州",
+    "title": "戎利民团队",
+    "title_en": "Rong Limin Team",
+    "topics": [
+      "干细胞与细胞移植",
+      "外骨骼与机器人"
+    ]
+  },
+  {
+    "id": "SCI-TEAM-04",
+    "kind": "entity",
+    "path": "entities/SCI-TEAM-04.md",
+    "region": "中国·天津/济南",
+    "title": "冯世庆团队",
+    "title_en": "Feng Shiqing Team",
+    "topics": [
+      "科研团队"
+    ]
+  },
+  {
+    "id": "SCI-UNIV-01",
+    "kind": "entity",
+    "path": "entities/SCI-UNIV-01.md",
+    "region": "瑞士·洛桑",
+    "title": "洛桑联邦理工学院",
+    "title_en": "Ecole Polytechnique Federale de Lausanne (EPFL)",
+    "topics": [
+      "脑脊接口",
+      "硬膜外脊髓电刺激"
+    ]
+  },
+  {
+    "id": "SCI-UNIV-02",
+    "kind": "entity",
+    "path": "entities/SCI-UNIV-02.md",
+    "region": "瑞士·苏黎世",
+    "title": "苏黎世大学",
+    "title_en": "University of Zurich (UZH)",
+    "topics": [
+      "抗Nogo-A抗体",
+      "神经再生"
+    ]
+  },
+  {
+    "id": "SCI-UNIV-03",
+    "kind": "entity",
+    "path": "entities/SCI-UNIV-03.md",
+    "region": "美国·肯塔基州",
+    "title": "路易维尔大学",
+    "title_en": "University of Louisville",
+    "topics": [
+      "慢性脊髓损伤的硬膜外刺激",
+      "站立和任务训练"
+    ]
+  },
+  {
+    "id": "SCI-UNIV-04",
+    "kind": "entity",
+    "path": "entities/SCI-UNIV-04.md",
+    "region": "美国·明尼苏达州",
+    "title": "明尼苏达大学",
+    "title_en": "University of Minnesota",
+    "topics": [
+      "远程认知多感觉康复与脊髓硬膜外刺激"
+    ]
+  },
+  {
+    "id": "SCI-UNIV-05",
+    "kind": "entity",
+    "path": "entities/SCI-UNIV-05.md",
+    "region": "Canada",
+    "title": "曼尼托巴大学",
+    "title_en": "University of Manitoba",
+    "topics": [
+      "脊髓损伤后经皮电刺激",
+      "神经调控",
+      "运动反应和康复"
+    ]
+  },
+  {
+    "id": "SCI-UNIV-06",
+    "kind": "entity",
+    "path": "entities/SCI-UNIV-06.md",
+    "region": "United States",
+    "title": "匹兹堡大学",
+    "title_en": "University of Pittsburgh",
+    "topics": [
+      "侵入式双向 BCI",
+      "体感皮层刺激与上肢神经假体"
+    ]
+  },
+  {
+    "id": "SCI-UNIV-07",
+    "kind": "entity",
+    "path": "entities/SCI-UNIV-07.md",
+    "region": "美国",
+    "title": "华盛顿大学（西雅图）",
+    "title_en": "University of Washington",
+    "topics": [
+      "颈髓损伤上肢康复",
+      "脊髓刺激",
+      "学术器械研究与试验"
+    ]
+  },
+  {
+    "id": "SCI-UNIV-08",
+    "kind": "entity",
+    "path": "entities/SCI-UNIV-08.md",
+    "region": "日本",
+    "title": "庆应义塾大学",
+    "title_en": "Keio University",
+    "topics": [
+      "脊髓损伤",
+      "iPSC衍生神经干/前体细胞",
+      "早期人体安全性研究"
+    ]
+  },
+  {
+    "external_ids": [],
+    "id": "STD-041592DA23",
+    "kind": "study",
+    "path": "studies/STD-041592DA23.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "InnoPulse-SCS 慢性疼痛无线脊髓电刺激（非SCI）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "20643907"
+      }
+    ],
+    "id": "STD-20643907",
+    "kind": "study",
+    "path": "studies/STD-20643907.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "Polilaminina 大鼠脊髓损伤临床前研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "20672952"
+      }
+    ],
+    "id": "STD-20672952",
+    "kind": "study",
+    "path": "studies/STD-20672952.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "Glial scar and neuroregeneration in chronic SCI (大鼠)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "29844162"
+      }
+    ],
+    "id": "STD-29844162",
+    "kind": "study",
+    "path": "studies/STD-29844162.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "NT3-chitosan enables de novo regeneration in monkeys after SCI (恒河猴)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "31344657"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1016/j.omtn.2019.06.016"
+      }
+    ],
+    "id": "STD-31344657",
+    "kind": "study",
+    "path": "studies/STD-31344657.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "Enhancement of Motor Function Recovery after Spinal Cord Injury in Mice by Delivery of Brain-Derived Neurotrophic Factor mRNA."
+  },
+  {
+    "external_ids": [],
+    "id": "STD-315065A044",
+    "kind": "study",
+    "path": "studies/STD-315065A044.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "半侵入硬膜外脑脊接口 (BSI) SCI IIT（2例）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "32862715"
+      }
+    ],
+    "id": "STD-32862715",
+    "kind": "study",
+    "path": "studies/STD-32862715.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "NeuroRegen 支架复合自体BMMNCs急性完全性SCI三年研究 (NCT02510365)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "33667953"
+      }
+    ],
+    "id": "STD-33667953",
+    "kind": "study",
+    "path": "studies/STD-33667953.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Stemirac 探索性临床试验 STR01-03"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "35431607"
+      }
+    ],
+    "id": "STD-35431607",
+    "kind": "study",
+    "path": "studies/STD-35431607.md",
+    "phase": "Review",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "literature_review",
+    "title": "微环境失衡在脊髓损伤病理机制中的作用综述"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "35710784"
+      }
+    ],
+    "id": "STD-35710784",
+    "kind": "study",
+    "path": "studies/STD-35710784.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "Chronic SCI repair by NT3-chitosan after clearance of lesion scar (大鼠)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "37733871"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1126/science.adi6412"
+      }
+    ],
+    "id": "STD-37733871",
+    "kind": "study",
+    "path": "studies/STD-37733871.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "Recovery of walking after paralysis by regenerating characterized neurons to their natural target region."
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "39120580"
+      }
+    ],
+    "id": "STD-39120580",
+    "kind": "study",
+    "path": "studies/STD-39120580.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "An Implantable Self-Driven Diaphragm Pacing System Based on MV-TENG (大鼠)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "39366832"
+      }
+    ],
+    "id": "STD-39366832",
+    "kind": "study",
+    "path": "studies/STD-39366832.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "COFUN 子集研究 (Sci Bull 2024)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "39798215"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1016/j.rehab.2024.101911"
+      }
+    ],
+    "id": "STD-39798215",
+    "kind": "study",
+    "path": "studies/STD-39798215.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "literature_review",
+    "title": "Combining therapeutic strategies with rehabilitation improves motor recovery in animal models of spinal cord injury: A systematic review and meta-analysis."
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "40488687"
+      }
+    ],
+    "id": "STD-40488687",
+    "kind": "study",
+    "path": "studies/STD-40488687.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "帕金森病自适应DBS (aDBS)论文"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "40929022"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1177/08977151251371710"
+      }
+    ],
+    "id": "STD-40929022",
+    "kind": "study",
+    "path": "studies/STD-40929022.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "literature_review",
+    "title": "Combining Therapeutic Strategies to Treat the Injured Spinal Cord: A Translational Perspective."
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "40962906"
+      }
+    ],
+    "id": "STD-40962906",
+    "kind": "study",
+    "path": "studies/STD-40962906.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "植入式血流动力学稳定系统四项试验汇总论文"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-40DCE62695",
+    "kind": "study",
+    "path": "studies/STD-40DCE62695.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "in_vitro_study",
+    "title": "共价偶联体外类脊髓组织工程大鼠研究 (Sci Adv 2023)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41162703"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1038/s41586-025-09647-y"
+      }
+    ],
+    "id": "STD-41162703",
+    "kind": "study",
+    "path": "studies/STD-41162703.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "Thiorphan reprograms neurons to promote functional recovery after spinal cord injury."
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41169607"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1016/j.mattod.2025.10.005"
+      }
+    ],
+    "id": "STD-41169607",
+    "kind": "study",
+    "path": "studies/STD-41169607.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "Aminophosphonate-Derived Lipid Nanoparticles Enable Circular RNA Delivery for Functional Recovery after Spinal Cord Injury."
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41471545"
+      }
+    ],
+    "id": "STD-41471545",
+    "kind": "study",
+    "path": "studies/STD-41471545.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "高密度μECoG小鼠咖啡因皮层动力学研究（非SCI动物）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41749221"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1186/s12951-026-04222-7"
+      }
+    ],
+    "id": "STD-41749221",
+    "kind": "study",
+    "path": "studies/STD-41749221.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "animal_study",
+    "title": "Engineering integrin αvβ8-targeted extracellular vesicles to deliver BDNF mRNA for motor recovery in spinal cord injury."
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "42209714"
+      }
+    ],
+    "id": "STD-42209714",
+    "kind": "study",
+    "path": "studies/STD-42209714.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "COFUN 子集研究 (Commun Med 2026)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "42477724"
+      }
+    ],
+    "id": "STD-42477724",
+    "kind": "study",
+    "path": "studies/STD-42477724.md",
+    "phase": "Review",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "literature_review",
+    "title": "Clinical trial landscape of cell therapy for SCI (116项综述)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "42740831"
+      }
+    ],
+    "id": "STD-42740831",
+    "kind": "study",
+    "path": "studies/STD-42740831.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "hUC-MSCs transplantation promotes neurological recovery in female mice"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-6D738EFF25",
+    "kind": "study",
+    "path": "studies/STD-6D738EFF25.md",
+    "phase": "Review",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "literature_review",
+    "title": "Engineering 2026 脊髓损伤前沿综述 (Engineering SCI Landscape Review)"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-A6BF73E537",
+    "kind": "study",
+    "path": "studies/STD-A6BF73E537.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "“全能一号”fUSI非侵入脑机接口研发与种子轮"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-AC78F639E6",
+    "kind": "study",
+    "path": "studies/STD-AC78F639E6.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "电针协同有序胶原支架+hsc-NPCs 治疗全横断大鼠"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41859681"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1016/j.eclinm.2026.103802"
+      }
+    ],
+    "id": "STD-ACTRN12620001241921",
+    "kind": "study",
+    "path": "studies/STD-ACTRN12620001241921.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Transcutaneous spinal cord stimulation plus locomotor training versus sham-stimulation plus locomotor training in chronic spinal cord injury (eWALK): a multicentre, triple-blind, randomised, sham-controlled trial."
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "CTR",
+        "value": "CTR20233388"
+      }
+    ],
+    "id": "STD-AMCELL-CTR20233388",
+    "kind": "study",
+    "path": "studies/STD-AMCELL-CTR20233388.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "昂赛注射用人脐带 MSC I/II 期试验"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-AMCELL-JBS-2026",
+    "kind": "study",
+    "path": "studies/STD-AMCELL-JBS-2026.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "hUC-MSC 治疗晚期慢性 SCI 研究方案论文"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-ANGELL-SCI-2026",
+    "kind": "study",
+    "path": "studies/STD-ANGELL-SCI-2026.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "人源性神经干细胞治疗SCI临床研究（同济牵头）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07147296"
+      }
+    ],
+    "id": "STD-ARC-IM-HEMO-4TRIALS",
+    "kind": "study",
+    "path": "studies/STD-ARC-IM-HEMO-4TRIALS.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Empower BP (ARC-IM血压管理三盲RCT)"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-B0D5C65B75",
+    "kind": "study",
+    "path": "studies/STD-B0D5C65B75.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "剪纸结构柔性微电极猕猴研究"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-BBE9585F61",
+    "kind": "study",
+    "path": "studies/STD-BBE9585F61.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "硬膜外脑机接口卒中偏瘫 IIT（2例，非SCI）"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-C8AE544E2C",
+    "kind": "study",
+    "path": "studies/STD-C8AE544E2C.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "XS228 临床前小鼠有效性与机制研究 (Cell Death Dis 2025)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2000031922"
+      }
+    ],
+    "id": "STD-CHICTR2000031922",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2000031922.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "神经妥乐平修复脊髓损伤的临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2100043838"
+      }
+    ],
+    "id": "STD-CHICTR2100043838",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2100043838.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "NeuroRegen 支架随机平行对照探索研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2200061504"
+      }
+    ],
+    "id": "STD-CHICTR2200061504",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2200061504.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "observational_clinical",
+    "title": "中国急性脊髓损伤标志物队列的建立及应用研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2300074503"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41480666"
+      }
+    ],
+    "id": "STD-CHICTR2300074503",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2300074503.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "脑控外骨骼训练治疗脊髓损伤下肢功能RCT (Annals of Neurology 2026)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2400088393"
+      }
+    ],
+    "id": "STD-CHICTR2400088393",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2400088393.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "脊髓重建系统治疗SCI II期临床试验（与华山去重）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2500095359"
+      }
+    ],
+    "id": "STD-CHICTR2500095359",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2500095359.md",
+    "phase": "Proof-of-Concept IIT",
+    "related_study_ids": [
+      "STD-SHENFU-BSI-GCP-2026"
+    ],
+    "related_study_links": [
+      {
+        "relation": "distinct_from_gcp",
+        "study_id": "STD-SHENFU-BSI-GCP-2026"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "神复健行“三合一”微创脑脊接口概念验证临床研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2600116887"
+      }
+    ],
+    "id": "STD-CHICTR2600116887",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2600116887.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "天坛医院痉挛性肌张力障碍SCS试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2600129416"
+      }
+    ],
+    "id": "STD-CHICTR2600129416",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2600129416.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "新疆医大/武汉协和/南京医大外部 SCS ChiCTR 研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2600136733"
+      }
+    ],
+    "id": "STD-CHICTR2600136733",
+    "kind": "study",
+    "path": "studies/STD-CHICTR2600136733.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "北脑脊接口探索性研究(天坛)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "42552354"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "ReBEC",
+        "value": "RBR-9dfvgp"
+      }
+    ],
+    "id": "STD-CRISTALIA-PILOT-2026",
+    "kind": "study",
+    "path": "studies/STD-CRISTALIA-PILOT-2026.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Polilaminina 首次人体试点研究 (Spinal Cord 2026)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "CTR",
+        "value": "CTR20262408"
+      }
+    ],
+    "id": "STD-CTR20262408",
+    "kind": "study",
+    "path": "studies/STD-CTR20262408.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "UC-MSC 儿童 aGvHD 等非 SCI 管线及 3 项备案"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-DUBU-RCT-2024",
+    "kind": "study",
+    "path": "studies/STD-DUBU-RCT-2024.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "NeuroRegen 胶原支架多中心 RCT"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "34406569"
+      }
+    ],
+    "id": "STD-DUBU-SCLS-2022",
+    "kind": "study",
+    "path": "studies/STD-DUBU-SCLS-2022.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "observational_clinical",
+    "title": "NeuroRegen 支架复合干细胞 66 例长期临床观察"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-EB2273CE57",
+    "kind": "study",
+    "path": "studies/STD-EB2273CE57.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "observational_clinical",
+    "title": "研究标题在此发布层受限"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "jRCT",
+        "value": "jRCTa031190228"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "UMIN",
+        "value": "UMIN000035074"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1038/s41591-026-04549-6"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "42481854"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC13577915"
+      }
+    ],
+    "id": "STD-JRCTA031190228",
+    "kind": "study",
+    "path": "studies/STD-JRCTA031190228.md",
+    "phase": "Phase 1（正式论文）；jRCT登记 Phase 1–2",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "An iPSC-derived neural progenitor cell therapy for subacute spinal cord injury"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-MATRICELF-TUMOR-2026",
+    "kind": "study",
+    "path": "studies/STD-MATRICELF-TUMOR-2026.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "NewRal 裸鼠C4模型致瘤性与生物分布研究"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-MR-N-31-2026-000028",
+    "kind": "study",
+    "path": "studies/STD-MR-N-31-2026-000028.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "人源性神经干细胞治疗缺血性卒中研究（非 SCI）"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-MR-N-42-2026-000011",
+    "kind": "study",
+    "path": "studies/STD-MR-N-42-2026-000011.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "HCXY-001 国家卫健委818号令生物医学新技术备案"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT01597518"
+      }
+    ],
+    "id": "STD-NCT01597518",
+    "kind": "study",
+    "path": "studies/STD-NCT01597518.md",
+    "phase": "PHASE2 / PHASE3",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Riluzole in Spinal Cord Injury Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT01739023"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1089/neu.2016.4895"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "28225648"
+      }
+    ],
+    "id": "STD-NCT01739023",
+    "kind": "study",
+    "path": "studies/STD-NCT01739023.md",
+    "phase": "PHASE1",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Safety of Autologous Human Schwann Cells (ahSC) in Subjects With Subacute SCI"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT01894802"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1126/science.abd0380"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "34016775"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC8715714"
+      }
+    ],
+    "id": "STD-NCT01894802",
+    "kind": "study",
+    "path": "studies/STD-NCT01894802.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Cortical Recording and Stimulating Array Brain-Machine Interface"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02298660"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1089/neu.2020.7115"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "32631152"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC7470218"
+      }
+    ],
+    "id": "STD-NCT02298660",
+    "kind": "study",
+    "path": "studies/STD-NCT02298660.md",
+    "phase": "PHASE4",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Botox for Neurogenic Detrusor Overactivity and the Prevention of Autonomic Dysreflexia Following SCI"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02302157"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "35901693"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.3171/2022.5.SPINE22167"
+      }
+    ],
+    "id": "STD-NCT02302157",
+    "kind": "study",
+    "path": "studies/STD-NCT02302157.md",
+    "phase": "PHASE1 / PHASE2",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Dose Escalation Study of AST-OPC1 in Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02339233"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "30247091"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1056/NEJMoa1803588"
+      }
+    ],
+    "id": "STD-NCT02339233",
+    "kind": "study",
+    "path": "studies/STD-NCT02339233.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Epi Stim to Facilitate Standing and Stepping"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02352077"
+      }
+    ],
+    "id": "STD-NCT02352077",
+    "kind": "study",
+    "path": "studies/STD-NCT02352077.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "NeuroRegen 支架联合干细胞慢性SCI I期研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02481440"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "33218835"
+      }
+    ],
+    "id": "STD-NCT02481440",
+    "kind": "study",
+    "path": "studies/STD-NCT02481440.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "hUC-MSC 单中心前瞻性单臂I/II期研究 (Cytotherapy 2021)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "29871514"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02510365"
+      }
+    ],
+    "id": "STD-NCT02510365",
+    "kind": "study",
+    "path": "studies/STD-NCT02510365.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "observational_clinical",
+    "title": "NeuroRegen 支架复合hUC-MSC急性SCI病例研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02533713"
+      }
+    ],
+    "id": "STD-NCT02533713",
+    "kind": "study",
+    "path": "studies/STD-NCT02533713.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Effects of Exoskeleton-Assisted Gait Training on Bone Health and Quality of Life"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02592668"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "30250140"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1038/s41591-018-0175-7"
+      }
+    ],
+    "id": "STD-NCT02592668",
+    "kind": "study",
+    "path": "studies/STD-NCT02592668.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Spinal Cord Injury Epidural Stimulation"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02688049"
+      }
+    ],
+    "id": "STD-NCT02688049",
+    "kind": "study",
+    "path": "studies/STD-NCT02688049.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "NeuroRegen 支架联合MSC/NSC慢性AIS A I/II期研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT02936453"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "35132264"
+      }
+    ],
+    "id": "STD-NCT02936453",
+    "kind": "study",
+    "path": "studies/STD-NCT02936453.md",
+    "phase": "NR",
+    "related_study_ids": [
+      "STD-NCT04632290"
+    ],
+    "related_study_links": [
+      {
+        "relation": "technical_successor_distinct_trial",
+        "study_id": "STD-NCT04632290"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "STIMO: Epidural Electrical Simulation With Robot-assisted Rehabilitation in Patients With Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT03026816"
+      }
+    ],
+    "id": "STD-NCT03026816",
+    "kind": "study",
+    "path": "studies/STD-NCT03026816.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Epidural Stimulation After Neurologic Damage"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT03053791"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "40927915"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC12946608"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1002/ana.78026"
+      }
+    ],
+    "id": "STD-NCT03053791",
+    "kind": "study",
+    "path": "studies/STD-NCT03053791.md",
+    "phase": "NA（临床试验注册字段）",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "DBS-SCI：中脑楔形核深部脑刺激辅助不完全性脊髓损伤步态训练"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT03184792"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1109/TNSRE.2021.3049133"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "33400652"
+      }
+    ],
+    "id": "STD-NCT03184792",
+    "kind": "study",
+    "path": "studies/STD-NCT03184792.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Transcutaneous Electrical Spinal Stimulation to Restore Upper Extremity Functions in Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT03308565"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "38561341"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1038/s41467-024-46259-y"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC10984970"
+      }
+    ],
+    "id": "STD-NCT03308565",
+    "kind": "study",
+    "path": "studies/STD-NCT03308565.md",
+    "phase": "PHASE1",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Adipose Stem Cells for Traumatic Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT03439319"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.3389/fresc.2022.995244"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "36188946"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC9500231"
+      }
+    ],
+    "id": "STD-NCT03439319",
+    "kind": "study",
+    "path": "studies/STD-NCT03439319.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Restoration of Reaching and Grasping Function in Individuals With Spinal Cord Injury Using MyndMove® Neuromodulation Therapy"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT03521336"
+      }
+    ],
+    "id": "STD-NCT03521336",
+    "kind": "study",
+    "path": "studies/STD-NCT03521336.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "亚急性期hUC-MSC多中心RCT"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT03935321"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "EUDRACT",
+        "value": "2016-001227-31"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "39706632"
+      }
+    ],
+    "id": "STD-NCT03935321",
+    "kind": "study",
+    "path": "studies/STD-NCT03935321.md",
+    "phase": "Phase 2b",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "NISCI: Nogo-A Inhibition in Acute Cervical Spinal Cord Injury (Phase 2b RCT)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT03935724"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "EUDRACT",
+        "value": "2018-000805-22"
+      }
+    ],
+    "id": "STD-NCT03935724",
+    "kind": "study",
+    "path": "studies/STD-NCT03935724.md",
+    "phase": "PHASE2 / PHASE3",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Stem Cells in Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04205019"
+      }
+    ],
+    "id": "STD-NCT04205019",
+    "kind": "study",
+    "path": "studies/STD-NCT04205019.md",
+    "phase": "PHASE1",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Safety Stem Cells in Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04288245"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "40399668"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1038/s41586-025-09028-5"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC12286844"
+      }
+    ],
+    "id": "STD-NCT04288245",
+    "kind": "study",
+    "path": "studies/STD-NCT04288245.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Targeted Plasticity Therapy for Upper Limb Rehabilitation in Spinal Cord Injuries"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04302259"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1038/s41551-026-01627-5"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41813803"
+      }
+    ],
+    "id": "STD-NCT04302259",
+    "kind": "study",
+    "path": "studies/STD-NCT04302259.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Intelligent Spine Interface, Clinical (ISI-C)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04520373"
+      }
+    ],
+    "id": "STD-NCT04520373",
+    "kind": "study",
+    "path": "studies/STD-NCT04520373.md",
+    "phase": "PHASE2",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Autologous Adipose Derived Mesenchymal Stem Cells for Spinal Cord Injury Patients"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04604951"
+      }
+    ],
+    "id": "STD-NCT04604951",
+    "kind": "study",
+    "path": "studies/STD-NCT04604951.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Below the Belt: Non-invasive Neuromodulation to Treat Bladder, Bowel, and Sexual Dysfunction Following Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04632290"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "37225984"
+      }
+    ],
+    "id": "STD-NCT04632290",
+    "kind": "study",
+    "path": "studies/STD-NCT04632290.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [
+      "STD-NCT02936453"
+    ],
+    "related_study_links": [
+      {
+        "relation": "technical_predecessor_distinct_trial",
+        "study_id": "STD-NCT02936453"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "STIMO-BSI 脑脊接口(ARC-BCI)研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04697472"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "38769431"
+      }
+    ],
+    "id": "STD-NCT04697472",
+    "kind": "study",
+    "path": "studies/STD-NCT04697472.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Up-LIFT ARC-EX 关键试验与论文"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04855812"
+      }
+    ],
+    "id": "STD-NCT04855812",
+    "kind": "study",
+    "path": "studies/STD-NCT04855812.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "The Efficacy of Upper Extremity Wearable Robotic Orthosis on Improving Upper Extremity Motor Function and Activities of Daily Living in Persons With Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04879862"
+      }
+    ],
+    "id": "STD-NCT04879862",
+    "kind": "study",
+    "path": "studies/STD-NCT04879862.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Locomotor and Bladder Function in Individuals With Acute Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04969042"
+      }
+    ],
+    "id": "STD-NCT04969042",
+    "kind": "study",
+    "path": "studies/STD-NCT04969042.md",
+    "phase": "Phase 1",
+    "related_study_ids": [
+      "STD-NCT07964788"
+    ],
+    "related_study_links": [
+      {
+        "relation": "distinct_from_crest",
+        "study_id": "STD-NCT07964788"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "COFUN 闭环硬膜外脊髓电刺激可行性与安全性研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT04994886"
+      }
+    ],
+    "id": "STD-NCT04994886",
+    "kind": "study",
+    "path": "studies/STD-NCT04994886.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "STIMO-HEMO 血压调控临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05044923"
+      }
+    ],
+    "id": "STD-NCT05044923",
+    "kind": "study",
+    "path": "studies/STD-NCT05044923.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "HEMO 血压调控临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05054803"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "EUDRACT",
+        "value": "2021-000346-18"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "42072303"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.3390/biomedicines14040762"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC13113423"
+      }
+    ],
+    "id": "STD-NCT05054803",
+    "kind": "study",
+    "path": "studies/STD-NCT05054803.md",
+    "phase": "PHASE1 / PHASE2",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Cell Therapy for Chronic Traumatic Cervical Incomplete Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05111093"
+      }
+    ],
+    "id": "STD-NCT05111093",
+    "kind": "study",
+    "path": "studies/STD-NCT05111093.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "HemON 血压调控临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05218447"
+      }
+    ],
+    "id": "STD-NCT05218447",
+    "kind": "study",
+    "path": "studies/STD-NCT05218447.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Dosing of Overground Robotic Gait Training With Functional Outcomes and Neuroplasticity After Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05267951"
+      }
+    ],
+    "id": "STD-NCT05267951",
+    "kind": "study",
+    "path": "studies/STD-NCT05267951.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Closed-loop Spinal Stimulation for Restoration of Upper Extremity Function After Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05284201"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41019097"
+      }
+    ],
+    "id": "STD-NCT05284201",
+    "kind": "study",
+    "path": "studies/STD-NCT05284201.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "LIFT Home ARC-EX 居家安全性研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05398913"
+      }
+    ],
+    "id": "STD-NCT05398913",
+    "kind": "study",
+    "path": "studies/STD-NCT05398913.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "RIMOFATSCI-1 Ⅰ/Ⅱ期交叉试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05622994"
+      }
+    ],
+    "id": "STD-NCT05622994",
+    "kind": "study",
+    "path": "studies/STD-NCT05622994.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "RIMOFATSCI-2 Ⅱb期安慰剂对照试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05643313"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.3389/fnins.2024.1437358"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "39391753"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC11464447"
+      }
+    ],
+    "id": "STD-NCT05643313",
+    "kind": "study",
+    "path": "studies/STD-NCT05643313.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Clinical Investigation on Feasibility and Usability of the ABLE Exoskeleton Device for Individuals With Spinal Cord Injury to Perform Skills for Home and Community Environments"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05731986"
+      }
+    ],
+    "id": "STD-NCT05731986",
+    "kind": "study",
+    "path": "studies/STD-NCT05731986.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Spinal Cord Transcutaneous Stimulation Effect on Blood Pressure in Acute Spinal Cord Injury (SCI)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05870189"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "42326828"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.64898/2026.06.02.26354574"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC13278194"
+      }
+    ],
+    "id": "STD-NCT05870189",
+    "kind": "study",
+    "path": "studies/STD-NCT05870189.md",
+    "phase": "PHASE2",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Remotely Delivered Cognitive Multisensory Rehabilitation for Sensory and Motor Recovery After Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05920174"
+      }
+    ],
+    "id": "STD-NCT05920174",
+    "kind": "study",
+    "path": "studies/STD-NCT05920174.md",
+    "phase": "Exploratory",
+    "related_study_ids": [
+      "STD-NCT06990412"
+    ],
+    "related_study_links": [
+      {
+        "relation": "distinct_from_confirmatory",
+        "study_id": "STD-NCT06990412"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "NEO植入式硬膜外脑机接口早期探索性临床研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05941819"
+      }
+    ],
+    "id": "STD-NCT05941819",
+    "kind": "study",
+    "path": "studies/STD-NCT05941819.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "HemON-NL 血压调控临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05965700"
+      }
+    ],
+    "id": "STD-NCT05965700",
+    "kind": "study",
+    "path": "studies/STD-NCT05965700.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "CONNECT SCI 1b/2a 期临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT05982171"
+      }
+    ],
+    "id": "STD-NCT05982171",
+    "kind": "study",
+    "path": "studies/STD-NCT05982171.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Transcutaneous Spinal Cord Stimulation to Promote Walking Recovery After Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06243952"
+      }
+    ],
+    "id": "STD-NCT06243952",
+    "kind": "study",
+    "path": "studies/STD-NCT06243952.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Think2Go ARC-BCI 试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06272279"
+      }
+    ],
+    "id": "STD-NCT06272279",
+    "kind": "study",
+    "path": "studies/STD-NCT06272279.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Neuromodulation With Spinal Stimulation Methods"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06410001"
+      }
+    ],
+    "id": "STD-NCT06410001",
+    "kind": "study",
+    "path": "studies/STD-NCT06410001.md",
+    "phase": "PHASE1 / PHASE2",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "CE-STAND: Cervical Epidural STimulation After Neurologic Damage"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06429735"
+      }
+    ],
+    "id": "STD-NCT06429735",
+    "kind": "study",
+    "path": "studies/STD-NCT06429735.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "PRIME Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06494020"
+      }
+    ],
+    "id": "STD-NCT06494020",
+    "kind": "study",
+    "path": "studies/STD-NCT06494020.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Task Practice and Spinal Cord Stimulation"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06540859"
+      }
+    ],
+    "id": "STD-NCT06540859",
+    "kind": "study",
+    "path": "studies/STD-NCT06540859.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Spinal Cord Stimulation for Autonomic Recovery in Inpatient Rehabilitation After Acute SCI"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06596629"
+      },
+      {
+        "match_status": "unverified",
+        "scheme": "PMID",
+        "value": "43149705"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1038/s41393-026-01305-y"
+      }
+    ],
+    "id": "STD-NCT06596629",
+    "kind": "study",
+    "path": "studies/STD-NCT06596629.md",
+    "phase": "NR",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "observational_clinical",
+    "title": "Nerve Transfers for Restoration of Hand Function in Cervical Spinal Cord Injury: Effects and Influencing Factors"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06700304"
+      }
+    ],
+    "id": "STD-NCT06700304",
+    "kind": "study",
+    "path": "studies/STD-NCT06700304.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "CAN-PRIME Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06710626"
+      }
+    ],
+    "id": "STD-NCT06710626",
+    "kind": "study",
+    "path": "studies/STD-NCT06710626.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "CONVOY Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06817577"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "ORPHANET",
+        "value": "699368"
+      }
+    ],
+    "id": "STD-NCT06817577",
+    "kind": "study",
+    "path": "studies/STD-NCT06817577.md",
+    "phase": "Phase 1",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "SPROUT: NG004 in Spinal Cord Injury Patients (FIH Phase 1)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06829212"
+      }
+    ],
+    "id": "STD-NCT06829212",
+    "kind": "study",
+    "path": "studies/STD-NCT06829212.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "植入式无线记录系统 WRS 早期可行性研究 (NCT06829212)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06841770"
+      }
+    ],
+    "id": "STD-NCT06841770",
+    "kind": "study",
+    "path": "studies/STD-NCT06841770.md",
+    "phase": "PHASE1",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "A Study to Evaluate the Safety of a Delivery Device for Administering LCTOPC1 in Participants With Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06847295"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "DOI",
+        "value": "10.1177/11795735251379220"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "40994969"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "PMCID",
+        "value": "PMC12454953"
+      }
+    ],
+    "id": "STD-NCT06847295",
+    "kind": "study",
+    "path": "studies/STD-NCT06847295.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "研究标题在此发布层受限"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06881134"
+      }
+    ],
+    "id": "STD-NCT06881134",
+    "kind": "study",
+    "path": "studies/STD-NCT06881134.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "observational_clinical",
+    "title": "SCS-EXS 时序脊髓电刺激联合外骨骼试验 (10例队列试验)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06922890"
+      }
+    ],
+    "id": "STD-NCT06922890",
+    "kind": "study",
+    "path": "studies/STD-NCT06922890.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "STUP-001 慢性SCI I/IIa期IIT研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06939660"
+      }
+    ],
+    "id": "STD-NCT06939660",
+    "kind": "study",
+    "path": "studies/STD-NCT06939660.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "BCI-SCS-EXS 联合干预临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06944834"
+      }
+    ],
+    "id": "STD-NCT06944834",
+    "kind": "study",
+    "path": "studies/STD-NCT06944834.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "STAIR 无线植入式脑机接口运动康复研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06974968"
+      }
+    ],
+    "id": "STD-NCT06974968",
+    "kind": "study",
+    "path": "studies/STD-NCT06974968.md",
+    "phase": "Phase II",
+    "related_study_ids": [
+      "STD-NCT06976229"
+    ],
+    "related_study_links": [
+      {
+        "relation": "distinct_from_prior_phase",
+        "study_id": "STD-NCT06976229"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "XS228细胞注射液治疗亚急性期脊髓损伤II期随机双盲安慰剂对照试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06976229"
+      }
+    ],
+    "id": "STD-NCT06976229",
+    "kind": "study",
+    "path": "studies/STD-NCT06976229.md",
+    "phase": "Phase I",
+    "related_study_ids": [
+      "STD-NCT06974968"
+    ],
+    "related_study_links": [
+      {
+        "relation": "distinct_from_next_phase",
+        "study_id": "STD-NCT06974968"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "XS228细胞注射液治疗亚急性期脊髓损伤I期临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06981338"
+      }
+    ],
+    "id": "STD-NCT06981338",
+    "kind": "study",
+    "path": "studies/STD-NCT06981338.md",
+    "phase": "I/II",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Guttmann NeuroRecovery - Viability, Safety, and Efficacy of Intrathecal Wharton's Jelly Mesenchymal Stem Cells and Transcutaneous Spinal Cord Stimulation in Chronic Spinal Cord Injury Rehabilitation: A Pilot Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06990412"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2500102814"
+      }
+    ],
+    "id": "STD-NCT06990412",
+    "kind": "study",
+    "path": "studies/STD-NCT06990412.md",
+    "phase": "Confirmatory GCP",
+    "related_study_ids": [
+      "STD-NCT05920174"
+    ],
+    "related_study_links": [
+      {
+        "relation": "distinct_from_exploratory",
+        "study_id": "STD-NCT05920174"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "NEO无线微创植入式脑机接口手部运动功能代偿多中心确证性临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT06992596"
+      }
+    ],
+    "id": "STD-NCT06992596",
+    "kind": "study",
+    "path": "studies/STD-NCT06992596.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "UAE-PRIME Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07127172"
+      }
+    ],
+    "id": "STD-NCT07127172",
+    "kind": "study",
+    "path": "studies/STD-NCT07127172.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "GB-PRIME Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "unverified",
+        "scheme": "NCT",
+        "value": "NCT07147296"
+      }
+    ],
+    "id": "STD-NCT07147296",
+    "kind": "study",
+    "path": "studies/STD-NCT07147296.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "迈阿密大学/ONWARD EMPOWER BP 血压试验（外部隔离）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07224256"
+      }
+    ],
+    "id": "STD-NCT07224256",
+    "kind": "study",
+    "path": "studies/STD-NCT07224256.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "VOICE Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07234903"
+      }
+    ],
+    "id": "STD-NCT07234903",
+    "kind": "study",
+    "path": "studies/STD-NCT07234903.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "EIGER ARC-IM 下肢康复试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07289191"
+      }
+    ],
+    "id": "STD-NCT07289191",
+    "kind": "study",
+    "path": "studies/STD-NCT07289191.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Development of a Novel Strategy to Analyze the Effect on Gait Using Transcutaneous Spinal Current Stimulation in Incomplete Spinal Cord Injured Patients"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07438353"
+      }
+    ],
+    "id": "STD-NCT07438353",
+    "kind": "study",
+    "path": "studies/STD-NCT07438353.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Home-Based Digital Rehabilitation Program Optimized With Transcutaneous Spinal Cord Stimulation for Upper Limb Functional Enhancement in Tetraplegia (HOPE): A Safety, Efficacy, and Feasibility Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07452133"
+      }
+    ],
+    "id": "STD-NCT07452133",
+    "kind": "study",
+    "path": "studies/STD-NCT07452133.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "AI-Powered Closed-Loop Multielectrode Transcutaneous Spinal Cord Stimulation: Real-Time Adjustments for Enhanced Motor Recovery in Spinal Cord Injury (AIM RECOVER)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "ChiCTR",
+        "value": "ChiCTR2600125165"
+      }
+    ],
+    "id": "STD-NCT07603752",
+    "kind": "study",
+    "path": "studies/STD-NCT07603752.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "阶梯医疗 WRS01 无线脑机接口 III 期试验（外部隔离）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07692191"
+      }
+    ],
+    "id": "STD-NCT07692191",
+    "kind": "study",
+    "path": "studies/STD-NCT07692191.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Transcutaneous Spinal Electrical Stimulation to Improve Exercise Function After Spinal Cord Injury."
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07720882"
+      }
+    ],
+    "id": "STD-NCT07720882",
+    "kind": "study",
+    "path": "studies/STD-NCT07720882.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "“三全”脑机接口SCI确证性GCP试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07744659"
+      }
+    ],
+    "id": "STD-NCT07744659",
+    "kind": "study",
+    "path": "studies/STD-NCT07744659.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "SCS-PSS 卒中后痉挛多中心双盲 RCT（非 SCI）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07784088"
+      }
+    ],
+    "id": "STD-NCT07784088",
+    "kind": "study",
+    "path": "studies/STD-NCT07784088.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "LEAP Trial (ZR202601)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07799532"
+      }
+    ],
+    "id": "STD-NCT07799532",
+    "kind": "study",
+    "path": "studies/STD-NCT07799532.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "RESTORE III 期注册性临床试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07840196"
+      },
+      {
+        "match_status": "confirmed",
+        "scheme": "EUDRACT",
+        "value": "2026-526089-26"
+      }
+    ],
+    "id": "STD-NCT07840196",
+    "kind": "study",
+    "path": "studies/STD-NCT07840196.md",
+    "phase": "Phase 1",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "SPROUT-2: NG004 in Incomplete Spinal Cord Injury Patients (NG004-SCI-002)"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07843108"
+      }
+    ],
+    "id": "STD-NCT07843108",
+    "kind": "study",
+    "path": "studies/STD-NCT07843108.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "RIMOHANDOPEN 颈段上肢开放试验"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07895888"
+      }
+    ],
+    "id": "STD-NCT07895888",
+    "kind": "study",
+    "path": "studies/STD-NCT07895888.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "AI-Guided Multi-Electrode Transcutaneous Spinal Cord Stimulation for Gait Rehabilitation in People With Spinal Cord Injury or Stroke"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07907952"
+      }
+    ],
+    "id": "STD-NCT07907952",
+    "kind": "study",
+    "path": "studies/STD-NCT07907952.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "经皮脊髓电刺激联合康复治疗 SCI 截瘫"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07929792"
+      }
+    ],
+    "id": "STD-NCT07929792",
+    "kind": "study",
+    "path": "studies/STD-NCT07929792.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "PRIME2 Study"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07941479"
+      }
+    ],
+    "id": "STD-NCT07941479",
+    "kind": "study",
+    "path": "studies/STD-NCT07941479.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "RIMOSTROKE-2 亚急性卒中 II 期试验（非 SCI）"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07964788"
+      }
+    ],
+    "id": "STD-NCT07964788",
+    "kind": "study",
+    "path": "studies/STD-NCT07964788.md",
+    "phase": "Multicenter Exploratory",
+    "related_study_ids": [
+      "STD-NCT04969042"
+    ],
+    "related_study_links": [
+      {
+        "relation": "distinct_from_cofun",
+        "study_id": "STD-NCT04969042"
+      }
+    ],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "CREST 硬膜外电刺激多中心临床研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07979491"
+      }
+    ],
+    "id": "STD-NCT07979491",
+    "kind": "study",
+    "path": "studies/STD-NCT07979491.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "Feasibility of an Intervention Targeting Injustice Appraisals After Spinal Cord Injury"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07980167"
+      }
+    ],
+    "id": "STD-NCT07980167",
+    "kind": "study",
+    "path": "studies/STD-NCT07980167.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "TEMPO-SCI 脑-机-脊髓接口研究"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "NCT",
+        "value": "NCT07990125"
+      }
+    ],
+    "id": "STD-NCT07990125",
+    "kind": "study",
+    "path": "studies/STD-NCT07990125.md",
+    "phase": "NA",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "clinical_trial",
+    "title": "A Study Of Oral Baclofen In Humans With Spinal Cord Injury"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-NIPRO-STEMIRAC-PMS",
+    "kind": "study",
+    "path": "studies/STD-NIPRO-STEMIRAC-PMS.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "observational_clinical",
+    "title": "Stemirac 上市后使用成绩比较调查 (206登记 / 198安全 / 73 vs 66疗效)"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-PENDING-ZHIMING",
+    "kind": "study",
+    "path": "studies/STD-PENDING-ZHIMING.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "observational_clinical",
+    "title": "研究标题在此发布层受限"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-PMID39675019",
+    "kind": "study",
+    "path": "studies/STD-PMID39675019.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "observational_clinical",
+    "title": "研究标题在此发布层受限"
+  },
+  {
+    "external_ids": [
+      {
+        "match_status": "confirmed",
+        "scheme": "PMID",
+        "value": "41673139"
+      }
+    ],
+    "id": "STD-PMID41673139",
+    "kind": "study",
+    "path": "studies/STD-PMID41673139.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "confirmed",
+    "study_type": "in_vitro_study",
+    "title": "人源脊髓类器官(hSCO)体外损伤修复研究"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-ENT-17-AMFX-100-FUSION",
+    "kind": "study",
+    "path": "studies/STD-SCI-ENT-17-AMFX-100-FUSION.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "AMFX-100 脊柱融合骨移植替代物（非SCI）"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-ENT-19-MATRICELF-GLP-2026",
+    "kind": "study",
+    "path": "studies/STD-SCI-ENT-19-MATRICELF-GLP-2026.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "NewRal 248只动物GLP安全性研究"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-ENT-19-MATRICELF-RAT-2026",
+    "kind": "study",
+    "path": "studies/STD-SCI-ENT-19-MATRICELF-RAT-2026.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "大鼠挫伤模型12周BBB评分（9.0 vs 5.4）"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-ENT-20-SHEN-2009-LANG-2015",
+    "kind": "study",
+    "path": "studies/STD-SCI-ENT-20-SHEN-2009-LANG-2015.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "CSPG–PTPσ 靶点机制基础研究"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-ENT-22-STUP002-PD-2026",
+    "kind": "study",
+    "path": "studies/STD-SCI-ENT-22-STUP002-PD-2026.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "STUP-002 帕金森病基因治疗（非SCI）"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-HOS-01-WAP-2018",
+    "kind": "study",
+    "path": "studies/STD-SCI-HOS-01-WAP-2018.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "WAP 重拾行走计划 (Walk Again Project)"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-HOS-06-FDU-HS-CEMSN-2026",
+    "kind": "study",
+    "path": "studies/STD-SCI-HOS-06-FDU-HS-CEMSN-2026.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "经鼻递送 CeMSN@VK 纳米酶修复脊髓损伤基础研究"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-HOS-07-2025-017-01",
+    "kind": "study",
+    "path": "studies/STD-SCI-HOS-07-2025-017-01.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "神经外科宋健团队 SCS 混合病种临床研究"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-HOS-07-ZBZZ-MSC-IIT-2026",
+    "kind": "study",
+    "path": "studies/STD-SCI-HOS-07-ZBZZ-MSC-IIT-2026.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "hUC-MSC 多次鞘内注射治疗亚急性 SCI IIT"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SCI-TEAM-01-CAS-DAIJW-PNAS-2025",
+    "kind": "study",
+    "path": "studies/STD-SCI-TEAM-01-CAS-DAIJW-PNAS-2025.md",
+    "phase": "Preclinical",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "animal_study",
+    "title": "灵长类脊髓单细胞图谱与星形胶质细胞转分化 (PNAS 2025)"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-SHENFU-BSI-GCP-2026",
+    "kind": "study",
+    "path": "studies/STD-SHENFU-BSI-GCP-2026.md",
+    "phase": "Multicenter Pivotal GCP",
+    "related_study_ids": [
+      "STD-CHICTR2500095359"
+    ],
+    "related_study_links": [
+      {
+        "relation": "distinct_from_poc_iit",
+        "study_id": "STD-CHICTR2500095359"
+      }
+    ],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "神复健行“三合一”脑脊接口全国多中心注册临床试验 (GCP)"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-XZDNMGCP001",
+    "kind": "study",
+    "path": "studies/STD-XZDNMGCP001.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "北脑一号 GCP 多中心试验"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-YIRUIDE-ZN-2026",
+    "kind": "study",
+    "path": "studies/STD-YIRUIDE-ZN-2026.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "汉脑·知行 武汉大学中南医院临床落地"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-ZBZ-ZH-2026",
+    "kind": "study",
+    "path": "studies/STD-ZBZ-ZH-2026.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "研究标题在此发布层受限"
+  },
+  {
+    "external_ids": [],
+    "id": "STD-ZJU2-EES-2025",
+    "kind": "study",
+    "path": "studies/STD-ZJU2-EES-2025.md",
+    "phase": "Clinical/Observational",
+    "related_study_ids": [],
+    "related_study_links": [],
+    "status": "pending_registration",
+    "study_type": "clinical_trial",
+    "title": "研究标题在此发布层受限"
+  }
+]

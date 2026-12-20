@@ -1,0 +1,19 @@
+{
+  "effective_at": "2026-07-21",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B04-K-PAPER",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B04-2EDF521CB1F603F",
+  "predicate": "completed_followup_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "STD-JRCTA031190228",
+  "unit": "人",
+  "value_access": "withheld_pending_independent_source_review",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

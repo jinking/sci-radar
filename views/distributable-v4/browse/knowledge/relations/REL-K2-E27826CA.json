@@ -1,0 +1,10 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "外部参考研究",
+  "evidence_access": "limited",
+  "from_ref": "SCI-ENT-25",
+  "relation_id": "REL-K2-E27826CA",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-AMCELL-JBS-2026",
+  "valid_from": "2026-12-13"
+}

@@ -1,0 +1,18 @@
+{
+  "claims": [
+    {
+      "source_type": "institutional_announcement",
+      "status": "disputed_not_authoritative"
+    },
+    {
+      "source_type": "media_report",
+      "status": "disputed_not_authoritative"
+    }
+  ],
+  "conflict_field": "treated_count",
+  "conflict_id": "CONF-YIRUIDE-CASES-001",
+  "evidence_access": "limited",
+  "reviewed_at": "2026-12-13",
+  "status": "open",
+  "target_ref": "STD-YIRUIDE-ZN-2026"
+}

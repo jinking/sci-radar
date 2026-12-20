@@ -1,0 +1,65 @@
+{
+  "effective_at": "2024",
+  "evidence": [
+    {
+      "evidence_id": "EVID-K2-C210CB4F",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-13"
+    }
+  ],
+  "fact_id": "FACT-K21-ONW-TSS-CHANGE",
+  "predicate": "tss_change",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "ARC-EX研究60名主要疗效分析参与者；90%达到至少一个力量或功能指标阈值，72%同时满足两类指标；变化为相对单独康复的比较",
+    "authoritative_subject": "SCI-ENT-02",
+    "limits": [
+      "研究结果限于所列人群与比较条件，不代表机构全部研究。"
+    ],
+    "measurement_conditions": "按该研究对应口径统计，见原文定位。",
+    "study_ref": "STD-NCT04697472",
+    "timepoint": "见原文定位及对应研究阶段"
+  },
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "source_attribution": {
+    "authors": [
+      "Moritz, Chet",
+      "Field-Fote, Edelle C.",
+      "Tefertiller, Candace",
+      "van Nes, Ilse",
+      "Trumbower, Randy",
+      "Kalsi-Ryan, Sukhvinder",
+      "Purcell, Mariel",
+      "Janssen, Thomas W. J.",
+      "Krassioukov, Andrei",
+      "Morse, Leslie R.",
+      "Zhao, Kristin D.",
+      "Guest, James",
+      "Marino, Ralph J.",
+      "Murray, Lynda M.",
+      "Wecht, Jill M.",
+      "Rieger, Markus",
+      "Pradarelli, Jared",
+      "Turner, Amanda",
+      "D’Amico, Jessica",
+      "Squair, Jordan W.",
+      "Courtine, Gregoire"
+    ],
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "结构化事实摘要；未复制原文图表或段落",
+    "retrieved_url": "https://www.nature.com/articles/s41591-024-02940-9",
+    "source_locator": "Results / Effectiveness；Table 2；Fig. 1",
+    "source_sha256": "1c730a58a89aedc10b7d98053da6da6e4cac4aaf6a4f655dac0cf9b841d70a60",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11108781/",
+    "title": "Non-invasive spinal cord electrical stimulation for arm and hand function in chronic tetraplegia: a safety and efficacy trial | Nature Medicine"
+  },
+  "subject_ref": "SCI-ENT-02",
+  "unit": "points",
+  "value": 9.6,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

@@ -1,0 +1,11 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "外部参考研究",
+  "evidence_ids": [
+    "EVID-B03-ROLE-2BEA835A6BA4"
+  ],
+  "from_ref": "SCI-INST-04",
+  "relation_id": "REL-B03-F551B4DACF2BCA",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT03439319"
+}

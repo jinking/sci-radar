@@ -1,0 +1,57 @@
+{
+  "effective_at": "2026-04",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B02-DOI-98D531A06B",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B02-DCD043709D327EC",
+  "predicate": "between_group_efficacy",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "慢性创伤性不完全颈髓损伤；18人随机，17人完成12个月；不良事件按次数统计",
+    "authoritative_subject": "STD-NCT05054803",
+    "limits": [
+      "研究结果限于所列人群与比较条件，不代表机构全部研究。"
+    ],
+    "measurement_conditions": "未达统计学显著性不等于疗效等效。",
+    "study_ref": "STD-NCT05054803",
+    "timepoint": "见原文定位及对应研究阶段"
+  },
+  "revision": 1,
+  "scope": "reported_outcome_not_generalizable",
+  "source_attribution": {
+    "authors": [
+      "Martins Braga, Fernando",
+      "Kumru, Hatice",
+      "Benito-Penalva, Jesús",
+      "Vives, Joaquim",
+      "Bonet, Ruth Coll",
+      "Ge, Wanbao",
+      "Rodríguez, Luciano",
+      "Codinach, Margarita",
+      "de la Iglesia-López, Aurora",
+      "Gómez-Rodríguez, Antonio",
+      "Cid-Fernández, José Javier",
+      "Montoto-Marqués, Antonio",
+      "Vidal Samsó, Joan"
+    ],
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "结构化事实摘要；未复制原文图表或段落",
+    "retrieved_url": "https://www.mdpi.com/2227-9059/14/4/762",
+    "source_locator": "Results 3.1–3.2；Methods 2.9；Abstract",
+    "source_sha256": "8d6b14811b580d77d901e9119463ebc0ca72a87f7e2b41218290d7d9de2ed200",
+    "source_url": "https://www.mdpi.com/2227-9059/14/4/762",
+    "title": "Mesenchymal Stromal/Stem Cells in Chronic Incomplete Traumatic Spinal Cord Injury: A Phase I/II Double-Blind Placebo-Controlled Multicentre Trial"
+  },
+  "subject_ref": "STD-NCT05054803",
+  "unit": "文本",
+  "value": "未见显著组间差异",
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

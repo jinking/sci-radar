@@ -1,0 +1,18 @@
+{
+  "detected_at": "2026-10-22",
+  "event_id": "EVT-BSI-MED-2026",
+  "event_type": "paper_published",
+  "evidence_access": "limited",
+  "fact_ids": [
+    "FACT-BSI-POC-MUSCLE"
+  ],
+  "occurred_at": "2026-10-22",
+  "primary_entity_id": "SCI-HOS-09",
+  "related_entity_ids": [
+    "SCI-ENT-10"
+  ],
+  "study_id": "STD-CHICTR2500095359",
+  "time_precision": "day",
+  "title": "研究/监管事项（见类型与安全证据）",
+  "verification_status": "verified"
+}

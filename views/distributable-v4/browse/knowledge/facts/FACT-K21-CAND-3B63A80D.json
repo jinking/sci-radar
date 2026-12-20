@@ -1,0 +1,13 @@
+{
+  "effective_at": "2026-12-13",
+  "evidence_access": "limited",
+  "fact_id": "FACT-K21-CAND-3B63A80D",
+  "predicate": "unsplit_candidate_metric",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "SCI-TEAM-04",
+  "unit": "unsplit_candidate",
+  "value_access": "pending_not_projected",
+  "value_state": "Pending",
+  "verification_status": "pending"
+}

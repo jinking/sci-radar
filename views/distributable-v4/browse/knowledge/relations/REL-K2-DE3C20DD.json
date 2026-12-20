@@ -1,0 +1,10 @@
+{
+  "attribution_status": "pending",
+  "entity_role": "研究主导方",
+  "evidence_access": "limited",
+  "from_ref": "SCI-HOS-05",
+  "relation_id": "REL-K2-DE3C20DD",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-ZJU2-EES-2025",
+  "valid_from": "2026-12-13"
+}

@@ -1,0 +1,13 @@
+{
+  "detected_at": "2026-12-13",
+  "event_id": "EVT-K21-BE67E971",
+  "event_type": "product_or_policy_event",
+  "evidence_ids": [
+    "EVID-K2-14F93E76"
+  ],
+  "occurred_at": "2026-12-13",
+  "primary_entity_id": "SCI-ENT-06",
+  "time_precision": "day",
+  "title": "NeuroCam 4096通道柔性阵列研究（非SCI）",
+  "verification_status": "isolated_non_sci"
+}

@@ -1,0 +1,13 @@
+{
+  "effective_at": "2026-12-13",
+  "evidence_access": "limited",
+  "fact_id": "FACT-K21-F7F55EEB",
+  "predicate": "clinical_study_count",
+  "revision": 1,
+  "scope": "see_retained_source",
+  "subject_ref": "SCI-HOS-04",
+  "unit": "studies",
+  "value_access": "restricted_or_unverified_projection",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

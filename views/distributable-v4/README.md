@@ -46,3 +46,14 @@ python -B tools/evidence_review.py --projection /tmp/sci-radar-v4-view/knowledge
 ## V4.1 补充核验
 
 21 条新增事实经 PMC 全文 XML 或 Europe PMC 所载发表摘要核对。CC BY-NC 与 CC BY-NC-ND 内容仅展示独立表述的事实，不分发原文、图表或排版。适用权利及第三方材料仍需审核。全文中 34 人完成研究的记录继续隐藏，待确认是否符合指定随访字段。
+
+## GitHub 直接浏览
+
+[当前只读 Wiki 和知识目录](browse/knowledge/README.md) 与 `knowledge.zip` 逐字节一致。可直接读取主体、研究、时间线、Intelligence、索引及已投影的 Fact 和 Evidence 元数据。历史原始快照、病例及受限原件未包含在此目录。此目录不能恢复完整生产 Store。
+
+验证目录与固定归档一致
+
+```sh
+python -B -m unittest discover -s tests -p test_browsable_projection.py -v
+python -B tools/projection_query.py --view views/distributable-v4/browse/knowledge --manifest-sha256 925fcf1c62cefe95f937548a3b964dabe525d73e6d014bdd15d75bfd622d0028 --query Balgrist
+```

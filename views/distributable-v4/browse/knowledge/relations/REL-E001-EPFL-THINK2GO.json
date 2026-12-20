@@ -1,0 +1,11 @@
+{
+  "attribution_status": "verified",
+  "entity_role": "临床试验申办方",
+  "evidence_ids": [
+    "EVID-K2-430928F1"
+  ],
+  "from_ref": "SCI-UNIV-01",
+  "relation_id": "REL-E001-EPFL-THINK2GO",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-NCT06243952"
+}

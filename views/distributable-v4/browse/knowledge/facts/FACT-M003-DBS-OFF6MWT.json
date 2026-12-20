@@ -1,0 +1,68 @@
+{
+  "effective_at": "2025-09-10",
+  "evidence": [
+    {
+      "evidence_id": "EVID-M003-HOFER-40927915",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-M003-DBS-OFF6MWT",
+  "predicate": "preliminary_6m_off_6mwt_target_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "首2名慢性不完全性四肢瘫受试者",
+    "authoritative_subject": "STD-NCT03053791",
+    "limits": [
+      "仅限所列论文人群、时间点及统计口径。"
+    ],
+    "measurement_conditions": "两人在关闭刺激条件下达到6个月6MWT预设阈值；第2人开启条件也达到。",
+    "study_ref": "STD-NCT03053791",
+    "timepoint": "前2名受试者；6个月主要终点及该报告安全观察"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Hofer Anna‐Sophie",
+      "Stieglitz Lennart H.",
+      "Bolliger Marc",
+      "Filli Linard",
+      "Cathomen Adrian",
+      "Willi Romina",
+      "Lerch Irina",
+      "Krüsi Iris",
+      "Giagiozis Melina",
+      "Meyer Christian",
+      "Schubert Martin",
+      "Hubli Michèle",
+      "Kessler Thomas M.",
+      "Demkó László",
+      "Baumann Christian R.",
+      "Imbach Lukas",
+      "Oertel Markus F.",
+      "Prusse Andrea",
+      "Kiseleva Alina",
+      "Regli Luca",
+      "Schwab Martin E.",
+      "Curt Armin"
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modification": "独立表述的结构化事实；未复制原文或图表",
+    "retrieved_url": "https://www.ncbi.nlm.nih.gov/pmc/oai/oai.cgi?verb=GetRecord&metadataPrefix=pmc&identifier=oai:pubmedcentral.nih.gov:12946608",
+    "rights_note": "仅独立表述的客观事实，不分发原文或图表。第三方权利及具体用途仍须审查。",
+    "source_date": "2026-02-28",
+    "source_locator": "Abstract / Results；6-Minute Walking Test",
+    "source_sha256": "c802305045e29d6a4aaae8faf7b41055634d72ed1908732052a9a34d872396e0",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12946608/",
+    "source_version": "PMC12946608.1",
+    "title": "Cuneiform Nucleus Stimulation Can Assist Gait Training to Promote Locomotor Recovery in Individuals With Incomplete Tetraplegia"
+  },
+  "subject_ref": "STD-NCT03053791",
+  "unit": "participants",
+  "value": 2,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

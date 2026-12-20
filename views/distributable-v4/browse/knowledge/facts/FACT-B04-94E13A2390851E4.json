@@ -1,0 +1,69 @@
+{
+  "effective_at": "2026-07-21",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B04-K-PAPER",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B04-94E13A2390851E4",
+  "predicate": "screened_count",
+  "projection_review_status": "supported_scoped",
+  "publication_context": {
+    "analysis_set": "亚急性完全性颈髓损伤单臂研究",
+    "authoritative_subject": "STD-JRCTA031190228",
+    "limits": [
+      "探索性结果，不能证明疗效归因。"
+    ],
+    "measurement_conditions": "7人接受筛查，4人入组。",
+    "study_ref": "STD-JRCTA031190228",
+    "timepoint": "入组前筛查"
+  },
+  "revision": 1,
+  "scope": "see_retained_source",
+  "source_attribution": {
+    "authors": [
+      "Sugai, Keiko",
+      "Tsuji, Osahiko",
+      "Fujiyoshi, Kanehiro",
+      "Ozaki, Masahiro",
+      "Abe, Takayuki",
+      "Kohzuki, Tsuneo",
+      "Okawara, Hiroki",
+      "Sawada, Tomonori",
+      "Sumida, Miho",
+      "Yoshioka, Ema",
+      "Shofuda, Tomoko",
+      "Kawashima, Shioko",
+      "Yamaguchi, Ryo",
+      "Shinozaki, Munehisa",
+      "Takasu, Naoko",
+      "Nagoshi, Narihito",
+      "Okubo, Toshiki",
+      "Kohyama, Jun",
+      "Maeda, Takeshi",
+      "Yato, Yoshiyuki",
+      "Kanemura, Yonehiro",
+      "Yamanaka, Shinya",
+      "Nakamura, Masaya",
+      "Okano, Hideyuki"
+    ],
+    "license": "CC BY-NC-ND 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "modification": "仅提取独立表述的客观事实和统计值。未复制原文、图表或表格编排。",
+    "retrieved_url": "https://www.nature.com/articles/s41591-026-04549-6",
+    "rights_scope": "事实性数据；原文及图表许可另行适用。",
+    "source_locator": "Results / Study participants and study design；Table 2；Fig. 3",
+    "source_sha256": "71910430c192b6a2ffd0b1222861d002062f37307e6441451935f50974a82594",
+    "source_url": "https://www.nature.com/articles/s41591-026-04549-6",
+    "title": "An iPSC-derived neural progenitor cell therapy for subacute spinal cord injury: a phase 1 trial with long-term follow-up | Nature Medicine"
+  },
+  "subject_ref": "STD-JRCTA031190228",
+  "unit": "人",
+  "value": 7,
+  "value_access": "published_aggregate_or_registered",
+  "value_certainty": "supported_scoped",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}

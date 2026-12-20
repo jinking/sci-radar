@@ -1,0 +1,18 @@
+{
+  "claims": [
+    {
+      "source_type": "original_paper",
+      "status": "disputed_not_authoritative"
+    },
+    {
+      "source_type": "regulatory_file",
+      "status": "disputed_not_authoritative"
+    }
+  ],
+  "conflict_field": "entity_attribution",
+  "conflict_id": "CONF-CRISTALIA-PILOT-ATTR-001",
+  "evidence_access": "limited",
+  "reviewed_at": "2026-12-13",
+  "status": "open",
+  "target_ref": "STD-CRISTALIA-PILOT-2026"
+}

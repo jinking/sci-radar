@@ -1,0 +1,10 @@
+{
+  "attribution_status": "pending",
+  "entity_role": "研究主导方",
+  "evidence_access": "limited",
+  "from_ref": "SCI-HOS-07",
+  "relation_id": "REL-K2-D7F972BE",
+  "relation_type": "participates_in_study",
+  "to_ref": "STD-SCI-HOS-07-ZBZZ-MSC-IIT-2026",
+  "valid_from": "2026-12-13"
+}

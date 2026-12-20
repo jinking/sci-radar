@@ -1,0 +1,19 @@
+{
+  "effective_at": "2025-09-18",
+  "evidence": [
+    {
+      "evidence_id": "EVID-B04-K-JRCT",
+      "source_support_status": "直接支持",
+      "verified_at": "2026-12-14"
+    }
+  ],
+  "fact_id": "FACT-B04-78741EC97720041",
+  "predicate": "registry_completion_date",
+  "revision": 1,
+  "scope": "controlled_registry",
+  "subject_ref": "STD-JRCTA031190228",
+  "unit": "日期",
+  "value_access": "withheld_pending_independent_source_review",
+  "value_state": "numeric_or_text",
+  "verification_status": "verified"
+}
